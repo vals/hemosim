@@ -1,0 +1,205 @@
+{
+ "benchmark": "blood_small",
+ "method": "hemosim_fresh1",
+ "n_cells": 4476,
+ "n_genes": 4000,
+ "auc_expression": 0.7644937949839956,
+ "auc_cell_summaries": 0.6474761208022509,
+ "rmse_zero_frac": 0.010997198418922246,
+ "rmse_log2_var": 0.7168121061705034,
+ "rmse_log2_mean": 0.1451600930783915,
+ "median_genes_per_cell": 1252.0,
+ "median_genes_per_cell_heldout": 1253.0,
+ "nn_distance_ratio": 0.9299117094524946,
+ "composition_mean_abs_diff": 0.0012170802608165515,
+ "per_type": [
+  {
+   "cell_type": "cluster07",
+   "n": 1094,
+   "auc_expression": 0.8940561699350323,
+   "auc_cell_summaries": 0.5821865748926917,
+   "corr_shared": 0.718132251421029,
+   "eig1": 49.07686758505356,
+   "eig1_heldout": 44.64908654026213,
+   "rmse_zero_frac": 0.022774279253269317,
+   "rmse_log2_var": 0.5426828152340482
+  },
+  {
+   "cell_type": "cluster04",
+   "n": 745,
+   "auc_expression": 0.7788626493916664,
+   "auc_cell_summaries": 0.5716568567634497,
+   "corr_shared": 0.6963768471570463,
+   "eig1": 57.349815627537524,
+   "eig1_heldout": 58.44534419190597,
+   "rmse_zero_frac": 0.0282283142298436,
+   "rmse_log2_var": 0.7024447783029639
+  },
+  {
+   "cell_type": "cluster02",
+   "n": 516,
+   "auc_expression": 0.7447227191413237,
+   "auc_cell_summaries": 0.6633124627310674,
+   "corr_shared": 0.4672093711877538,
+   "eig1": 42.039045133725665,
+   "eig1_heldout": 50.472379872274345,
+   "rmse_zero_frac": 0.030381934453981414,
+   "rmse_log2_var": 0.768666745353115
+  },
+  {
+   "cell_type": "cluster06",
+   "n": 495,
+   "auc_expression": 0.7321382842509603,
+   "auc_cell_summaries": 0.6362091742373432,
+   "corr_shared": 0.6390053493602353,
+   "eig1": 68.99285127728533,
+   "eig1_heldout": 61.37309958418567,
+   "rmse_zero_frac": 0.033259464933903214,
+   "rmse_log2_var": 0.6507736239090723
+  },
+  {
+   "cell_type": "cluster01",
+   "n": 368,
+   "auc_expression": 0.7307378482340599,
+   "auc_cell_summaries": 0.6522394801258887,
+   "corr_shared": 0.2044919682119831,
+   "eig1": 29.050538033940583,
+   "eig1_heldout": 29.15360105786526,
+   "rmse_zero_frac": 0.03260265392217778,
+   "rmse_log2_var": 0.6432741307015845
+  },
+  {
+   "cell_type": "cluster08",
+   "n": 345,
+   "auc_expression": 0.7436900460944313,
+   "auc_cell_summaries": 0.7464474066691583,
+   "corr_shared": 0.4805509906242238,
+   "eig1": 69.61376632734772,
+   "eig1_heldout": 73.32488573297326,
+   "rmse_zero_frac": 0.026080584798529302,
+   "rmse_log2_var": 1.7703251417258232
+  }
+ ],
+ "within_type_auc_expression": 0.770701286174579,
+ "within_type_auc_cell_summaries": 0.6420086592365998,
+ "within_type_corr_shared": 0.5342944629937119,
+ "within_type_rmse_zero_frac": 0.028887871931950776,
+ "within_type_rmse_log2_var": 0.8463612058711011,
+ "within_type_eig1_ratio": 0.9972238758460442,
+ "de": [
+  {
+   "cell_type": "cluster07",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 3894,
+   "lfc_corr": 0.23292181163028383,
+   "lfc_rmse": 1.617869048041837,
+   "lfc_slope": 0.2812014512822402,
+   "strong_genes": 1453,
+   "strong_sign_agree": 0.6097728836889195
+  },
+  {
+   "cell_type": "cluster07",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3894,
+   "lfc_corr": 0.2226600977551605,
+   "lfc_rmse": 1.5978677307321532,
+   "lfc_slope": 0.27006907605767544,
+   "strong_genes": 1440,
+   "strong_sign_agree": 0.5923611111111111
+  },
+  {
+   "cell_type": "cluster04",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 3889,
+   "lfc_corr": 0.36172508341017356,
+   "lfc_rmse": 1.4284546215003668,
+   "lfc_slope": 0.47169644218017354,
+   "strong_genes": 1024,
+   "strong_sign_agree": 0.6962890625
+  },
+  {
+   "cell_type": "cluster04",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3889,
+   "lfc_corr": 0.35881024276866275,
+   "lfc_rmse": 1.44585405934251,
+   "lfc_slope": 0.4621411553634385,
+   "strong_genes": 1075,
+   "strong_sign_agree": 0.6976744186046512
+  },
+  {
+   "cell_type": "cluster02",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 3875,
+   "lfc_corr": 0.8714184689806054,
+   "lfc_rmse": 0.8961113435725365,
+   "lfc_slope": 0.9180776304628899,
+   "strong_genes": 3639,
+   "strong_sign_agree": 0.9961527892278098
+  },
+  {
+   "cell_type": "cluster02",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3875,
+   "lfc_corr": 0.28572057234955,
+   "lfc_rmse": 1.6526191960640815,
+   "lfc_slope": 0.353160748501645,
+   "strong_genes": 1644,
+   "strong_sign_agree": 0.656934306569343
+  },
+  {
+   "cell_type": "cluster06",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3868,
+   "lfc_corr": 0.19937868652640742,
+   "lfc_rmse": 1.579456574417854,
+   "lfc_slope": 0.24245522574707065,
+   "strong_genes": 1502,
+   "strong_sign_agree": 0.5932090545938749
+  },
+  {
+   "cell_type": "cluster01",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 3769,
+   "lfc_corr": 0.24971547794804208,
+   "lfc_rmse": 1.654549532442074,
+   "lfc_slope": 0.32080872217610557,
+   "strong_genes": 1371,
+   "strong_sign_agree": 0.662290299051787
+  },
+  {
+   "cell_type": "cluster01",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3769,
+   "lfc_corr": 0.23160610024605832,
+   "lfc_rmse": 1.6791604503969773,
+   "lfc_slope": 0.2987542889498066,
+   "strong_genes": 1336,
+   "strong_sign_agree": 0.6309880239520959
+  },
+  {
+   "cell_type": "cluster08",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 3122,
+   "lfc_corr": 0.35988946598795785,
+   "lfc_rmse": 1.9889295483503189,
+   "lfc_slope": 0.43964368811399135,
+   "strong_genes": 2071,
+   "strong_sign_agree": 0.8029937228392081
+  },
+  {
+   "cell_type": "cluster08",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 3122,
+   "lfc_corr": 0.44079133422916933,
+   "lfc_rmse": 1.7994342693743717,
+   "lfc_slope": 0.5370661398176813,
+   "strong_genes": 2149,
+   "strong_sign_agree": 0.9422987436016752
+  }
+ ],
+ "de_lfc_corr": 0.34678521289382463,
+ "de_lfc_rmse": 1.5763914885668255,
+ "de_lfc_slope": 0.41773405169570166,
+ "between_mouse_sd_ratio": 1.383111102768976
+}

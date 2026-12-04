@@ -1,0 +1,94 @@
+{
+ "benchmark": "blood_compact_1k",
+ "method": "real_A",
+ "n_cells": 6300,
+ "n_genes": 1000,
+ "auc_expression": 0.504661363063744,
+ "auc_cell_summaries": 0.4898688838498362,
+ "rmse_zero_frac": 0.007707677292260137,
+ "rmse_log2_var": 0.43609854999230396,
+ "rmse_log2_mean": 0.08978680816653822,
+ "median_genes_per_cell": 595.0,
+ "median_genes_per_cell_heldout": 596.0,
+ "nn_distance_ratio": NaN,
+ "composition_mean_abs_diff": 0.0072727272727272745,
+ "per_type": [
+  {
+   "cell_type": "B cell",
+   "n": 3231,
+   "auc_expression": 0.5061121209508409,
+   "auc_cell_summaries": 0.49400059397736673,
+   "corr_shared": 0.9172721095438235,
+   "eig1": 68.47488556618356,
+   "eig1_heldout": 50.64025114322521,
+   "rmse_zero_frac": 0.010173289917552193,
+   "rmse_log2_var": 1.0944259483925003,
+   "spectrum_rmse": 0.08462257423920763
+  },
+  {
+   "cell_type": "T cell",
+   "n": 2194,
+   "auc_expression": 0.498225961085091,
+   "auc_cell_summaries": 0.49304205434885107,
+   "corr_shared": 0.9161784211970709,
+   "eig1": 56.08819095092143,
+   "eig1_heldout": 61.52604915698744,
+   "rmse_zero_frac": 0.013136152058726001,
+   "rmse_log2_var": 0.6547581632613318,
+   "spectrum_rmse": 0.05934618584604609
+  }
+ ],
+ "within_type_auc_expression": 0.502169041017966,
+ "within_type_auc_cell_summaries": 0.4935213241631089,
+ "within_type_corr_shared": 0.9167252653704472,
+ "within_type_rmse_zero_frac": 0.011654720988139097,
+ "within_type_rmse_log2_var": 0.874592055826916,
+ "within_type_eig1_ratio": 1.131899977285535,
+ "de": [
+  {
+   "cell_type": "B cell",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 997,
+   "lfc_corr": 0.9600207387526585,
+   "lfc_rmse": 0.24577974273015307,
+   "lfc_slope": 0.9628487728289089,
+   "strong_genes": 169,
+   "strong_sign_agree": 0.9822485207100592
+  },
+  {
+   "cell_type": "B cell",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 997,
+   "lfc_corr": 0.9449211157104657,
+   "lfc_rmse": 0.21055136279738773,
+   "lfc_slope": 0.9092896348495696,
+   "strong_genes": 98,
+   "strong_sign_agree": 0.9897959183673469
+  },
+  {
+   "cell_type": "T cell",
+   "contrast": "sepsis_vs_control",
+   "n_genes": 982,
+   "lfc_corr": 0.9076719731451474,
+   "lfc_rmse": 0.3389689327416325,
+   "lfc_slope": 0.9325866047708472,
+   "strong_genes": 164,
+   "strong_sign_agree": 0.9878048780487805
+  },
+  {
+   "cell_type": "T cell",
+   "contrast": "sepsis_ART_vs_sepsis",
+   "n_genes": 982,
+   "lfc_corr": 0.914823453596912,
+   "lfc_rmse": 0.26194103839729244,
+   "lfc_slope": 0.8834882450958838,
+   "strong_genes": 106,
+   "strong_sign_agree": 0.9716981132075472
+  }
+ ],
+ "de_lfc_corr": 0.9318593203012959,
+ "de_lfc_rmse": 0.26431026916661643,
+ "de_lfc_slope": 0.9220533143863024,
+ "between_mouse_sd_ratio": 1.110939338964295,
+ "within_type_spectrum_rmse": 0.07198438004262686
+}

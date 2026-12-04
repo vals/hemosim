@@ -1,0 +1,136 @@
+{
+ "benchmark": "blood_compact",
+ "contrast": "sepsis vs control",
+ "donors_per_arm": 3,
+ "cells_per_donor": 700,
+ "truth_recovery": [
+  {
+   "cell_type": "B cell",
+   "genes_tested": 3775,
+   "planted": 357,
+   "corr": 0.990121959415036,
+   "slope": 0.9887345297191357,
+   "rmse_planted": 0.139650587105037,
+   "null_sd": 0.18124344411953816
+  },
+  {
+   "cell_type": "T cell",
+   "genes_tested": 3635,
+   "planted": 340,
+   "corr": 0.9873210172094768,
+   "slope": 0.9939773136465275,
+   "rmse_planted": 0.1613932112596757,
+   "null_sd": 0.15821427535531704
+  }
+ ],
+ "treated_arm_realism": [
+  {
+   "cell_type": "B cell",
+   "candidate": "real treated cells, fit half",
+   "n": 1014,
+   "auc": 0.5076150192168994
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 1014,
+   "auc": 0.9274617048995918
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 1050,
+   "auc": 0.9945859313657568
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 1014,
+   "auc": 0.7680743117212565
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "experiment, control arm",
+   "n": 1050,
+   "auc": 0.9996582144011824
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "real control cells, fit half",
+   "n": 1050,
+   "auc": 0.9997413514387326
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "replicate design, treated donors",
+   "n": 1014,
+   "auc": 0.6209009846628291
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "one real treated donor vs the other donors",
+   "n": 3,
+   "auc": 0.9269455277862901
+  },
+  {
+   "cell_type": "B cell",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 3,
+   "auc": 0.9681888605251845
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "real treated cells, fit half",
+   "n": 715,
+   "auc": 0.5103995200509946
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 715,
+   "auc": 0.9479030353024991
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 773,
+   "auc": 0.9891998376854219
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 715,
+   "auc": 0.8146946886893267
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "experiment, control arm",
+   "n": 773,
+   "auc": 0.9995595309524883
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "real control cells, fit half",
+   "n": 773,
+   "auc": 0.9993601059900323
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "replicate design, treated donors",
+   "n": 715,
+   "auc": 0.6578376047544947
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "one real treated donor vs the other donors",
+   "n": 3,
+   "auc": 0.8681018434343518
+  },
+  {
+   "cell_type": "T cell",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 3,
+   "auc": 0.967424406384635
+  }
+ ]
+}

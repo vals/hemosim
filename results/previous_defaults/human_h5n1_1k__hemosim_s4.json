@@ -1,0 +1,308 @@
+{
+ "benchmark": "human_h5n1_1k",
+ "method": "hemosim_s4",
+ "n_cells": 5569,
+ "n_genes": 1000,
+ "auc_expression": 0.6289651226879993,
+ "auc_cell_summaries": 0.5375382467412562,
+ "rmse_zero_frac": 0.01090589967367937,
+ "rmse_log2_var": 0.16429245397533912,
+ "rmse_log2_mean": 0.07300569819411484,
+ "median_genes_per_cell": 823.0,
+ "median_genes_per_cell_heldout": 822.0,
+ "nn_distance_ratio": 0.6434715961198045,
+ "composition_mean_abs_diff": 0.002261550840515067,
+ "per_type": [
+  {
+   "cell_type": "cluster09",
+   "n": 897,
+   "auc_expression": 0.5978650193920608,
+   "auc_cell_summaries": 0.5184879630796916,
+   "corr_shared": 0.6659334774048271,
+   "eig1": 44.37365236797159,
+   "eig1_heldout": 42.2207667048898,
+   "rmse_zero_frac": 0.01865349723245413,
+   "rmse_log2_var": 0.34136745631173804
+  },
+  {
+   "cell_type": "cluster02",
+   "n": 734,
+   "auc_expression": 0.5948781206274394,
+   "auc_cell_summaries": 0.5434540466897415,
+   "corr_shared": 0.608310727332152,
+   "eig1": 44.62300256503414,
+   "eig1_heldout": 45.28295587725343,
+   "rmse_zero_frac": 0.020088296053412513,
+   "rmse_log2_var": 0.8650500815844538
+  },
+  {
+   "cell_type": "cluster04",
+   "n": 622,
+   "auc_expression": 0.6588726043993681,
+   "auc_cell_summaries": 0.5485995736610452,
+   "corr_shared": 0.5798694145856429,
+   "eig1": 32.44745560575058,
+   "eig1_heldout": 39.29778578349122,
+   "rmse_zero_frac": 0.02005083357480251,
+   "rmse_log2_var": 0.29025699642428243
+  },
+  {
+   "cell_type": "cluster11",
+   "n": 611,
+   "auc_expression": 0.6152281113141833,
+   "auc_cell_summaries": 0.5379522370797931,
+   "corr_shared": 0.6217296024089377,
+   "eig1": 45.9018921171095,
+   "eig1_heldout": 48.3745619864319,
+   "rmse_zero_frac": 0.022218887822057228,
+   "rmse_log2_var": 0.3545951287254967
+  },
+  {
+   "cell_type": "cluster10",
+   "n": 472,
+   "auc_expression": 0.6553173120969731,
+   "auc_cell_summaries": 0.588190211071567,
+   "corr_shared": 0.3748063267603632,
+   "eig1": 45.67644751242207,
+   "eig1_heldout": 40.905212006939976,
+   "rmse_zero_frac": 0.03366023275083688,
+   "rmse_log2_var": 0.5404194477623875
+  },
+  {
+   "cell_type": "cluster08",
+   "n": 433,
+   "auc_expression": 0.6746168381272307,
+   "auc_cell_summaries": 0.4978899853033802,
+   "corr_shared": 0.2675753814581227,
+   "eig1": 29.760474347560244,
+   "eig1_heldout": 28.202159047101986,
+   "rmse_zero_frac": 0.042520892307968836,
+   "rmse_log2_var": 0.38938091035836053
+  },
+  {
+   "cell_type": "cluster01",
+   "n": 422,
+   "auc_expression": 0.644366627079703,
+   "auc_cell_summaries": 0.4752461236223181,
+   "corr_shared": 0.6322072581905228,
+   "eig1": 67.68078320511333,
+   "eig1_heldout": 73.15003492415786,
+   "rmse_zero_frac": 0.03368180479577787,
+   "rmse_log2_var": 0.4684782587689841
+  },
+  {
+   "cell_type": "cluster06",
+   "n": 385,
+   "auc_expression": 0.5845558040930792,
+   "auc_cell_summaries": 0.5594932060227691,
+   "corr_shared": 0.20580591004002502,
+   "eig1": 51.843512413946826,
+   "eig1_heldout": 59.79841932835474,
+   "rmse_zero_frac": 0.028114006950331467,
+   "rmse_log2_var": 1.3664143368338444
+  },
+  {
+   "cell_type": "cluster00",
+   "n": 346,
+   "auc_expression": 0.617737407101569,
+   "auc_cell_summaries": 0.502262592898431,
+   "corr_shared": 0.45535002767305877,
+   "eig1": 40.66657970692151,
+   "eig1_heldout": 42.39733013432907,
+   "rmse_zero_frac": 0.026561723003743144,
+   "rmse_log2_var": 0.3088731670974834
+  }
+ ],
+ "within_type_auc_expression": 0.6270486493590675,
+ "within_type_auc_cell_summaries": 0.5301751043809708,
+ "within_type_corr_shared": 0.4901764584281836,
+ "within_type_rmse_zero_frac": 0.027283352721264954,
+ "within_type_rmse_log2_var": 0.5472039759852256,
+ "within_type_eig1_ratio": 0.9704735090184453,
+ "de": [
+  {
+   "cell_type": "cluster09",
+   "contrast": "d21_vs_d0",
+   "n_genes": 997,
+   "lfc_corr": 0.9071181265483705,
+   "lfc_rmse": 0.14141162225484485,
+   "lfc_slope": 1.0628681595054852,
+   "strong_genes": 3,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster09",
+   "contrast": "d42_vs_d0",
+   "n_genes": 997,
+   "lfc_corr": 0.7517602275080257,
+   "lfc_rmse": 0.23702214269181668,
+   "lfc_slope": 0.8312608169755478,
+   "strong_genes": 10,
+   "strong_sign_agree": 0.8
+  },
+  {
+   "cell_type": "cluster02",
+   "contrast": "d21_vs_d0",
+   "n_genes": 998,
+   "lfc_corr": 0.7699346458589775,
+   "lfc_rmse": 0.34139909903818694,
+   "lfc_slope": 0.5716463609199185,
+   "strong_genes": 11,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster02",
+   "contrast": "d42_vs_d0",
+   "n_genes": 998,
+   "lfc_corr": 0.7262424306583419,
+   "lfc_rmse": 0.20665224674800733,
+   "lfc_slope": 0.8234930139149623,
+   "strong_genes": 16,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster04",
+   "contrast": "d21_vs_d0",
+   "n_genes": 998,
+   "lfc_corr": 0.5985013485173694,
+   "lfc_rmse": 0.24386266542209853,
+   "lfc_slope": 0.51924220004817,
+   "strong_genes": 5,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster04",
+   "contrast": "d42_vs_d0",
+   "n_genes": 998,
+   "lfc_corr": 0.639532834353363,
+   "lfc_rmse": 0.30929458634456725,
+   "lfc_slope": 0.6647500585466336,
+   "strong_genes": 20,
+   "strong_sign_agree": 0.95
+  },
+  {
+   "cell_type": "cluster11",
+   "contrast": "d21_vs_d0",
+   "n_genes": 995,
+   "lfc_corr": 0.8021192512763197,
+   "lfc_rmse": 0.18211799225786304,
+   "lfc_slope": 0.8703734757902726,
+   "strong_genes": 2,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster11",
+   "contrast": "d42_vs_d0",
+   "n_genes": 995,
+   "lfc_corr": 0.8431817077229832,
+   "lfc_rmse": 0.35543566909214513,
+   "lfc_slope": 0.9084350982340679,
+   "strong_genes": 55,
+   "strong_sign_agree": 0.9636363636363636
+  },
+  {
+   "cell_type": "cluster10",
+   "contrast": "d21_vs_d0",
+   "n_genes": 989,
+   "lfc_corr": 0.27140727124712477,
+   "lfc_rmse": 0.5094299446323325,
+   "lfc_slope": 0.3598854770453736,
+   "strong_genes": 7,
+   "strong_sign_agree": 0.5714285714285714
+  },
+  {
+   "cell_type": "cluster10",
+   "contrast": "d42_vs_d0",
+   "n_genes": 989,
+   "lfc_corr": 0.2836005503593442,
+   "lfc_rmse": 0.9308461398643213,
+   "lfc_slope": 0.3545280268896802,
+   "strong_genes": 106,
+   "strong_sign_agree": 0.7452830188679245
+  },
+  {
+   "cell_type": "cluster08",
+   "contrast": "d21_vs_d0",
+   "n_genes": 993,
+   "lfc_corr": 0.6102843760385452,
+   "lfc_rmse": 0.3751161310845987,
+   "lfc_slope": 0.6827009850129857,
+   "strong_genes": 13,
+   "strong_sign_agree": 0.8461538461538461
+  },
+  {
+   "cell_type": "cluster08",
+   "contrast": "d42_vs_d0",
+   "n_genes": 993,
+   "lfc_corr": 0.2282820313777622,
+   "lfc_rmse": 1.333924711041288,
+   "lfc_slope": 0.2602629036606932,
+   "strong_genes": 257,
+   "strong_sign_agree": 0.5914396887159533
+  },
+  {
+   "cell_type": "cluster01",
+   "contrast": "d21_vs_d0",
+   "n_genes": 1000,
+   "lfc_corr": 0.5529541879500297,
+   "lfc_rmse": 0.5444277000443138,
+   "lfc_slope": 0.6089004804016366,
+   "strong_genes": 18,
+   "strong_sign_agree": 0.8888888888888888
+  },
+  {
+   "cell_type": "cluster01",
+   "contrast": "d42_vs_d0",
+   "n_genes": 1000,
+   "lfc_corr": 0.2724209754469692,
+   "lfc_rmse": 0.6186959889815534,
+   "lfc_slope": 0.3568321801898223,
+   "strong_genes": 26,
+   "strong_sign_agree": 0.8846153846153846
+  },
+  {
+   "cell_type": "cluster06",
+   "contrast": "d21_vs_d0",
+   "n_genes": 816,
+   "lfc_corr": 0.31913449959941154,
+   "lfc_rmse": 1.1357577300425887,
+   "lfc_slope": 0.3615487724890214,
+   "strong_genes": 271,
+   "strong_sign_agree": 0.7785977859778598
+  },
+  {
+   "cell_type": "cluster06",
+   "contrast": "d42_vs_d0",
+   "n_genes": 816,
+   "lfc_corr": 0.08371330466685904,
+   "lfc_rmse": 1.7019976186941481,
+   "lfc_slope": 0.11093324874556254,
+   "strong_genes": 300,
+   "strong_sign_agree": 0.76
+  },
+  {
+   "cell_type": "cluster00",
+   "contrast": "d21_vs_d0",
+   "n_genes": 995,
+   "lfc_corr": 0.6791112312537787,
+   "lfc_rmse": 0.20761760047223796,
+   "lfc_slope": 0.66401888714518,
+   "strong_genes": 3,
+   "strong_sign_agree": 1.0
+  },
+  {
+   "cell_type": "cluster00",
+   "contrast": "d42_vs_d0",
+   "n_genes": 995,
+   "lfc_corr": 0.5604619460794488,
+   "lfc_rmse": 0.521710120115077,
+   "lfc_slope": 0.8294382620904578,
+   "strong_genes": 24,
+   "strong_sign_agree": 0.9583333333333334
+  }
+ ],
+ "de_lfc_corr": 0.5499867192479457,
+ "de_lfc_rmse": 0.5498177616012216,
+ "de_lfc_slope": 0.6022843559780816,
+ "between_mouse_sd_ratio": 1.02837091047756
+}

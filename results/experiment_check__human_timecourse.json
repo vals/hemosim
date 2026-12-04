@@ -1,0 +1,499 @@
+{
+ "benchmark": "human_timecourse",
+ "contrast": "4h vs Day0",
+ "donors_per_arm": 3,
+ "cells_per_donor": 951,
+ "truth_recovery": [
+  {
+   "cell_type": "cluster04",
+   "genes_tested": 3255,
+   "planted": 297,
+   "corr": 0.9892435867932229,
+   "slope": 0.989591030817086,
+   "rmse_planted": 0.13635634614558184,
+   "null_sd": 0.15133634005782493
+  },
+  {
+   "cell_type": "cluster06",
+   "genes_tested": 3924,
+   "planted": 393,
+   "corr": 0.9878641432661236,
+   "slope": 0.9967640028037119,
+   "rmse_planted": 0.15302809102912307,
+   "null_sd": 0.14691901787896847
+  },
+  {
+   "cell_type": "cluster10",
+   "genes_tested": 1828,
+   "planted": 184,
+   "corr": 0.9860686363744783,
+   "slope": 0.9866801822224037,
+   "rmse_planted": 0.16637096492445255,
+   "null_sd": 0.18057922585120104
+  },
+  {
+   "cell_type": "cluster09",
+   "genes_tested": 2741,
+   "planted": 285,
+   "corr": 0.973715623350605,
+   "slope": 0.9869012931951107,
+   "rmse_planted": 0.22679284034777472,
+   "null_sd": 0.1730999915147905
+  },
+  {
+   "cell_type": "cluster03",
+   "genes_tested": 2089,
+   "planted": 203,
+   "corr": 0.9600315475204125,
+   "slope": 0.9763658942823177,
+   "rmse_planted": 0.28607988919951644,
+   "null_sd": 0.2152948432889391
+  },
+  {
+   "cell_type": "cluster05",
+   "genes_tested": 1636,
+   "planted": 168,
+   "corr": 0.9818628308965897,
+   "slope": 1.0069331718385666,
+   "rmse_planted": 0.2007291741119338,
+   "null_sd": 0.21861956855366066
+  },
+  {
+   "cell_type": "cluster11",
+   "genes_tested": 582,
+   "planted": 74,
+   "corr": 0.9703747731881531,
+   "slope": 0.9746993303550581,
+   "rmse_planted": 0.24837032642292703,
+   "null_sd": 0.2447907204610176
+  },
+  {
+   "cell_type": "cluster00",
+   "genes_tested": 1924,
+   "planted": 197,
+   "corr": 0.9726718079170154,
+   "slope": 0.9751441751730558,
+   "rmse_planted": 0.22818654035966957,
+   "null_sd": 0.20414756612549095
+  },
+  {
+   "cell_type": "cluster07",
+   "genes_tested": 1277,
+   "planted": 149,
+   "corr": 0.9703168965792025,
+   "slope": 0.9911220385530287,
+   "rmse_planted": 0.25422304171170473,
+   "null_sd": 0.24183471536549098
+  },
+  {
+   "cell_type": "cluster02",
+   "genes_tested": 1333,
+   "planted": 138,
+   "corr": 0.8971046395831506,
+   "slope": 0.9873161419391856,
+   "rmse_planted": 0.466187527411912,
+   "null_sd": 0.2461088425799816
+  },
+  {
+   "cell_type": "cluster01",
+   "genes_tested": 1521,
+   "planted": 184,
+   "corr": 0.9540636624805762,
+   "slope": 1.0143456314855737,
+   "rmse_planted": 0.33906319263333334,
+   "null_sd": 0.2507182470316766
+  }
+ ],
+ "treated_arm_realism": [
+  {
+   "cell_type": "cluster06",
+   "candidate": "real treated cells, fit half",
+   "n": 199,
+   "auc": 0.5076376909422736
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 170,
+   "auc": 0.9130523851331577
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 514,
+   "auc": 0.9915306734808449
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 170,
+   "auc": 0.8079894644424934
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "experiment, control arm",
+   "n": 514,
+   "auc": 0.9996805853998489
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "real control cells, fit half",
+   "n": 2569,
+   "auc": 0.9997172564580755
+  },
+  {
+   "cell_type": "cluster06",
+   "candidate": "replicate design, treated donors",
+   "n": 199,
+   "auc": 0.7112927823195581
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "real treated cells, fit half",
+   "n": 1413,
+   "auc": 0.501478992303234
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 780,
+   "auc": 0.8168108294345918
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 198,
+   "auc": 0.8773484491306274
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 780,
+   "auc": 0.7412078845247162
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "experiment, control arm",
+   "n": 198,
+   "auc": 0.999089194633749
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "real control cells, fit half",
+   "n": 979,
+   "auc": 0.9997298285205727
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "replicate design, treated donors",
+   "n": 1413,
+   "auc": 0.6453746830552027
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "one real treated donor vs the other donors",
+   "n": 3,
+   "auc": 0.9751875489959819
+  },
+  {
+   "cell_type": "cluster10",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 3,
+   "auc": 0.901885279928031
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "real treated cells, fit half",
+   "n": 794,
+   "auc": 0.5173419665120647
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 429,
+   "auc": 0.8834352045938949
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 239,
+   "auc": 0.9263514011993719
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 429,
+   "auc": 0.7434165330890772
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "experiment, control arm",
+   "n": 239,
+   "auc": 0.9961636963418103
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "real control cells, fit half",
+   "n": 1165,
+   "auc": 0.9980973178668338
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "replicate design, treated donors",
+   "n": 794,
+   "auc": 0.7073612547506805
+  },
+  {
+   "cell_type": "cluster03",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 2,
+   "auc": 0.9444291065669423
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "real treated cells, fit half",
+   "n": 303,
+   "auc": 0.5236125586242835
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 229,
+   "auc": 0.9363795679154218
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 157,
+   "auc": 0.9059461951055984
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 229,
+   "auc": 0.815157435072397
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "experiment, control arm",
+   "n": 157,
+   "auc": 0.9975486087831043
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "real control cells, fit half",
+   "n": 771,
+   "auc": 0.9991040344050788
+  },
+  {
+   "cell_type": "cluster05",
+   "candidate": "replicate design, treated donors",
+   "n": 303,
+   "auc": 0.6803673788431475
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "real treated cells, fit half",
+   "n": 213,
+   "auc": 0.44851037690316353
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 147,
+   "auc": 0.8767563100006357
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 168,
+   "auc": 0.9505729862038274
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 147,
+   "auc": 0.7428317121241019
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "experiment, control arm",
+   "n": 168,
+   "auc": 0.9939919893190922
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "real control cells, fit half",
+   "n": 798,
+   "auc": 0.9821282177406132
+  },
+  {
+   "cell_type": "cluster11",
+   "candidate": "replicate design, treated donors",
+   "n": 213,
+   "auc": 0.8036725023035409
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "real treated cells, fit half",
+   "n": 264,
+   "auc": 0.5318896512292739
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 213,
+   "auc": 0.9151563468863496
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 120,
+   "auc": 0.9569496855345913
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 213,
+   "auc": 0.9070954026043051
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "experiment, control arm",
+   "n": 120,
+   "auc": 0.9683018867924529
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "real control cells, fit half",
+   "n": 605,
+   "auc": 0.96689225011695
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "replicate design, treated donors",
+   "n": 264,
+   "auc": 0.9170097198399085
+  },
+  {
+   "cell_type": "cluster08",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 1,
+   "auc": 0.9477807726864331
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "real treated cells, fit half",
+   "n": 214,
+   "auc": 0.538266075197037
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 165,
+   "auc": 0.8771959223572126
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "experiment, treatment arm, state shift off",
+   "n": 134,
+   "auc": 0.9322511864639934
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 165,
+   "auc": 0.8360005585812037
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "experiment, control arm",
+   "n": 134,
+   "auc": 0.9856936515578788
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "real control cells, fit half",
+   "n": 630,
+   "auc": 0.9907541511228147
+  },
+  {
+   "cell_type": "cluster07",
+   "candidate": "replicate design, treated donors",
+   "n": 214,
+   "auc": 0.8403031999655456
+  },
+  {
+   "cell_type": "cluster02",
+   "candidate": "real treated cells, fit half",
+   "n": 280,
+   "auc": 0.47722897669706177
+  },
+  {
+   "cell_type": "cluster02",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 197,
+   "auc": 0.8982791518162508
+  },
+  {
+   "cell_type": "cluster02",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 197,
+   "auc": 0.7846419699751592
+  },
+  {
+   "cell_type": "cluster02",
+   "candidate": "real control cells, fit half",
+   "n": 487,
+   "auc": 0.9915752836151281
+  },
+  {
+   "cell_type": "cluster02",
+   "candidate": "replicate design, treated donors",
+   "n": 280,
+   "auc": 0.7822188449848025
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "real treated cells, fit half",
+   "n": 494,
+   "auc": 0.4969799537773115
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "experiment, treatment arm, state shift on",
+   "n": 419,
+   "auc": 0.9071434783028804
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "experiment, treatment arm, no donor effect",
+   "n": 419,
+   "auc": 0.736160899770999
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "real control cells, fit half",
+   "n": 433,
+   "auc": 0.999541846266047
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "replicate design, treated donors",
+   "n": 494,
+   "auc": 0.6677703289678572
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "one real treated donor vs the other donors",
+   "n": 3,
+   "auc": 0.9346523918669059
+  },
+  {
+   "cell_type": "cluster01",
+   "candidate": "one simulated donor vs the real donors",
+   "n": 2,
+   "auc": 0.9387575177652435
+  }
+ ]
+}

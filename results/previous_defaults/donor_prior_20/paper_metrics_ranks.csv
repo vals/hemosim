@@ -1,0 +1,829 @@
+benchmark,protocol,own_protocol,paper,method,mean_rank,times_floor,n_measures,rank_in_paper,n_simulators
+blood_compact,fit,fit,Crowell 2023,hemosim,2.4,0.6875363962362472,10,2.0,11
+blood_compact,fit,fit,Crowell 2023,muscat,7.4,3.7571612647437815,10,7.0,11
+blood_compact,fit,fit,Crowell 2023,resampler,4.4,1.7597787661078805,10,4.0,11
+blood_compact,fit,fit,Crowell 2023,scdesign2,5.2,1.6430252892117303,10,5.0,11
+blood_compact,fit,fit,Crowell 2023,scmultisim,9.4,10.357303732303734,10,11.0,11
+blood_compact,fit,fit,Crowell 2023,scvi_default,2.1,0.75203445203445,10,1.0,11
+blood_compact,fit,fit,Crowell 2023,sparsim,9.35,10.153077268643319,10,10.0,11
+blood_compact,fit,fit,Crowell 2023,sparsim_repaired,3.45,1.1357531180044846,10,3.0,11
+blood_compact,fit,fit,Crowell 2023,splat,7.4,5.740593141797959,10,7.0,11
+blood_compact,fit,fit,Crowell 2023,spsimseq,6.6,5.287328490718324,10,6.0,11
+blood_compact,fit,fit,Crowell 2023,symsim,8.3,9.845238095238088,10,9.0,11
+blood_compact,fit,fit,SPARSim 2020,hemosim,3.2,0.8452034324329347,5,3.0,11
+blood_compact,fit,fit,SPARSim 2020,muscat,5.6,3.2921784662890983,5,6.0,11
+blood_compact,fit,fit,SPARSim 2020,resampler,2.2,0.613151489540519,5,1.0,11
+blood_compact,fit,fit,SPARSim 2020,scdesign2,5.2,6.602599562521449,5,5.0,11
+blood_compact,fit,fit,SPARSim 2020,scmultisim,9.6,12.125109154658551,5,10.0,11
+blood_compact,fit,fit,SPARSim 2020,scvi_default,3.6,1.199737007981832,5,4.0,11
+blood_compact,fit,fit,SPARSim 2020,sparsim,9.8,11.476397378695667,5,11.0,11
+blood_compact,fit,fit,SPARSim 2020,sparsim_repaired,2.6,1.1504531904913229,5,2.0,11
+blood_compact,fit,fit,SPARSim 2020,splat,8.2,8.496096974458476,5,9.0,11
+blood_compact,fit,fit,SPARSim 2020,spsimseq,8.0,7.412085584154224,5,7.0,11
+blood_compact,fit,fit,SPARSim 2020,symsim,8.0,10.744949679758822,5,7.0,11
+blood_compact,fit,fit,SPsimSeq 2020,hemosim,2.5555555555555554,0.8876682358827217,9,2.0,11
+blood_compact,fit,fit,SPsimSeq 2020,muscat,6.444444444444445,2.5254237288135624,9,6.0,11
+blood_compact,fit,fit,SPsimSeq 2020,resampler,3.2222222222222223,1.4528301886792454,9,3.0,11
+blood_compact,fit,fit,SPsimSeq 2020,scdesign2,5.444444444444445,3.511088189788551,9,5.0,11
+blood_compact,fit,fit,SPsimSeq 2020,scmultisim,9.444444444444445,9.932439401753484,9,11.0,11
+blood_compact,fit,fit,SPsimSeq 2020,scvi_default,2.3333333333333335,0.9444079507829123,9,1.0,11
+blood_compact,fit,fit,SPsimSeq 2020,sparsim,8.61111111111111,10.702380952380944,9,9.0,11
+blood_compact,fit,fit,SPsimSeq 2020,sparsim_repaired,3.388888888888889,1.168639500241679,9,4.0,11
+blood_compact,fit,fit,SPsimSeq 2020,splat,7.777777777777778,7.373493975903619,9,8.0,11
+blood_compact,fit,fit,SPsimSeq 2020,spsimseq,7.555555555555555,5.050847457627125,9,7.0,11
+blood_compact,fit,fit,SPsimSeq 2020,symsim,9.222222222222221,10.951807228915667,9,10.0,11
+blood_compact,fit,fit,Splatter 2017,hemosim,2.4285714285714284,1.2618015134593443,7,1.0,11
+blood_compact,fit,fit,Splatter 2017,muscat,5.285714285714286,5.769340616395735,7,6.0,11
+blood_compact,fit,fit,Splatter 2017,resampler,3.0,1.306003758718616,7,3.0,11
+blood_compact,fit,fit,Splatter 2017,scdesign2,5.0,2.60033848321828,7,5.0,11
+blood_compact,fit,fit,Splatter 2017,scmultisim,10.142857142857142,23.70078787664852,7,11.0,11
+blood_compact,fit,fit,Splatter 2017,scvi_default,3.857142857142857,1.675430480757559,7,4.0,11
+blood_compact,fit,fit,Splatter 2017,sparsim,8.785714285714286,13.139549777198049,7,9.0,11
+blood_compact,fit,fit,Splatter 2017,sparsim_repaired,2.642857142857143,1.2014604094884,7,2.0,11
+blood_compact,fit,fit,Splatter 2017,splat,8.285714285714286,13.400490085183735,7,8.0,11
+blood_compact,fit,fit,Splatter 2017,spsimseq,7.0,8.192699792706263,7,7.0,11
+blood_compact,fit,fit,Splatter 2017,symsim,9.571428571428571,23.502125914612385,7,10.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,hemosim,1.0,0.906048491259867,2,1.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,muscat,5.0,1.686182222850856,2,5.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,resampler,2.5,0.9905642524778187,2,2.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,scdesign2,2.5,0.9842358832934405,2,2.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,scmultisim,11.0,10.231561783294374,2,11.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,scvi_default,4.5,1.149605830939283,2,4.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,sparsim,10.0,8.675638612538783,2,10.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,sparsim_repaired,5.5,1.7070614693020676,2,6.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,splat,7.5,3.706560071914188,2,7.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,spsimseq,7.5,3.663547212078577,2,7.0,11
+blood_compact,fit,fit,ZINB-WaVE 2018,symsim,9.0,6.388346360229203,2,9.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),hemosim,2.5714285714285716,0.9384615384615353,7,1.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),muscat,7.285714285714286,3.3578947368421046,7,8.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),resampler,3.142857142857143,1.0868421052631596,7,3.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),scdesign2,7.0,5.835526315789472,7,6.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),scmultisim,9.142857142857142,10.345238095238088,7,11.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),scvi_default,4.142857142857143,0.850546780072904,7,4.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),sparsim,8.5,9.603773584905664,7,9.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),sparsim_repaired,2.642857142857143,0.923611111111111,7,2.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),splat,6.0,3.8055555555555554,7,5.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),spsimseq,7.0,5.809523809523804,7,6.0,11
+blood_compact,fit,fit,muscat 2020 (countsimQC),symsim,8.571428571428571,6.249999999999998,7,10.0,11
+blood_compact,fit,heldout,SimBench 2021,hemosim,1.9090909090909092,1.0434663230758203,11,1.0,11
+blood_compact,fit,heldout,SimBench 2021,muscat,6.7272727272727275,20.9541741457906,11,6.0,11
+blood_compact,fit,heldout,SimBench 2021,resampler,2.727272727272727,2.567356901904253,11,3.0,11
+blood_compact,fit,heldout,SimBench 2021,scdesign2,4.909090909090909,10.41332955207664,11,5.0,11
+blood_compact,fit,heldout,SimBench 2021,scmultisim,9.909090909090908,294.9942008487643,11,11.0,11
+blood_compact,fit,heldout,SimBench 2021,scvi_default,2.3636363636363638,1.7972659646656037,11,2.0,11
+blood_compact,fit,heldout,SimBench 2021,sparsim,8.681818181818182,217.18273688713552,11,9.0,11
+blood_compact,fit,heldout,SimBench 2021,sparsim_repaired,3.8636363636363638,3.5791810958788433,11,4.0,11
+blood_compact,fit,heldout,SimBench 2021,splat,7.818181818181818,98.8272455171514,11,8.0,11
+blood_compact,fit,heldout,SimBench 2021,spsimseq,7.545454545454546,93.64137639369723,11,7.0,11
+blood_compact,fit,heldout,SimBench 2021,symsim,9.545454545454545,189.6434035837181,11,10.0,11
+blood_compact,fit,heldout,scDesign2 2021,hemosim,2.4285714285714284,0.822040966994407,7,2.0,11
+blood_compact,fit,heldout,scDesign2 2021,muscat,7.428571428571429,1.9999595229371183,7,7.0,11
+blood_compact,fit,heldout,scDesign2 2021,resampler,1.4285714285714286,0.381477166022258,7,1.0,11
+blood_compact,fit,heldout,scDesign2 2021,scdesign2,3.4285714285714284,0.9475210337796447,7,4.0,11
+blood_compact,fit,heldout,scDesign2 2021,scmultisim,9.857142857142858,21.068054425697593,7,10.0,11
+blood_compact,fit,heldout,scDesign2 2021,scvi_default,3.142857142857143,0.5913309152109028,7,3.0,11
+blood_compact,fit,heldout,scDesign2 2021,sparsim,10.571428571428571,22.37739019842985,7,11.0,11
+blood_compact,fit,heldout,scDesign2 2021,sparsim_repaired,4.857142857142857,2.3155122038674074,7,5.0,11
+blood_compact,fit,heldout,scDesign2 2021,splat,7.0,3.183506808373442,7,6.0,11
+blood_compact,fit,heldout,scDesign2 2021,spsimseq,7.714285714285714,5.45580401779119,7,8.0,11
+blood_compact,fit,heldout,scDesign2 2021,symsim,8.142857142857142,7.396775542445421,7,9.0,11
+blood_compact,fit,heldout,scDesign3 2024,hemosim,2.8,0.8938855214647239,10,2.0,11
+blood_compact,fit,heldout,scDesign3 2024,muscat,7.4,3.149283603527237,10,6.0,11
+blood_compact,fit,heldout,scDesign3 2024,resampler,2.9,0.8404156143624404,10,3.0,11
+blood_compact,fit,heldout,scDesign3 2024,scdesign2,4.7,1.3726209817802024,10,5.0,11
+blood_compact,fit,heldout,scDesign3 2024,scmultisim,9.3,6.910755616065345,10,11.0,11
+blood_compact,fit,heldout,scDesign3 2024,scvi_default,2.65,0.935102473878774,10,1.0,11
+blood_compact,fit,heldout,scDesign3 2024,sparsim,9.15,8.605008336539694,10,10.0,11
+blood_compact,fit,heldout,scDesign3 2024,sparsim_repaired,4.4,1.1629647321073195,10,4.0,11
+blood_compact,fit,heldout,scDesign3 2024,splat,7.5,4.289353400222959,10,7.0,11
+blood_compact,fit,heldout,scDesign3 2024,spsimseq,7.5,6.234950584007199,10,7.0,11
+blood_compact,fit,heldout,scDesign3 2024,symsim,7.7,6.955431576247273,10,9.0,11
+blood_compact,heldout,fit,Crowell 2023,hemosim,2.7,0.943009118541035,10,2.0,11
+blood_compact,heldout,fit,Crowell 2023,muscat,7.0,2.3015839493136214,10,8.0,11
+blood_compact,heldout,fit,Crowell 2023,resampler,4.0,1.1153846153846172,10,4.0,11
+blood_compact,heldout,fit,Crowell 2023,scdesign2,6.0,2.036901042153914,10,5.0,11
+blood_compact,heldout,fit,Crowell 2023,scmultisim,9.1,8.28216774813746,10,10.0,11
+blood_compact,heldout,fit,Crowell 2023,scvi_default,2.1,0.776661197703034,10,1.0,11
+blood_compact,heldout,fit,Crowell 2023,sparsim,9.65,7.8692002566789805,10,11.0,11
+blood_compact,heldout,fit,Crowell 2023,sparsim_repaired,3.75,1.0459345300950371,10,3.0,11
+blood_compact,heldout,fit,Crowell 2023,splat,6.8,5.180272895467167,10,7.0,11
+blood_compact,heldout,fit,Crowell 2023,spsimseq,6.6,5.577358490566015,10,6.0,11
+blood_compact,heldout,fit,Crowell 2023,symsim,8.3,6.883593470405563,10,9.0,11
+blood_compact,heldout,fit,SPARSim 2020,hemosim,3.4,1.3408585223004268,5,3.0,11
+blood_compact,heldout,fit,SPARSim 2020,muscat,6.0,4.796574983540036,5,6.0,11
+blood_compact,heldout,fit,SPARSim 2020,resampler,1.6,1.142332524246852,5,1.0,11
+blood_compact,heldout,fit,SPARSim 2020,scdesign2,4.8,5.581307928722972,5,5.0,11
+blood_compact,heldout,fit,SPARSim 2020,scmultisim,9.6,14.763204923209226,5,10.0,11
+blood_compact,heldout,fit,SPARSim 2020,scvi_default,3.8,1.93416685702001,5,4.0,11
+blood_compact,heldout,fit,SPARSim 2020,sparsim,10.0,13.407884092395603,5,11.0,11
+blood_compact,heldout,fit,SPARSim 2020,sparsim_repaired,2.8,1.509951257153715,5,2.0,11
+blood_compact,heldout,fit,SPARSim 2020,splat,8.2,9.737189748356224,5,9.0,11
+blood_compact,heldout,fit,SPARSim 2020,spsimseq,7.8,10.744272603899331,5,7.0,11
+blood_compact,heldout,fit,SPARSim 2020,symsim,8.0,10.321969873416974,5,8.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,hemosim,1.7777777777777777,0.8620689655172485,9,1.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,muscat,6.444444444444445,2.0875211744776943,9,6.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,resampler,3.2222222222222223,1.0000000000000018,9,3.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,scdesign2,5.555555555555555,2.2337662337662327,9,5.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,scmultisim,9.333333333333334,7.199999999999992,9,11.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,scvi_default,2.5555555555555554,1.0412197686645661,9,2.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,sparsim,8.722222222222221,8.891692954784455,9,9.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,sparsim_repaired,3.611111111111111,1.2233310051069646,9,4.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,splat,8.11111111111111,6.945652173913053,9,8.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,spsimseq,7.444444444444445,3.6956521739130475,9,7.0,11
+blood_compact,heldout,fit,SPsimSeq 2020,symsim,9.222222222222221,6.946357989836247,9,10.0,11
+blood_compact,heldout,fit,Splatter 2017,hemosim,3.0,1.8153884579826314,7,3.0,11
+blood_compact,heldout,fit,Splatter 2017,muscat,5.857142857142857,5.365469614423687,7,6.0,11
+blood_compact,heldout,fit,Splatter 2017,resampler,1.7142857142857142,1.318461574388502,7,1.0,11
+blood_compact,heldout,fit,Splatter 2017,scdesign2,4.714285714285714,3.026722870141949,7,5.0,11
+blood_compact,heldout,fit,Splatter 2017,scmultisim,10.0,16.737616450918715,7,11.0,11
+blood_compact,heldout,fit,Splatter 2017,scvi_default,3.857142857142857,2.2900170219612352,7,4.0,11
+blood_compact,heldout,fit,Splatter 2017,sparsim,9.357142857142858,20.214006149233192,7,9.0,11
+blood_compact,heldout,fit,Splatter 2017,sparsim_repaired,2.7857142857142856,1.6870699742407909,7,2.0,11
+blood_compact,heldout,fit,Splatter 2017,splat,8.142857142857142,10.786583649545332,7,8.0,11
+blood_compact,heldout,fit,Splatter 2017,spsimseq,7.0,9.002381469603968,7,7.0,11
+blood_compact,heldout,fit,Splatter 2017,symsim,9.571428571428571,21.345923679779155,7,10.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,hemosim,1.5,1.125522879934659,2,1.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,muscat,4.0,1.7394185051071676,2,4.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,resampler,2.0,1.1699276620312276,2,2.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,scdesign2,3.5,1.2437642081556426,2,3.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,scmultisim,11.0,10.979037647407068,2,11.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,scvi_default,4.5,1.4017137676823586,2,5.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,sparsim,10.0,9.514248748223658,2,10.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,sparsim_repaired,5.5,1.808054730160809,2,6.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,splat,7.5,4.158134220116254,2,7.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,spsimseq,7.5,4.229031753909532,2,7.0,11
+blood_compact,heldout,fit,ZINB-WaVE 2018,symsim,9.0,6.876361665257633,2,9.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),hemosim,1.8571428571428572,0.9285714285714286,7,1.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),muscat,7.285714285714286,3.4574468085106393,7,8.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),resampler,2.857142857142857,0.9347826086956519,7,2.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),scdesign2,6.857142857142857,2.645283018867925,7,5.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),scmultisim,9.0,6.829566279780083,7,11.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),scvi_default,4.142857142857143,1.1209529627367132,7,4.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),sparsim,8.642857142857142,5.543478260869574,7,10.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),sparsim_repaired,3.2142857142857144,0.9464285714285734,7,3.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),splat,7.0,3.4148936170212787,7,7.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),spsimseq,6.857142857142857,5.765957446808513,7,5.0,11
+blood_compact,heldout,fit,muscat 2020 (countsimQC),symsim,8.285714285714286,7.5425531914893655,7,9.0,11
+blood_compact,heldout,heldout,SimBench 2021,hemosim,2.272727272727273,1.8652725059638815,11,1.0,11
+blood_compact,heldout,heldout,SimBench 2021,muscat,6.636363636363637,11.827189009203437,11,6.0,11
+blood_compact,heldout,heldout,SimBench 2021,resampler,2.272727272727273,2.422540515084256,11,1.0,11
+blood_compact,heldout,heldout,SimBench 2021,scdesign2,4.909090909090909,11.82982630467559,11,5.0,11
+blood_compact,heldout,heldout,SimBench 2021,scmultisim,9.909090909090908,227.00628200925632,11,11.0,11
+blood_compact,heldout,heldout,SimBench 2021,scvi_default,2.3636363636363638,2.3137936981258407,11,3.0,11
+blood_compact,heldout,heldout,SimBench 2021,sparsim,8.681818181818182,219.37700054981664,11,9.0,11
+blood_compact,heldout,heldout,SimBench 2021,sparsim_repaired,3.8636363636363638,4.375099456458966,11,4.0,11
+blood_compact,heldout,heldout,SimBench 2021,splat,7.909090909090909,74.15495068053775,11,8.0,11
+blood_compact,heldout,heldout,SimBench 2021,spsimseq,7.636363636363637,74.30332600660246,11,7.0,11
+blood_compact,heldout,heldout,SimBench 2021,symsim,9.545454545454545,169.27236207909374,11,10.0,11
+blood_compact,heldout,heldout,scDesign2 2021,hemosim,3.7142857142857144,1.4051012783448629,7,3.0,11
+blood_compact,heldout,heldout,scDesign2 2021,muscat,5.714285714285714,2.519259427983998,7,6.0,11
+blood_compact,heldout,heldout,scDesign2 2021,resampler,2.7142857142857144,1.221781087495234,7,2.0,11
+blood_compact,heldout,heldout,scDesign2 2021,scdesign2,2.5714285714285716,1.5006496415549233,7,1.0,11
+blood_compact,heldout,heldout,scDesign2 2021,scmultisim,9.714285714285714,17.061697954857273,7,10.0,11
+blood_compact,heldout,heldout,scDesign2 2021,scvi_default,3.857142857142857,1.320978455314128,7,4.0,11
+blood_compact,heldout,heldout,scDesign2 2021,sparsim,10.714285714285714,19.25985902936336,7,11.0,11
+blood_compact,heldout,heldout,scDesign2 2021,sparsim_repaired,5.0,3.8469008399298867,7,5.0,11
+blood_compact,heldout,heldout,scDesign2 2021,splat,6.714285714285714,5.57467572189258,7,7.0,11
+blood_compact,heldout,heldout,scDesign2 2021,spsimseq,7.857142857142857,8.006755251706377,7,9.0,11
+blood_compact,heldout,heldout,scDesign2 2021,symsim,7.428571428571429,7.3671920145154655,7,8.0,11
+blood_compact,heldout,heldout,scDesign3 2024,hemosim,2.15,0.9898345153664301,10,1.0,11
+blood_compact,heldout,heldout,scDesign3 2024,muscat,7.4,3.3774693849627164,10,6.0,11
+blood_compact,heldout,heldout,scDesign3 2024,resampler,3.0,1.1967514296123547,10,3.0,11
+blood_compact,heldout,heldout,scDesign3 2024,scdesign2,4.6,1.7700892857142847,10,4.0,11
+blood_compact,heldout,heldout,scDesign3 2024,scmultisim,9.4,14.027173913043512,10,11.0,11
+blood_compact,heldout,heldout,scDesign3 2024,scvi_default,2.65,1.083417253882466,10,2.0,11
+blood_compact,heldout,heldout,scDesign3 2024,sparsim,9.35,13.106953568229347,10,10.0,11
+blood_compact,heldout,heldout,scDesign3 2024,sparsim_repaired,4.75,1.6803103196327749,10,5.0,11
+blood_compact,heldout,heldout,scDesign3 2024,splat,7.6,6.772826086956525,10,8.0,11
+blood_compact,heldout,heldout,scDesign3 2024,spsimseq,7.4,6.016312056737587,10,6.0,11
+blood_compact,heldout,heldout,scDesign3 2024,symsim,7.7,11.217705167173277,10,9.0,11
+blood_compact_1k,fit,fit,Crowell 2023,hemosim,2.6,0.9791666666666681,10,2.0,5
+blood_compact_1k,fit,fit,Crowell 2023,resampler,3.0,1.2185286103542237,10,3.0,5
+blood_compact_1k,fit,fit,Crowell 2023,scdesign3,4.6,2.3645833333333357,10,5.0,5
+blood_compact_1k,fit,fit,Crowell 2023,scvi_default,1.8,0.8333333333333361,10,1.0,5
+blood_compact_1k,fit,fit,Crowell 2023,zinbwave,3.0,1.2159090909090935,10,3.0,5
+blood_compact_1k,fit,fit,SPARSim 2020,hemosim,3.4,1.4878471327070428,5,4.0,5
+blood_compact_1k,fit,fit,SPARSim 2020,resampler,2.6,1.2640735049962337,5,2.0,5
+blood_compact_1k,fit,fit,SPARSim 2020,scdesign3,5.0,5.464891530117694,5,5.0,5
+blood_compact_1k,fit,fit,SPARSim 2020,scvi_default,2.6,1.3928413063430034,5,2.0,5
+blood_compact_1k,fit,fit,SPARSim 2020,zinbwave,1.4,0.9833055174990658,5,1.0,5
+blood_compact_1k,fit,fit,SPsimSeq 2020,hemosim,3.111111111111111,0.9999999999999987,9,3.0,5
+blood_compact_1k,fit,fit,SPsimSeq 2020,resampler,2.0,1.0389953637827685,9,1.0,5
+blood_compact_1k,fit,fit,SPsimSeq 2020,scdesign3,4.555555555555555,2.0416666666666714,9,5.0,5
+blood_compact_1k,fit,fit,SPsimSeq 2020,scvi_default,2.111111111111111,0.9637907912382646,9,2.0,5
+blood_compact_1k,fit,fit,SPsimSeq 2020,zinbwave,3.2222222222222223,1.2447995943475902,9,4.0,5
+blood_compact_1k,fit,fit,Splatter 2017,hemosim,2.7142857142857144,1.1120872930711192,7,3.0,5
+blood_compact_1k,fit,fit,Splatter 2017,resampler,2.0,1.053146587723078,7,1.0,5
+blood_compact_1k,fit,fit,Splatter 2017,scdesign3,5.0,3.287981899928899,7,5.0,5
+blood_compact_1k,fit,fit,Splatter 2017,scvi_default,2.5714285714285716,1.023867399469626,7,2.0,5
+blood_compact_1k,fit,fit,Splatter 2017,zinbwave,2.7142857142857144,1.0492358910593245,7,3.0,5
+blood_compact_1k,fit,fit,ZINB-WaVE 2018,hemosim,1.5,0.9424497494768274,2,1.0,5
+blood_compact_1k,fit,fit,ZINB-WaVE 2018,resampler,3.0,1.0156475023730358,2,3.0,5
+blood_compact_1k,fit,fit,ZINB-WaVE 2018,scdesign3,4.5,1.1753090655577572,2,4.0,5
+blood_compact_1k,fit,fit,ZINB-WaVE 2018,scvi_default,4.5,1.158784010858794,2,4.0,5
+blood_compact_1k,fit,fit,ZINB-WaVE 2018,zinbwave,1.5,0.9624784881293601,2,1.0,5
+blood_compact_1k,fit,fit,muscat 2020 (countsimQC),hemosim,2.857142857142857,1.0,7,3.0,5
+blood_compact_1k,fit,fit,muscat 2020 (countsimQC),resampler,2.2857142857142856,0.8148148148148143,7,2.0,5
+blood_compact_1k,fit,fit,muscat 2020 (countsimQC),scdesign3,5.0,2.9446022727272725,7,5.0,5
+blood_compact_1k,fit,fit,muscat 2020 (countsimQC),scvi_default,2.0,0.8181818181818189,7,1.0,5
+blood_compact_1k,fit,fit,muscat 2020 (countsimQC),zinbwave,2.857142857142857,1.0987654320987652,7,3.0,5
+blood_compact_1k,fit,heldout,SimBench 2021,hemosim,2.909090909090909,1.3989622271612294,11,4.0,5
+blood_compact_1k,fit,heldout,SimBench 2021,resampler,2.3636363636363638,1.3224956679607154,11,2.0,5
+blood_compact_1k,fit,heldout,SimBench 2021,scdesign3,5.0,14.424550876014376,11,5.0,5
+blood_compact_1k,fit,heldout,SimBench 2021,scvi_default,2.6363636363636362,1.9290239572573684,11,3.0,5
+blood_compact_1k,fit,heldout,SimBench 2021,zinbwave,2.090909090909091,1.3855420350387484,11,1.0,5
+blood_compact_1k,fit,heldout,scDesign2 2021,hemosim,3.142857142857143,0.6704625396003656,7,4.0,5
+blood_compact_1k,fit,heldout,scDesign2 2021,resampler,1.7142857142857142,0.5067359200460567,7,1.0,5
+blood_compact_1k,fit,heldout,scDesign2 2021,scdesign3,4.285714285714286,2.619505991287011,7,5.0,5
+blood_compact_1k,fit,heldout,scDesign2 2021,scvi_default,2.857142857142857,0.43523541297349033,7,2.0,5
+blood_compact_1k,fit,heldout,scDesign2 2021,zinbwave,3.0,0.6873052392612906,7,3.0,5
+blood_compact_1k,fit,heldout,scDesign3 2024,hemosim,3.0,0.9424714883788068,10,3.0,5
+blood_compact_1k,fit,heldout,scDesign3 2024,resampler,2.4,0.831877127604284,10,1.0,5
+blood_compact_1k,fit,heldout,scDesign3 2024,scdesign3,3.5,1.5259986362996276,10,4.0,5
+blood_compact_1k,fit,heldout,scDesign3 2024,scvi_default,2.6,0.8010077682133117,10,2.0,5
+blood_compact_1k,fit,heldout,scDesign3 2024,zinbwave,3.5,1.1804139270574976,10,4.0,5
+blood_compact_1k,heldout,fit,Crowell 2023,hemosim,2.1,0.7959677419354827,10,1.0,5
+blood_compact_1k,heldout,fit,Crowell 2023,resampler,2.3,1.0218108504398833,10,2.0,5
+blood_compact_1k,heldout,fit,Crowell 2023,scdesign3,5.0,1.9632925472747509,10,5.0,5
+blood_compact_1k,heldout,fit,Crowell 2023,scvi_default,2.6,1.0104665071770336,10,3.0,5
+blood_compact_1k,heldout,fit,Crowell 2023,zinbwave,3.0,1.0969827586206904,10,4.0,5
+blood_compact_1k,heldout,fit,SPARSim 2020,hemosim,3.2,1.4302745098039191,5,3.0,5
+blood_compact_1k,heldout,fit,SPARSim 2020,resampler,2.2,1.2216123040919917,5,2.0,5
+blood_compact_1k,heldout,fit,SPARSim 2020,scdesign3,4.8,5.181602232455164,5,5.0,5
+blood_compact_1k,heldout,fit,SPARSim 2020,scvi_default,3.2,1.534951299574881,5,3.0,5
+blood_compact_1k,heldout,fit,SPARSim 2020,zinbwave,1.6,1.092347338935574,5,1.0,5
+blood_compact_1k,heldout,fit,SPsimSeq 2020,hemosim,1.8888888888888888,0.7419354838709674,9,1.0,5
+blood_compact_1k,heldout,fit,SPsimSeq 2020,resampler,2.0,1.0089776086127882,9,2.0,5
+blood_compact_1k,heldout,fit,SPsimSeq 2020,scdesign3,4.222222222222222,1.6764705882352928,9,5.0,5
+blood_compact_1k,heldout,fit,SPsimSeq 2020,scvi_default,3.111111111111111,1.0340909090909092,9,3.0,5
+blood_compact_1k,heldout,fit,SPsimSeq 2020,zinbwave,3.7777777777777777,1.1056733428922805,9,4.0,5
+blood_compact_1k,heldout,fit,Splatter 2017,hemosim,3.142857142857143,1.1434612173246779,7,4.0,5
+blood_compact_1k,heldout,fit,Splatter 2017,resampler,1.8571428571428572,0.9900546537351498,7,1.0,5
+blood_compact_1k,heldout,fit,Splatter 2017,scdesign3,5.0,2.1253250723014956,7,5.0,5
+blood_compact_1k,heldout,fit,Splatter 2017,scvi_default,3.0,1.0498642345911617,7,3.0,5
+blood_compact_1k,heldout,fit,Splatter 2017,zinbwave,2.0,0.9787249362262506,7,2.0,5
+blood_compact_1k,heldout,fit,ZINB-WaVE 2018,hemosim,2.5,1.0931434858468263,2,3.0,5
+blood_compact_1k,heldout,fit,ZINB-WaVE 2018,resampler,2.0,1.0963376178756377,2,1.0,5
+blood_compact_1k,heldout,fit,ZINB-WaVE 2018,scdesign3,4.0,1.3437049484789072,2,4.0,5
+blood_compact_1k,heldout,fit,ZINB-WaVE 2018,scvi_default,4.5,1.394973389436068,2,5.0,5
+blood_compact_1k,heldout,fit,ZINB-WaVE 2018,zinbwave,2.0,1.1120859146363653,2,1.0,5
+blood_compact_1k,heldout,fit,muscat 2020 (countsimQC),hemosim,2.2857142857142856,0.8500000000000016,7,2.0,5
+blood_compact_1k,heldout,fit,muscat 2020 (countsimQC),resampler,1.8571428571428572,0.9333333333333333,7,1.0,5
+blood_compact_1k,heldout,fit,muscat 2020 (countsimQC),scdesign3,5.0,2.1363636363636385,7,5.0,5
+blood_compact_1k,heldout,fit,muscat 2020 (countsimQC),scvi_default,2.5714285714285716,1.0073183481442762,7,3.0,5
+blood_compact_1k,heldout,fit,muscat 2020 (countsimQC),zinbwave,3.2857142857142856,1.138522427440634,7,4.0,5
+blood_compact_1k,heldout,heldout,SimBench 2021,hemosim,2.8181818181818183,1.4438425557562538,11,3.0,5
+blood_compact_1k,heldout,heldout,SimBench 2021,resampler,2.8181818181818183,1.5606769422775377,11,3.0,5
+blood_compact_1k,heldout,heldout,SimBench 2021,scdesign3,4.909090909090909,8.405886752597764,11,5.0,5
+blood_compact_1k,heldout,heldout,SimBench 2021,scvi_default,2.5454545454545454,1.4911692599785964,11,2.0,5
+blood_compact_1k,heldout,heldout,SimBench 2021,zinbwave,1.9090909090909092,1.2323984464427853,11,1.0,5
+blood_compact_1k,heldout,heldout,scDesign2 2021,hemosim,2.4285714285714284,1.0222324750741276,7,1.0,5
+blood_compact_1k,heldout,heldout,scDesign2 2021,resampler,2.4285714285714284,1.1311396622311192,7,1.0,5
+blood_compact_1k,heldout,heldout,scDesign2 2021,scdesign3,3.4285714285714284,2.381696173608638,7,4.0,5
+blood_compact_1k,heldout,heldout,scDesign2 2021,scvi_default,3.2857142857142856,1.242205979168241,7,3.0,5
+blood_compact_1k,heldout,heldout,scDesign2 2021,zinbwave,3.4285714285714284,1.4241174436510058,7,4.0,5
+blood_compact_1k,heldout,heldout,scDesign3 2024,hemosim,2.5,0.9770859716032196,10,3.0,5
+blood_compact_1k,heldout,heldout,scDesign3 2024,resampler,2.1,1.0838838610824797,10,1.0,5
+blood_compact_1k,heldout,heldout,scDesign3 2024,scdesign3,4.3,1.8785266457680272,10,5.0,5
+blood_compact_1k,heldout,heldout,scDesign3 2024,scvi_default,2.4,1.0818099472990776,10,2.0,5
+blood_compact_1k,heldout,heldout,scDesign3 2024,zinbwave,3.7,1.2346982758620697,10,4.0,5
+human_flu_abx,fit,fit,Crowell 2023,hemosim,2.7,0.5937848383500549,10,2.0,10
+human_flu_abx,fit,fit,Crowell 2023,muscat,5.5,0.7369565217391317,10,6.0,10
+human_flu_abx,fit,fit,Crowell 2023,resampler,4.8,0.7254428341384878,10,5.0,10
+human_flu_abx,fit,fit,Crowell 2023,scdesign2,3.6,0.6189415538132572,10,4.0,10
+human_flu_abx,fit,fit,Crowell 2023,scmultisim,8.7,6.7731481481481595,10,9.0,10
+human_flu_abx,fit,fit,Crowell 2023,scvi_default,2.5,0.43450074515648274,10,1.0,10
+human_flu_abx,fit,fit,Crowell 2023,sparsim_repaired,3.3,0.5350278910607974,10,3.0,10
+human_flu_abx,fit,fit,Crowell 2023,splat,7.9,7.297302737520127,10,8.0,10
+human_flu_abx,fit,fit,Crowell 2023,spsimseq,7.2,2.2514619883040927,10,7.0,10
+human_flu_abx,fit,fit,Crowell 2023,symsim,8.8,10.483205388613396,10,10.0,10
+human_flu_abx,fit,fit,SPARSim 2020,hemosim,3.8,1.1581883935731807,5,3.0,10
+human_flu_abx,fit,fit,SPARSim 2020,muscat,6.4,6.031671786909439,5,6.0,10
+human_flu_abx,fit,fit,SPARSim 2020,resampler,1.2,0.5318884530900851,5,1.0,10
+human_flu_abx,fit,fit,SPARSim 2020,scdesign2,3.8,2.1200496780909255,5,3.0,10
+human_flu_abx,fit,fit,SPARSim 2020,scmultisim,8.4,14.482007899063442,5,8.0,10
+human_flu_abx,fit,fit,SPARSim 2020,scvi_default,4.0,1.1899011742713528,5,5.0,10
+human_flu_abx,fit,fit,SPARSim 2020,sparsim_repaired,2.2,0.6715629207410985,5,2.0,10
+human_flu_abx,fit,fit,SPARSim 2020,splat,9.2,16.01977800974852,5,9.0,10
+human_flu_abx,fit,fit,SPARSim 2020,spsimseq,6.6,5.3370428312002085,5,7.0,10
+human_flu_abx,fit,fit,SPARSim 2020,symsim,9.4,19.609052597356815,5,10.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,hemosim,2.7777777777777777,0.6203703703703739,9,1.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,muscat,3.888888888888889,0.9782232942909721,9,4.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,resampler,4.222222222222222,0.8421052631578945,9,5.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,scdesign2,4.777777777777778,1.0976831346345601,9,6.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,scmultisim,8.666666666666666,7.092105263157902,9,9.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,scvi_default,3.0,0.5921052631578946,9,3.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,sparsim_repaired,2.7777777777777777,0.7915387239849881,9,1.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,splat,8.777777777777779,7.3260869565217375,9,10.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,spsimseq,7.666666666666667,2.305555555555564,9,7.0,10
+human_flu_abx,fit,fit,SPsimSeq 2020,symsim,8.444444444444445,9.986842105263163,9,8.0,10
+human_flu_abx,fit,fit,Splatter 2017,hemosim,3.2857142857142856,1.0125553004193901,7,3.0,10
+human_flu_abx,fit,fit,Splatter 2017,muscat,6.857142857142857,14.161749215421276,7,7.0,10
+human_flu_abx,fit,fit,Splatter 2017,resampler,1.4285714285714286,0.8414412460015221,7,1.0,10
+human_flu_abx,fit,fit,Splatter 2017,scdesign2,4.142857142857143,1.2194361869774129,7,4.0,10
+human_flu_abx,fit,fit,Splatter 2017,scmultisim,8.714285714285714,18.028503927396827,7,9.0,10
+human_flu_abx,fit,fit,Splatter 2017,scvi_default,4.142857142857143,1.3621526044518923,7,4.0,10
+human_flu_abx,fit,fit,Splatter 2017,sparsim_repaired,2.0,0.8577557091207079,7,2.0,10
+human_flu_abx,fit,fit,Splatter 2017,splat,8.285714285714286,36.12066939155127,7,8.0,10
+human_flu_abx,fit,fit,Splatter 2017,spsimseq,6.714285714285714,8.922945872327167,7,6.0,10
+human_flu_abx,fit,fit,Splatter 2017,symsim,9.428571428571429,24.62078348469907,7,10.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,hemosim,2.0,0.8342398566440002,2,2.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,muscat,6.0,1.4367396532172796,2,6.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,resampler,4.0,0.9591437064234491,2,4.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,scdesign2,1.0,0.8017947684950992,2,1.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,scmultisim,10.0,8.731852171546484,2,10.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,scvi_default,4.5,1.0260967913629042,2,5.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,sparsim_repaired,3.5,0.9001890258131705,2,3.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,splat,8.0,4.795120528326848,2,8.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,spsimseq,7.0,2.2820087483749965,2,7.0,10
+human_flu_abx,fit,fit,ZINB-WaVE 2018,symsim,9.0,6.187163000101933,2,9.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),hemosim,3.5714285714285716,0.6640000000000006,7,3.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),muscat,4.571428571428571,0.7470355731225298,7,5.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),resampler,5.285714285714286,0.8239999999999998,7,6.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),scdesign2,4.142857142857143,1.5263157894736856,7,4.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),scmultisim,8.142857142857142,4.932230102442867,7,8.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),scvi_default,2.857142857142857,0.5921052631578946,7,1.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),sparsim_repaired,3.142857142857143,0.48717948717948645,7,2.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),splat,8.714285714285714,4.330181245074863,7,10.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),spsimseq,6.285714285714286,2.197368421052632,7,7.0,10
+human_flu_abx,fit,fit,muscat 2020 (countsimQC),symsim,8.285714285714286,5.6080000000000005,7,9.0,10
+human_flu_abx,fit,heldout,SimBench 2021,hemosim,2.8181818181818183,1.447782313853017,11,3.0,10
+human_flu_abx,fit,heldout,SimBench 2021,muscat,6.909090909090909,132.56307829290225,11,6.0,10
+human_flu_abx,fit,heldout,SimBench 2021,resampler,2.1818181818181817,0.8200024977194752,11,1.0,10
+human_flu_abx,fit,heldout,SimBench 2021,scdesign2,4.090909090909091,3.7183183312968073,11,5.0,10
+human_flu_abx,fit,heldout,SimBench 2021,scmultisim,8.636363636363637,463.9149336605722,11,9.0,10
+human_flu_abx,fit,heldout,SimBench 2021,scvi_default,3.5454545454545454,2.090591923725883,11,4.0,10
+human_flu_abx,fit,heldout,SimBench 2021,sparsim_repaired,2.4545454545454546,0.9167008902461794,11,2.0,10
+human_flu_abx,fit,heldout,SimBench 2021,splat,8.454545454545455,455.48126500073425,11,8.0,10
+human_flu_abx,fit,heldout,SimBench 2021,spsimseq,6.909090909090909,136.98982808099657,11,6.0,10
+human_flu_abx,fit,heldout,SimBench 2021,symsim,9.0,537.9424588293936,11,10.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,hemosim,3.2857142857142856,0.7117096928909665,7,3.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,muscat,7.857142857142857,13.026852492174157,7,8.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,resampler,1.4285714285714286,0.524690829653151,7,1.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,scdesign2,3.0,0.6627050962275153,7,2.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,scmultisim,9.714285714285714,35.602992528345446,7,10.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,scvi_default,3.2857142857142856,0.8810743375522319,7,3.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,sparsim_repaired,4.142857142857143,0.7981185085473739,7,5.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,splat,7.571428571428571,12.199510562812861,7,7.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,spsimseq,6.142857142857143,4.269540015085373,7,6.0,10
+human_flu_abx,fit,heldout,scDesign2 2021,symsim,8.571428571428571,16.517690446366053,7,9.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,hemosim,2.9,0.7173640678190323,10,2.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,muscat,6.1,1.4352200484996747,10,6.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,resampler,3.7,0.9370717513102976,10,4.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,scdesign2,2.7,0.6641180091848657,10,1.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,scmultisim,8.3,6.930311890838192,10,8.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,scvi_default,3.2,0.8853456793062612,10,3.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,sparsim_repaired,4.2,1.0507027887394227,10,5.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,splat,8.5,8.161455911978926,10,9.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,spsimseq,6.9,2.286666666666667,10,7.0,10
+human_flu_abx,fit,heldout,scDesign3 2024,symsim,8.5,8.567405857740589,10,9.0,10
+human_flu_abx,heldout,fit,Crowell 2023,hemosim,1.9,0.8969594594594614,10,1.0,10
+human_flu_abx,heldout,fit,Crowell 2023,muscat,4.4,1.1740670844609031,10,5.0,10
+human_flu_abx,heldout,fit,Crowell 2023,resampler,3.15,1.1820945945945915,10,2.0,10
+human_flu_abx,heldout,fit,Crowell 2023,scdesign2,4.3,1.682662538699692,10,4.0,10
+human_flu_abx,heldout,fit,Crowell 2023,scmultisim,8.6,8.524048468629196,10,9.0,10
+human_flu_abx,heldout,fit,Crowell 2023,scvi_default,3.8,1.1632359240506223,10,3.0,10
+human_flu_abx,heldout,fit,Crowell 2023,sparsim_repaired,4.65,1.3002906976744182,10,6.0,10
+human_flu_abx,heldout,fit,Crowell 2023,splat,7.9,8.771929824561397,10,8.0,10
+human_flu_abx,heldout,fit,Crowell 2023,spsimseq,7.5,4.123754530128506,10,7.0,10
+human_flu_abx,heldout,fit,Crowell 2023,symsim,8.8,10.960682957393477,10,10.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,hemosim,2.4,1.1575450961410159,5,2.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,muscat,6.4,5.441724981375468,5,6.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,resampler,1.8,1.0125525418081676,5,1.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,scdesign2,3.6,2.1903453788943787,5,4.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,scmultisim,8.4,13.852744998120187,5,8.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,scvi_default,4.4,1.3995193963186021,5,5.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,sparsim_repaired,2.8,1.1150182117108147,5,3.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,splat,9.2,15.245604368505553,5,9.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,spsimseq,6.6,5.449988360882372,5,7.0,10
+human_flu_abx,heldout,fit,SPARSim 2020,symsim,9.4,19.627178871953742,5,10.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,hemosim,2.4444444444444446,0.9739862884722819,9,1.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,muscat,3.111111111111111,1.1,9,3.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,resampler,2.7222222222222223,0.958133853332125,9,2.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,scdesign2,5.666666666666667,1.7803099361896053,9,6.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,scmultisim,8.666666666666666,9.5438596491228,9,9.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,scvi_default,4.222222222222222,0.9848451759370661,9,5.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,sparsim_repaired,3.611111111111111,1.1754385964912262,9,4.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,splat,8.777777777777779,4.017310368823943,9,10.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,spsimseq,7.666666666666667,4.941176470588228,9,7.0,10
+human_flu_abx,heldout,fit,SPsimSeq 2020,symsim,8.11111111111111,13.403508771929811,9,8.0,10
+human_flu_abx,heldout,fit,Splatter 2017,hemosim,2.857142857142857,1.0883076683208415,7,3.0,10
+human_flu_abx,heldout,fit,Splatter 2017,muscat,6.857142857142857,11.391522166840359,7,7.0,10
+human_flu_abx,heldout,fit,Splatter 2017,resampler,1.4285714285714286,1.1343684488766577,7,1.0,10
+human_flu_abx,heldout,fit,Splatter 2017,scdesign2,4.142857142857143,1.2147955472840064,7,4.0,10
+human_flu_abx,heldout,fit,Splatter 2017,scmultisim,8.714285714285714,16.308758233004717,7,9.0,10
+human_flu_abx,heldout,fit,Splatter 2017,scvi_default,4.142857142857143,1.4450044881089188,7,4.0,10
+human_flu_abx,heldout,fit,Splatter 2017,sparsim_repaired,2.4285714285714284,1.1537075592506267,7,2.0,10
+human_flu_abx,heldout,fit,Splatter 2017,splat,8.285714285714286,28.69834969404796,7,8.0,10
+human_flu_abx,heldout,fit,Splatter 2017,spsimseq,6.714285714285714,7.330657149316708,7,6.0,10
+human_flu_abx,heldout,fit,Splatter 2017,symsim,9.428571428571429,22.768212950252646,7,10.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,hemosim,1.0,0.9722194787485348,2,1.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,muscat,6.0,1.7483242658101352,2,6.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,resampler,2.0,1.0512577590287646,2,2.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,scdesign2,3.0,1.1023109713181198,2,3.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,scmultisim,10.0,10.19820782443302,2,10.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,scvi_default,5.0,1.2790178956441318,2,5.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,sparsim_repaired,4.0,1.1478229880260995,2,4.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,splat,8.0,5.653139146407229,2,8.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,spsimseq,7.0,3.034176376001442,2,7.0,10
+human_flu_abx,heldout,fit,ZINB-WaVE 2018,symsim,9.0,7.340005226371636,2,9.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),hemosim,2.2857142857142856,0.9189189189189136,7,1.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),muscat,4.142857142857143,1.13513513513513,7,5.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),resampler,3.857142857142857,1.1891891891891901,7,3.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),scdesign2,5.428571428571429,2.053571428571429,7,6.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),scmultisim,8.142857142857142,9.5438596491228,7,8.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),scvi_default,3.4285714285714284,1.037974683544304,7,2.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),sparsim_repaired,3.857142857142857,1.128205128205125,7,3.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),splat,8.714285714285714,7.421476510067104,7,10.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),spsimseq,6.857142857142857,5.820512820512795,7,7.0,10
+human_flu_abx,heldout,fit,muscat 2020 (countsimQC),symsim,8.285714285714286,13.403508771929811,7,9.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,hemosim,2.8181818181818183,1.75277938102412,11,3.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,muscat,7.0,115.81750014667453,11,7.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,resampler,1.6363636363636365,1.3096069906611616,11,1.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,scdesign2,3.909090909090909,3.181317064391715,11,4.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,scmultisim,8.545454545454545,322.28952743983785,11,9.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,scvi_default,4.0,2.8422337816207177,11,5.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,sparsim_repaired,2.727272727272727,1.5077816388185463,11,2.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,splat,8.454545454545455,350.686668783644,11,8.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,spsimseq,6.909090909090909,93.62799562272107,11,6.0,10
+human_flu_abx,heldout,heldout,SimBench 2021,symsim,9.0,368.1025304719734,11,10.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,hemosim,3.5714285714285716,1.2737171804482104,7,4.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,muscat,7.857142857142857,14.122839302776395,7,8.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,resampler,1.5714285714285714,1.1270656491041593,7,1.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,scdesign2,2.7142857142857144,1.290409182244913,7,2.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,scmultisim,9.714285714285714,29.15286707409795,7,10.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,scvi_default,2.7142857142857144,1.1581262531593448,7,2.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,sparsim_repaired,4.571428571428571,1.6211083269639066,7,5.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,splat,7.428571428571429,13.732437433876553,7,7.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,spsimseq,6.285714285714286,5.124512549826793,7,6.0,10
+human_flu_abx,heldout,heldout,scDesign2 2021,symsim,8.571428571428571,13.740917296749448,7,9.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,hemosim,1.9,0.8448761261261277,10,1.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,muscat,5.9,1.571259544209361,10,6.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,resampler,3.0,1.0155592828198532,10,2.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,scdesign2,4.1,1.3131127450980398,10,4.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,scmultisim,7.9,12.074013157894743,10,8.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,scvi_default,3.9,1.0674769234629273,10,3.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,sparsim_repaired,4.7,1.1693638165180391,10,5.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,splat,8.2,9.818452380952383,10,9.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,spsimseq,6.8,4.158125692137322,10,7.0,10
+human_flu_abx,heldout,heldout,scDesign3 2024,symsim,8.6,10.960682957393477,10,10.0,10
+human_h5n1,fit,fit,Crowell 2023,hemosim,2.4,0.3599643840051818,10,1.0,11
+human_h5n1,fit,fit,Crowell 2023,muscat,7.2,2.823892792294938,10,7.0,11
+human_h5n1,fit,fit,Crowell 2023,resampler,2.7,0.5097446586763926,10,2.0,11
+human_h5n1,fit,fit,Crowell 2023,scdesign2,5.5,1.096153846153846,10,6.0,11
+human_h5n1,fit,fit,Crowell 2023,scmultisim,9.8,3.669517163580764,10,11.0,11
+human_h5n1,fit,fit,Crowell 2023,scvi_default,5.0,1.1553406921303304,10,5.0,11
+human_h5n1,fit,fit,Crowell 2023,sparsim_repaired,3.7,0.5685343002594574,10,3.0,11
+human_h5n1,fit,fit,Crowell 2023,splat,8.4,3.2416751662105407,10,9.0,11
+human_h5n1,fit,fit,Crowell 2023,spsimseq,7.5,2.8999728123922446,10,8.0,11
+human_h5n1,fit,fit,Crowell 2023,symsim,9.7,4.567360069471852,10,10.0,11
+human_h5n1,fit,fit,Crowell 2023,zinbwave,4.1,0.7135656041512217,10,4.0,11
+human_h5n1,fit,fit,SPARSim 2020,hemosim,3.2,0.6651664592848803,5,4.0,11
+human_h5n1,fit,fit,SPARSim 2020,muscat,7.4,2.997682731570162,5,7.0,11
+human_h5n1,fit,fit,SPARSim 2020,resampler,2.6,0.5319992629309206,5,2.0,11
+human_h5n1,fit,fit,SPARSim 2020,scdesign2,5.4,1.2123639241388717,5,6.0,11
+human_h5n1,fit,fit,SPARSim 2020,scmultisim,9.6,6.653444711991022,5,9.0,11
+human_h5n1,fit,fit,SPARSim 2020,scvi_default,5.2,1.2428334727712698,5,5.0,11
+human_h5n1,fit,fit,SPARSim 2020,sparsim_repaired,1.8,0.4866158467233495,5,1.0,11
+human_h5n1,fit,fit,SPARSim 2020,splat,9.8,6.627414689758272,5,10.0,11
+human_h5n1,fit,fit,SPARSim 2020,spsimseq,7.6,3.3760717808570315,5,8.0,11
+human_h5n1,fit,fit,SPARSim 2020,symsim,10.6,10.956588490413337,5,11.0,11
+human_h5n1,fit,fit,SPARSim 2020,zinbwave,2.8,0.6184917750687485,5,3.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,hemosim,1.8888888888888888,0.4158415841584163,9,1.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,muscat,7.888888888888889,3.141509433962264,9,7.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,resampler,3.7777777777777777,0.5283018867924513,9,4.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,scdesign2,4.888888888888889,1.0535219051279567,9,6.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,scmultisim,10.0,3.702970297029708,9,11.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,scvi_default,4.222222222222222,1.0,9,5.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,sparsim_repaired,2.888888888888889,0.5940594059405954,9,2.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,splat,9.222222222222221,3.916317991631794,9,9.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,spsimseq,8.0,2.991631799163175,9,8.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,symsim,9.777777777777779,8.584158415841594,9,10.0,11
+human_h5n1,fit,fit,SPsimSeq 2020,zinbwave,3.4444444444444446,0.7323943661971835,9,3.0,11
+human_h5n1,fit,fit,Splatter 2017,hemosim,2.857142857142857,0.618193859910587,7,3.0,11
+human_h5n1,fit,fit,Splatter 2017,muscat,7.428571428571429,2.646442998860629,7,7.0,11
+human_h5n1,fit,fit,Splatter 2017,resampler,2.142857142857143,0.5734419388656565,7,2.0,11
+human_h5n1,fit,fit,Splatter 2017,scdesign2,5.714285714285714,1.3052845628932137,7,6.0,11
+human_h5n1,fit,fit,Splatter 2017,scmultisim,10.142857142857142,7.783310044282138,7,10.0,11
+human_h5n1,fit,fit,Splatter 2017,scvi_default,5.142857142857143,1.1672237269981873,7,5.0,11
+human_h5n1,fit,fit,Splatter 2017,sparsim_repaired,1.5714285714285714,0.40825555934367685,7,1.0,11
+human_h5n1,fit,fit,Splatter 2017,splat,9.142857142857142,9.47052908736537,7,9.0,11
+human_h5n1,fit,fit,Splatter 2017,spsimseq,8.0,2.8944328656626066,7,8.0,11
+human_h5n1,fit,fit,Splatter 2017,symsim,10.285714285714286,10.005519683697129,7,11.0,11
+human_h5n1,fit,fit,Splatter 2017,zinbwave,3.5714285714285716,0.6192977053752704,7,4.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,hemosim,2.0,0.7424082878952476,2,1.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,muscat,8.0,4.121362685767359,2,8.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,resampler,4.0,0.7792078674417505,2,4.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,scdesign2,2.0,0.7547123354584858,2,1.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,scmultisim,11.0,9.669577543520347,2,11.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,scvi_default,6.0,1.1672855873338013,2,6.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,sparsim_repaired,5.0,0.903243768102094,2,5.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,splat,9.0,5.014058608011775,2,9.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,spsimseq,7.0,2.8194238156038933,2,7.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,symsim,10.0,7.015247702776537,2,10.0,11
+human_h5n1,fit,fit,ZINB-WaVE 2018,zinbwave,2.0,0.7592160171341127,2,1.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),hemosim,2.0,0.4158415841584163,7,1.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),muscat,8.142857142857142,3.782178217821786,7,7.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),resampler,4.0,0.6594880130028445,7,4.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),scdesign2,5.857142857142857,1.0,7,6.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),scmultisim,9.357142857142858,3.702970297029708,7,10.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),scvi_default,4.142857142857143,1.1584158415841592,7,5.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),sparsim_repaired,2.7142857142857144,0.4461600975213323,7,2.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),splat,8.928571428571429,4.957520091848454,7,9.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),spsimseq,8.428571428571429,4.5700934579439245,7,8.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),symsim,9.571428571428571,8.366438356164382,7,11.0,11
+human_h5n1,fit,fit,muscat 2020 (countsimQC),zinbwave,2.857142857142857,0.5940594059405946,7,3.0,11
+human_h5n1,fit,heldout,SimBench 2021,hemosim,2.8181818181818183,0.47665232193877466,11,2.0,11
+human_h5n1,fit,heldout,SimBench 2021,muscat,7.7272727272727275,6.845558760766329,11,8.0,11
+human_h5n1,fit,heldout,SimBench 2021,resampler,2.909090909090909,0.5339178446923921,11,3.0,11
+human_h5n1,fit,heldout,SimBench 2021,scdesign2,5.7272727272727275,1.8681074577317023,11,6.0,11
+human_h5n1,fit,heldout,SimBench 2021,scmultisim,10.272727272727273,105.47673154565443,11,11.0,11
+human_h5n1,fit,heldout,SimBench 2021,scvi_default,4.545454545454546,1.2290520911016867,11,5.0,11
+human_h5n1,fit,heldout,SimBench 2021,sparsim_repaired,2.6363636363636362,0.19953692211838886,11,1.0,11
+human_h5n1,fit,heldout,SimBench 2021,splat,9.0,45.791783614772015,11,9.0,11
+human_h5n1,fit,heldout,SimBench 2021,spsimseq,7.545454545454546,16.155095143753787,11,7.0,11
+human_h5n1,fit,heldout,SimBench 2021,symsim,9.909090909090908,89.47666966387752,11,10.0,11
+human_h5n1,fit,heldout,SimBench 2021,zinbwave,2.909090909090909,0.3830835623532264,11,3.0,11
+human_h5n1,fit,heldout,scDesign2 2021,hemosim,2.7142857142857144,0.5584629423774577,7,2.0,11
+human_h5n1,fit,heldout,scDesign2 2021,muscat,8.142857142857142,5.0968065084313805,7,8.0,11
+human_h5n1,fit,heldout,scDesign2 2021,resampler,1.2857142857142858,0.35897631356778803,7,1.0,11
+human_h5n1,fit,heldout,scDesign2 2021,scdesign2,5.571428571428571,1.4034934923595375,7,6.0,11
+human_h5n1,fit,heldout,scDesign2 2021,scmultisim,10.571428571428571,13.553581688806904,7,11.0,11
+human_h5n1,fit,heldout,scDesign2 2021,scvi_default,3.7142857142857144,0.7586447216750669,7,3.0,11
+human_h5n1,fit,heldout,scDesign2 2021,sparsim_repaired,4.714285714285714,0.6791708677165802,7,5.0,11
+human_h5n1,fit,heldout,scDesign2 2021,splat,8.571428571428571,9.502870254994164,7,9.0,11
+human_h5n1,fit,heldout,scDesign2 2021,spsimseq,7.428571428571429,3.9176533281475834,7,7.0,11
+human_h5n1,fit,heldout,scDesign2 2021,symsim,9.571428571428571,11.659759439385889,7,10.0,11
+human_h5n1,fit,heldout,scDesign2 2021,zinbwave,3.7142857142857144,0.6323259161521281,7,3.0,11
+human_h5n1,fit,heldout,scDesign3 2024,hemosim,2.0,0.6996605193136984,10,1.0,11
+human_h5n1,fit,heldout,scDesign3 2024,muscat,8.5,4.241663821554569,10,8.0,11
+human_h5n1,fit,heldout,scDesign3 2024,resampler,3.1,0.7702266092446475,10,2.0,11
+human_h5n1,fit,heldout,scDesign3 2024,scdesign2,3.4,0.9666162586278707,10,3.0,11
+human_h5n1,fit,heldout,scDesign3 2024,scmultisim,9.6,6.161829976101058,10,10.0,11
+human_h5n1,fit,heldout,scDesign3 2024,scvi_default,4.5,1.2603673410819338,10,5.0,11
+human_h5n1,fit,heldout,scDesign3 2024,sparsim_repaired,5.2,1.4328014237874953,10,6.0,11
+human_h5n1,fit,heldout,scDesign3 2024,splat,9.1,6.346650478425211,10,9.0,11
+human_h5n1,fit,heldout,scDesign3 2024,spsimseq,7.2,3.344577711144427,10,7.0,11
+human_h5n1,fit,heldout,scDesign3 2024,symsim,9.8,11.332309092978265,10,11.0,11
+human_h5n1,fit,heldout,scDesign3 2024,zinbwave,3.6,1.0090427686427899,10,4.0,11
+human_h5n1,heldout,fit,Crowell 2023,hemosim,1.8,0.8784184193908783,10,1.0,11
+human_h5n1,heldout,fit,Crowell 2023,muscat,7.6,6.193007662835242,10,7.0,11
+human_h5n1,heldout,fit,Crowell 2023,resampler,3.8,1.0768179613461673,10,3.0,11
+human_h5n1,heldout,fit,Crowell 2023,scdesign2,5.3,1.2477785813917412,10,6.0,11
+human_h5n1,heldout,fit,Crowell 2023,scmultisim,10.1,7.913461538461517,10,10.0,11
+human_h5n1,heldout,fit,Crowell 2023,scvi_default,4.4,1.5411010558069327,10,5.0,11
+human_h5n1,heldout,fit,Crowell 2023,sparsim_repaired,3.8,1.0389957264957252,10,3.0,11
+human_h5n1,heldout,fit,Crowell 2023,splat,8.7,8.653336312183487,10,9.0,11
+human_h5n1,heldout,fit,Crowell 2023,spsimseq,8.1,4.175805915586565,10,8.0,11
+human_h5n1,heldout,fit,Crowell 2023,symsim,10.1,9.71529639559129,10,10.0,11
+human_h5n1,heldout,fit,Crowell 2023,zinbwave,2.3,0.8313443887654755,10,2.0,11
+human_h5n1,heldout,fit,SPARSim 2020,hemosim,3.0,1.1533559248755658,5,3.0,11
+human_h5n1,heldout,fit,SPARSim 2020,muscat,7.4,3.122327602875906,5,7.0,11
+human_h5n1,heldout,fit,SPARSim 2020,resampler,1.6,1.0053135705751446,5,1.0,11
+human_h5n1,heldout,fit,SPARSim 2020,scdesign2,5.2,1.8333725244482997,5,6.0,11
+human_h5n1,heldout,fit,SPARSim 2020,scmultisim,9.6,6.9224623498165645,5,9.0,11
+human_h5n1,heldout,fit,SPARSim 2020,scvi_default,5.0,1.3658456730301396,5,5.0,11
+human_h5n1,heldout,fit,SPARSim 2020,sparsim_repaired,2.8,1.0639968870302166,5,2.0,11
+human_h5n1,heldout,fit,SPARSim 2020,splat,9.8,6.825697128851687,5,10.0,11
+human_h5n1,heldout,fit,SPARSim 2020,spsimseq,7.6,3.454337687645832,5,8.0,11
+human_h5n1,heldout,fit,SPARSim 2020,symsim,10.6,10.711274733562703,5,11.0,11
+human_h5n1,heldout,fit,SPARSim 2020,zinbwave,3.4,1.2062261904479523,5,4.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,hemosim,2.111111111111111,0.9414278353533319,9,1.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,muscat,7.888888888888889,4.208333333333336,9,7.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,resampler,4.111111111111111,1.0764109829238342,9,5.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,scdesign2,5.222222222222222,1.2692307692307643,9,6.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,scmultisim,10.222222222222221,10.243589743589705,9,11.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,scvi_default,4.0,1.0920731707317066,9,4.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,sparsim_repaired,3.0,1.0138888888888873,9,3.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,splat,9.222222222222221,8.888888888888882,9,9.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,spsimseq,8.11111111111111,4.5084745762711735,9,8.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,symsim,9.555555555555555,12.277777777777764,9,10.0,11
+human_h5n1,heldout,fit,SPsimSeq 2020,zinbwave,2.5555555555555554,0.9674766275811523,9,2.0,11
+human_h5n1,heldout,fit,Splatter 2017,hemosim,3.4285714285714284,1.1313052969798878,7,3.0,11
+human_h5n1,heldout,fit,Splatter 2017,muscat,7.285714285714286,2.8816984950440707,7,7.0,11
+human_h5n1,heldout,fit,Splatter 2017,resampler,1.2857142857142858,0.918883565764571,7,1.0,11
+human_h5n1,heldout,fit,Splatter 2017,scdesign2,5.714285714285714,1.458789439540788,7,6.0,11
+human_h5n1,heldout,fit,Splatter 2017,scmultisim,10.285714285714286,8.225577840118513,7,10.0,11
+human_h5n1,heldout,fit,Splatter 2017,scvi_default,4.285714285714286,1.0821020049439873,7,5.0,11
+human_h5n1,heldout,fit,Splatter 2017,sparsim_repaired,2.142857142857143,0.9755943697089565,7,2.0,11
+human_h5n1,heldout,fit,Splatter 2017,splat,9.0,9.576886968188841,7,9.0,11
+human_h5n1,heldout,fit,Splatter 2017,spsimseq,8.142857142857142,3.2596787182674847,7,8.0,11
+human_h5n1,heldout,fit,Splatter 2017,symsim,10.285714285714286,10.528850315017564,7,10.0,11
+human_h5n1,heldout,fit,Splatter 2017,zinbwave,4.142857142857143,1.2490037065489352,7,4.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,hemosim,2.0,1.17181594794597,2,2.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,muscat,8.0,5.078532697370952,2,8.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,resampler,3.5,1.2030127587812471,2,3.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,scdesign2,3.5,1.2006826553835483,2,3.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,scmultisim,11.0,11.48157842198458,2,11.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,scvi_default,6.0,1.4750903875480614,2,6.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,sparsim_repaired,5.0,1.3541747882160207,2,5.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,splat,9.0,5.883906110303136,2,9.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,spsimseq,7.0,3.23760188789619,2,7.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,symsim,10.0,8.264174450324099,2,10.0,11
+human_h5n1,heldout,fit,ZINB-WaVE 2018,zinbwave,1.0,1.1049726591635758,2,1.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),hemosim,3.0,1.0694444444444458,7,3.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),muscat,8.285714285714286,4.8196721311475486,7,7.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),resampler,3.857142857142857,1.135593220338979,7,4.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),scdesign2,5.714285714285714,1.9861111111111078,7,6.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),scmultisim,10.0,11.836065573770504,7,11.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),scvi_default,4.285714285714286,1.4590163934426257,7,5.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),sparsim_repaired,2.857142857142857,1.0491803278688527,7,2.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),splat,8.571428571428571,8.888888888888882,7,9.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),spsimseq,8.285714285714286,4.644067796610156,7,7.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),symsim,9.0,12.277777777777764,7,10.0,11
+human_h5n1,heldout,fit,muscat 2020 (countsimQC),zinbwave,2.142857142857143,0.9861111111111115,7,1.0,11
+human_h5n1,heldout,heldout,SimBench 2021,hemosim,3.6363636363636362,1.5634305876744505,11,4.0,11
+human_h5n1,heldout,heldout,SimBench 2021,muscat,7.636363636363637,8.62755839868543,11,8.0,11
+human_h5n1,heldout,heldout,SimBench 2021,resampler,2.3636363636363638,0.9743171177540548,11,1.0,11
+human_h5n1,heldout,heldout,SimBench 2021,scdesign2,5.909090909090909,3.2727202797293358,11,6.0,11
+human_h5n1,heldout,heldout,SimBench 2021,scmultisim,10.363636363636363,110.6997180027078,11,11.0,11
+human_h5n1,heldout,heldout,SimBench 2021,scvi_default,3.8181818181818183,1.6476880089103285,11,5.0,11
+human_h5n1,heldout,heldout,SimBench 2021,sparsim_repaired,2.909090909090909,1.0535626442810637,11,2.0,11
+human_h5n1,heldout,heldout,SimBench 2021,splat,8.909090909090908,48.4179082264972,11,9.0,11
+human_h5n1,heldout,heldout,SimBench 2021,spsimseq,7.454545454545454,15.801305682802148,11,7.0,11
+human_h5n1,heldout,heldout,SimBench 2021,symsim,9.909090909090908,88.47417624581229,11,10.0,11
+human_h5n1,heldout,heldout,SimBench 2021,zinbwave,3.090909090909091,1.2389196435275323,11,3.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,hemosim,2.857142857142857,1.3623904605354678,7,3.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,muscat,8.142857142857142,6.555515138681808,7,8.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,resampler,2.4285714285714284,1.1673716093854294,7,1.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,scdesign2,6.142857142857143,2.405198645996067,7,6.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,scmultisim,10.571428571428571,15.475660394103208,7,11.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,scvi_default,2.5714285714285716,1.2361968861782506,7,2.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,sparsim_repaired,4.714285714285714,1.5248889880184138,7,5.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,splat,8.571428571428571,10.419983343304825,7,9.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,spsimseq,7.571428571428571,4.8222064753765865,7,7.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,symsim,9.428571428571429,9.044204082628548,7,10.0,11
+human_h5n1,heldout,heldout,scDesign2 2021,zinbwave,3.0,1.4391757357660073,7,4.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,hemosim,2.3,1.090661834042749,10,1.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,muscat,8.4,7.599968612680476,10,8.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,resampler,3.7,1.11881916267127,10,3.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,scdesign2,4.0,1.6117654832175203,10,4.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,scmultisim,9.8,11.81597359085534,10,11.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,scvi_default,4.1,1.7022757295884205,10,5.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,sparsim_repaired,4.9,1.8728780935735685,10,6.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,splat,9.1,10.224105461393599,10,9.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,spsimseq,7.2,4.988700564971754,10,7.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,symsim,9.6,14.207687338501277,10,10.0,11
+human_h5n1,heldout,heldout,scDesign3 2024,zinbwave,2.9,1.1203250770880893,10,2.0,11
+human_h5n1_1k,fit,fit,Crowell 2023,hemosim,1.8,0.39119839449541355,10,1.0,5
+human_h5n1_1k,fit,fit,Crowell 2023,resampler,2.5,0.5274489493933114,10,3.0,5
+human_h5n1_1k,fit,fit,Crowell 2023,scdesign3,4.3,0.9846940458358877,10,5.0,5
+human_h5n1_1k,fit,fit,Crowell 2023,scvi_default,4.0,1.0121809549464595,10,4.0,5
+human_h5n1_1k,fit,fit,Crowell 2023,zinbwave,2.4,0.5942234848484835,10,2.0,5
+human_h5n1_1k,fit,fit,SPARSim 2020,hemosim,2.4,0.5882682433164506,5,3.0,5
+human_h5n1_1k,fit,fit,SPARSim 2020,resampler,1.6,0.4016559498563629,5,1.0,5
+human_h5n1_1k,fit,fit,SPARSim 2020,scdesign3,5.0,1.3242576148720773,5,5.0,5
+human_h5n1_1k,fit,fit,SPARSim 2020,scvi_default,3.8,0.8380100036643293,5,4.0,5
+human_h5n1_1k,fit,fit,SPARSim 2020,zinbwave,2.2,0.5799689052272028,5,2.0,5
+human_h5n1_1k,fit,fit,SPsimSeq 2020,hemosim,1.5555555555555556,0.40625,9,1.0,5
+human_h5n1_1k,fit,fit,SPsimSeq 2020,resampler,3.0,0.8583819538141806,9,3.0,5
+human_h5n1_1k,fit,fit,SPsimSeq 2020,scdesign3,4.666666666666667,0.976855445233194,9,5.0,5
+human_h5n1_1k,fit,fit,SPsimSeq 2020,scvi_default,3.3333333333333335,0.8870967741935467,9,4.0,5
+human_h5n1_1k,fit,fit,SPsimSeq 2020,zinbwave,2.4444444444444446,0.8020833333333346,9,2.0,5
+human_h5n1_1k,fit,fit,Splatter 2017,hemosim,2.7142857142857144,0.6293831055721796,7,3.0,5
+human_h5n1_1k,fit,fit,Splatter 2017,resampler,1.2857142857142858,0.49358652393776886,7,1.0,5
+human_h5n1_1k,fit,fit,Splatter 2017,scdesign3,5.0,1.4773890265655638,7,5.0,5
+human_h5n1_1k,fit,fit,Splatter 2017,scvi_default,3.857142857142857,0.9737438785213401,7,4.0,5
+human_h5n1_1k,fit,fit,Splatter 2017,zinbwave,2.142857142857143,0.4176709747017151,7,2.0,5
+human_h5n1_1k,fit,fit,ZINB-WaVE 2018,hemosim,1.5,0.6569050933264404,2,1.0,5
+human_h5n1_1k,fit,fit,ZINB-WaVE 2018,resampler,3.0,0.7293554257190125,2,3.0,5
+human_h5n1_1k,fit,fit,ZINB-WaVE 2018,scdesign3,4.5,0.8409642848139652,2,4.0,5
+human_h5n1_1k,fit,fit,ZINB-WaVE 2018,scvi_default,4.5,1.2155410406455638,2,4.0,5
+human_h5n1_1k,fit,fit,ZINB-WaVE 2018,zinbwave,1.5,0.6355825801529482,2,1.0,5
+human_h5n1_1k,fit,fit,muscat 2020 (countsimQC),hemosim,1.5714285714285714,0.7391304347826088,7,1.0,5
+human_h5n1_1k,fit,fit,muscat 2020 (countsimQC),resampler,3.2857142857142856,1.0869565217391295,7,3.0,5
+human_h5n1_1k,fit,fit,muscat 2020 (countsimQC),scdesign3,4.285714285714286,1.854166666666664,7,5.0,5
+human_h5n1_1k,fit,fit,muscat 2020 (countsimQC),scvi_default,3.857142857142857,1.2058139534883714,7,4.0,5
+human_h5n1_1k,fit,fit,muscat 2020 (countsimQC),zinbwave,2.0,0.8020833333333346,7,2.0,5
+human_h5n1_1k,fit,heldout,SimBench 2021,hemosim,2.6363636363636362,0.45657273689711536,11,3.0,5
+human_h5n1_1k,fit,heldout,SimBench 2021,resampler,1.7272727272727273,0.2307933654782015,11,1.0,5
+human_h5n1_1k,fit,heldout,SimBench 2021,scdesign3,5.0,2.7577080514502894,11,5.0,5
+human_h5n1_1k,fit,heldout,SimBench 2021,scvi_default,3.5454545454545454,1.1345485386674017,11,4.0,5
+human_h5n1_1k,fit,heldout,SimBench 2021,zinbwave,2.090909090909091,0.3235188160833857,11,2.0,5
+human_h5n1_1k,fit,heldout,scDesign2 2021,hemosim,2.7142857142857144,0.5297635415183052,7,2.0,5
+human_h5n1_1k,fit,heldout,scDesign2 2021,resampler,1.1428571428571428,0.45129006587387566,7,1.0,5
+human_h5n1_1k,fit,heldout,scDesign2 2021,scdesign3,4.714285714285714,1.6323371859319074,7,5.0,5
+human_h5n1_1k,fit,heldout,scDesign2 2021,scvi_default,3.2857142857142856,0.7963398001412143,7,4.0,5
+human_h5n1_1k,fit,heldout,scDesign2 2021,zinbwave,3.142857142857143,0.595257608536173,7,3.0,5
+human_h5n1_1k,fit,heldout,scDesign3 2024,hemosim,1.8,0.726020724470817,10,1.0,5
+human_h5n1_1k,fit,heldout,scDesign3 2024,resampler,3.1,0.9563106796116476,10,3.0,5
+human_h5n1_1k,fit,heldout,scDesign3 2024,scdesign3,3.3,0.9317154748398668,10,4.0,5
+human_h5n1_1k,fit,heldout,scDesign3 2024,scvi_default,4.0,1.2958940713774465,10,5.0,5
+human_h5n1_1k,fit,heldout,scDesign3 2024,zinbwave,2.8,0.8812028569952461,10,2.0,5
+human_h5n1_1k,heldout,fit,Crowell 2023,hemosim,1.6,0.9582186272387023,10,1.0,5
+human_h5n1_1k,heldout,fit,Crowell 2023,resampler,3.5,1.2166666666666675,10,4.0,5
+human_h5n1_1k,heldout,fit,Crowell 2023,scdesign3,4.8,1.7535479480622118,10,5.0,5
+human_h5n1_1k,heldout,fit,Crowell 2023,scvi_default,3.2,1.1266896594388935,10,3.0,5
+human_h5n1_1k,heldout,fit,Crowell 2023,zinbwave,1.9,0.779953917050692,10,2.0,5
+human_h5n1_1k,heldout,fit,SPARSim 2020,hemosim,2.0,1.0988059895326696,5,2.0,5
+human_h5n1_1k,heldout,fit,SPARSim 2020,resampler,1.8,1.0461414239381253,5,1.0,5
+human_h5n1_1k,heldout,fit,SPARSim 2020,scdesign3,5.0,1.6693784718662157,5,5.0,5
+human_h5n1_1k,heldout,fit,SPARSim 2020,scvi_default,3.4,1.3811659125258315,5,4.0,5
+human_h5n1_1k,heldout,fit,SPARSim 2020,zinbwave,2.8,1.0656040135114417,5,3.0,5
+human_h5n1_1k,heldout,fit,SPsimSeq 2020,hemosim,1.6666666666666667,0.9379570738691603,9,1.0,5
+human_h5n1_1k,heldout,fit,SPsimSeq 2020,resampler,3.2222222222222223,1.1833333333333325,9,4.0,5
+human_h5n1_1k,heldout,fit,SPsimSeq 2020,scdesign3,4.777777777777778,1.9775280898876393,9,5.0,5
+human_h5n1_1k,heldout,fit,SPsimSeq 2020,scvi_default,3.111111111111111,1.387096774193551,9,3.0,5
+human_h5n1_1k,heldout,fit,SPsimSeq 2020,zinbwave,2.2222222222222223,1.015151515151516,9,2.0,5
+human_h5n1_1k,heldout,fit,Splatter 2017,hemosim,2.857142857142857,1.1910132774665374,7,3.0,5
+human_h5n1_1k,heldout,fit,Splatter 2017,resampler,1.4285714285714286,1.0008776863130433,7,1.0,5
+human_h5n1_1k,heldout,fit,Splatter 2017,scdesign3,5.0,2.262730166058653,7,5.0,5
+human_h5n1_1k,heldout,fit,Splatter 2017,scvi_default,3.2857142857142856,1.3501374676075464,7,4.0,5
+human_h5n1_1k,heldout,fit,Splatter 2017,zinbwave,2.4285714285714284,1.0242075870455492,7,2.0,5
+human_h5n1_1k,heldout,fit,ZINB-WaVE 2018,hemosim,2.0,1.2328122316143362,2,2.0,5
+human_h5n1_1k,heldout,fit,ZINB-WaVE 2018,resampler,3.5,1.4211673837596799,2,3.0,5
+human_h5n1_1k,heldout,fit,ZINB-WaVE 2018,scdesign3,4.5,1.617008265766302,2,5.0,5
+human_h5n1_1k,heldout,fit,ZINB-WaVE 2018,scvi_default,4.0,1.6191587104171576,2,4.0,5
+human_h5n1_1k,heldout,fit,ZINB-WaVE 2018,zinbwave,1.0,1.1375694356200063,2,1.0,5
+human_h5n1_1k,heldout,fit,muscat 2020 (countsimQC),hemosim,2.142857142857143,0.9879951980792321,7,1.0,5
+human_h5n1_1k,heldout,fit,muscat 2020 (countsimQC),resampler,2.7142857142857144,1.1833333333333325,7,2.0,5
+human_h5n1_1k,heldout,fit,muscat 2020 (countsimQC),scdesign3,4.428571428571429,1.7187500000000013,7,5.0,5
+human_h5n1_1k,heldout,fit,muscat 2020 (countsimQC),scvi_default,3.0,1.3437500000000022,7,4.0,5
+human_h5n1_1k,heldout,fit,muscat 2020 (countsimQC),zinbwave,2.7142857142857144,1.1666666666666647,7,2.0,5
+human_h5n1_1k,heldout,heldout,SimBench 2021,hemosim,3.1818181818181817,1.50430982326614,11,4.0,5
+human_h5n1_1k,heldout,heldout,SimBench 2021,resampler,2.1818181818181817,1.1292056110034732,11,2.0,5
+human_h5n1_1k,heldout,heldout,SimBench 2021,scdesign3,5.0,5.022188713442744,11,5.0,5
+human_h5n1_1k,heldout,heldout,SimBench 2021,scvi_default,2.909090909090909,1.754174411562074,11,3.0,5
+human_h5n1_1k,heldout,heldout,SimBench 2021,zinbwave,1.7272727272727273,1.148274557172989,11,1.0,5
+human_h5n1_1k,heldout,heldout,scDesign2 2021,hemosim,2.7142857142857144,1.3737570702061606,7,4.0,5
+human_h5n1_1k,heldout,heldout,scDesign2 2021,resampler,2.5714285714285716,1.2194980838495015,7,2.0,5
+human_h5n1_1k,heldout,heldout,scDesign2 2021,scdesign3,4.857142857142857,2.5925243590717795,7,5.0,5
+human_h5n1_1k,heldout,heldout,scDesign2 2021,scvi_default,2.2857142857142856,1.222238606627729,7,1.0,5
+human_h5n1_1k,heldout,heldout,scDesign2 2021,zinbwave,2.5714285714285716,1.258863798912492,7,2.0,5
+human_h5n1_1k,heldout,heldout,scDesign3 2024,hemosim,1.55,1.0879277705928243,10,1.0,5
+human_h5n1_1k,heldout,heldout,scDesign3 2024,resampler,3.5,1.2540946494517686,10,3.0,5
+human_h5n1_1k,heldout,heldout,scDesign3 2024,scdesign3,4.0,2.118562308899322,10,5.0,5
+human_h5n1_1k,heldout,heldout,scDesign3 2024,scvi_default,3.6,1.4109416445623322,10,4.0,5
+human_h5n1_1k,heldout,heldout,scDesign3 2024,zinbwave,2.35,1.1217948717948698,10,2.0,5
+human_h5n1_2k,fit,fit,Crowell 2023,hemosim,1.7,0.36776061776061797,10,1.0,4
+human_h5n1_2k,fit,fit,Crowell 2023,resampler,2.2,0.534555984555984,10,2.0,4
+human_h5n1_2k,fit,fit,Crowell 2023,scdesign3,3.1,1.1189979370126424,10,4.0,4
+human_h5n1_2k,fit,fit,Crowell 2023,scvi_default,3.0,0.8750000000000003,10,3.0,4
+human_h5n1_2k,fit,fit,SPARSim 2020,hemosim,2.0,0.66698114072726,5,2.0,4
+human_h5n1_2k,fit,fit,SPARSim 2020,resampler,1.2,0.5358336755171724,5,1.0,4
+human_h5n1_2k,fit,fit,SPARSim 2020,scdesign3,4.0,1.3465572095303635,5,4.0,4
+human_h5n1_2k,fit,fit,SPARSim 2020,scvi_default,2.8,0.796675544492144,5,3.0,4
+human_h5n1_2k,fit,fit,SPsimSeq 2020,hemosim,1.4444444444444444,0.3783783783783784,9,1.0,4
+human_h5n1_2k,fit,fit,SPsimSeq 2020,resampler,3.0,0.7264150943396229,9,4.0,4
+human_h5n1_2k,fit,fit,SPsimSeq 2020,scdesign3,2.6666666666666665,0.8806586962830709,9,2.0,4
+human_h5n1_2k,fit,fit,SPsimSeq 2020,scvi_default,2.888888888888889,0.8358213163365596,9,3.0,4
+human_h5n1_2k,fit,fit,Splatter 2017,hemosim,2.0,0.6888598453088784,7,2.0,4
+human_h5n1_2k,fit,fit,Splatter 2017,resampler,1.1428571428571428,0.49417601958878116,7,1.0,4
+human_h5n1_2k,fit,fit,Splatter 2017,scdesign3,4.0,1.5569096305001682,7,4.0,4
+human_h5n1_2k,fit,fit,Splatter 2017,scvi_default,2.857142857142857,0.807040475338692,7,3.0,4
+human_h5n1_2k,fit,fit,ZINB-WaVE 2018,hemosim,1.5,0.7128018376478383,2,1.0,4
+human_h5n1_2k,fit,fit,ZINB-WaVE 2018,resampler,2.5,0.7600139474728487,2,3.0,4
+human_h5n1_2k,fit,fit,ZINB-WaVE 2018,scdesign3,2.0,0.7367637038862913,2,2.0,4
+human_h5n1_2k,fit,fit,ZINB-WaVE 2018,scvi_default,4.0,1.102014988146046,2,4.0,4
+human_h5n1_2k,fit,fit,muscat 2020 (countsimQC),hemosim,1.5714285714285714,0.3783783783783784,7,1.0,4
+human_h5n1_2k,fit,fit,muscat 2020 (countsimQC),resampler,2.857142857142857,0.7264150943396229,7,3.0,4
+human_h5n1_2k,fit,fit,muscat 2020 (countsimQC),scdesign3,3.4285714285714284,1.1470152935372473,7,4.0,4
+human_h5n1_2k,fit,fit,muscat 2020 (countsimQC),scvi_default,2.142857142857143,0.8018867924528316,7,2.0,4
+human_h5n1_2k,fit,heldout,SimBench 2021,hemosim,1.8181818181818181,0.511324624717998,11,2.0,4
+human_h5n1_2k,fit,heldout,SimBench 2021,resampler,1.5454545454545454,0.24455855041415053,11,1.0,4
+human_h5n1_2k,fit,heldout,SimBench 2021,scdesign3,4.0,3.383506423208258,11,4.0,4
+human_h5n1_2k,fit,heldout,SimBench 2021,scvi_default,2.6363636363636362,0.763803329771394,11,3.0,4
+human_h5n1_2k,fit,heldout,scDesign2 2021,hemosim,2.2857142857142856,0.5571441574098817,7,2.0,4
+human_h5n1_2k,fit,heldout,scDesign2 2021,resampler,1.2857142857142858,0.43209359921781443,7,1.0,4
+human_h5n1_2k,fit,heldout,scDesign2 2021,scdesign3,4.0,1.152836650992268,7,4.0,4
+human_h5n1_2k,fit,heldout,scDesign2 2021,scvi_default,2.4285714285714284,0.7128320462954304,7,3.0,4
+human_h5n1_2k,fit,heldout,scDesign3 2024,hemosim,1.4,0.8004257141707346,10,1.0,4
+human_h5n1_2k,fit,heldout,scDesign3 2024,resampler,2.7,0.8778690042677765,10,2.0,4
+human_h5n1_2k,fit,heldout,scDesign3 2024,scdesign3,2.9,1.2040304523063141,10,3.0,4
+human_h5n1_2k,fit,heldout,scDesign3 2024,scvi_default,3.0,1.0274404871421057,10,4.0,4
+human_h5n1_2k,heldout,fit,Crowell 2023,hemosim,1.3,0.8145853199060396,10,1.0,4
+human_h5n1_2k,heldout,fit,Crowell 2023,resampler,3.0,1.1352685050798246,10,3.0,4
+human_h5n1_2k,heldout,fit,Crowell 2023,scdesign3,3.6,1.327544843876872,10,4.0,4
+human_h5n1_2k,heldout,fit,Crowell 2023,scvi_default,2.1,0.9085054181149057,10,2.0,4
+human_h5n1_2k,heldout,fit,SPARSim 2020,hemosim,2.0,1.1367767573431449,5,2.0,4
+human_h5n1_2k,heldout,fit,SPARSim 2020,resampler,1.4,0.9970742429886461,5,1.0,4
+human_h5n1_2k,heldout,fit,SPARSim 2020,scdesign3,3.8,1.698334325538088,5,4.0,4
+human_h5n1_2k,heldout,fit,SPARSim 2020,scvi_default,2.8,1.2177013260103502,5,3.0,4
+human_h5n1_2k,heldout,fit,SPsimSeq 2020,hemosim,1.3333333333333333,0.8571428571428538,9,1.0,4
+human_h5n1_2k,heldout,fit,SPsimSeq 2020,resampler,3.2222222222222223,1.1320754716981107,9,3.0,4
+human_h5n1_2k,heldout,fit,SPsimSeq 2020,scdesign3,3.3333333333333335,1.2391304347826073,9,4.0,4
+human_h5n1_2k,heldout,fit,SPsimSeq 2020,scvi_default,2.111111111111111,1.0523721326722433,9,2.0,4
+human_h5n1_2k,heldout,fit,Splatter 2017,hemosim,2.4285714285714284,1.3221999707723149,7,2.0,4
+human_h5n1_2k,heldout,fit,Splatter 2017,resampler,1.1428571428571428,0.9406341220654547,7,1.0,4
+human_h5n1_2k,heldout,fit,Splatter 2017,scdesign3,4.0,2.3600388535584194,7,4.0,4
+human_h5n1_2k,heldout,fit,Splatter 2017,scvi_default,2.4285714285714284,1.2054777651711202,7,2.0,4
+human_h5n1_2k,heldout,fit,ZINB-WaVE 2018,hemosim,1.5,1.1754884551441112,2,1.0,4
+human_h5n1_2k,heldout,fit,ZINB-WaVE 2018,resampler,3.5,1.307750848110576,2,4.0,4
+human_h5n1_2k,heldout,fit,ZINB-WaVE 2018,scdesign3,2.0,1.2175281995553613,2,2.0,4
+human_h5n1_2k,heldout,fit,ZINB-WaVE 2018,scvi_default,3.0,1.5651994624853918,2,3.0,4
+human_h5n1_2k,heldout,fit,muscat 2020 (countsimQC),hemosim,1.5714285714285714,0.9538461538461539,7,1.0,4
+human_h5n1_2k,heldout,fit,muscat 2020 (countsimQC),resampler,2.857142857142857,1.1836734693877524,7,3.0,4
+human_h5n1_2k,heldout,fit,muscat 2020 (countsimQC),scdesign3,3.5714285714285716,2.5483870967741913,7,4.0,4
+human_h5n1_2k,heldout,fit,muscat 2020 (countsimQC),scvi_default,2.0,1.2466019417475684,7,2.0,4
+human_h5n1_2k,heldout,heldout,SimBench 2021,hemosim,2.3636363636363638,1.4394807916083066,11,3.0,4
+human_h5n1_2k,heldout,heldout,SimBench 2021,resampler,1.6363636363636365,1.0201167844343046,11,1.0,4
+human_h5n1_2k,heldout,heldout,SimBench 2021,scdesign3,4.0,5.522878193218264,11,4.0,4
+human_h5n1_2k,heldout,heldout,SimBench 2021,scvi_default,2.0,1.2374241554493104,11,2.0,4
+human_h5n1_2k,heldout,heldout,scDesign2 2021,hemosim,2.142857142857143,1.2760386820776874,7,3.0,4
+human_h5n1_2k,heldout,heldout,scDesign2 2021,resampler,2.0,1.2262082895892685,7,2.0,4
+human_h5n1_2k,heldout,heldout,scDesign2 2021,scdesign3,4.0,2.0395751018769217,7,4.0,4
+human_h5n1_2k,heldout,heldout,scDesign2 2021,scvi_default,1.8571428571428572,1.2473932162123678,7,1.0,4
+human_h5n1_2k,heldout,heldout,scDesign3 2024,hemosim,1.6,1.1498606002765084,10,1.0,4
+human_h5n1_2k,heldout,heldout,scDesign3 2024,resampler,2.9,1.1823792502267083,10,3.0,4
+human_h5n1_2k,heldout,heldout,scDesign3 2024,scdesign3,3.1,1.9118012422360215,10,4.0,4
+human_h5n1_2k,heldout,heldout,scDesign3 2024,scvi_default,2.4,1.5432027946524465,10,2.0,4

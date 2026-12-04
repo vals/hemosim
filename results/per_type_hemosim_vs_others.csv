@@ -1,0 +1,50 @@
+benchmark,method,types,hemosim_better
+human H5N1,scdesign2,9,9
+human H5N1,zinbwave,9,6
+human H5N1,sparsim_repaired,9,9
+human H5N1,spsimseq,9,9
+human H5N1,muscat,5,5
+human H5N1,sparsim,9,9
+human H5N1,splat,9,9
+human H5N1,symsim,9,9
+human H5N1,scmultisim,9,9
+human H5N1,scvi_default,9,3
+human flu,scdesign2,12,11
+human flu,sparsim_repaired,12,11
+human flu,spsimseq,12,12
+human flu,muscat,12,12
+human flu,sparsim,12,12
+human flu,splat,12,12
+human flu,symsim,12,12
+human flu,scmultisim,12,12
+human flu,scvi_default,12,10
+human SLE,scvi_default,11,8
+human time course,scvi_default,12,8
+mouse compact,scdesign2,2,2
+mouse compact,sparsim_repaired,2,2
+mouse compact,spsimseq,2,2
+mouse compact,muscat,2,2
+mouse compact,sparsim,2,2
+mouse compact,splat,2,2
+mouse compact,symsim,2,2
+mouse compact,scmultisim,2,2
+mouse compact,scvi_default,2,2
+mouse mid,scvi_default,9,7
+mouse full,scvi_default,9,8
+"human H5N1, 1k genes",zinbwave,9,6
+"human H5N1, 1k genes",scdesign3,9,9
+"human H5N1, 1k genes",scvi_default,9,6
+"human H5N1, 2k genes",scdesign3,9,9
+"human H5N1, 2k genes",scvi_default,9,3
+"mouse compact, 1k genes",zinbwave,2,2
+"mouse compact, 1k genes",scdesign3,2,2
+"mouse compact, 1k genes",symsim,2,2
+"mouse compact, 1k genes",scmultisim,2,2
+"mouse compact, 1k genes",sergio,2,2
+"mouse compact, 1k genes",scvi_default,2,1
+"human SLE, subsample",scdesign2,5,5
+"human SLE, subsample",scvi_default,5,4
+"human time course, subsample",scdesign2,5,5
+"human time course, subsample",scvi_default,5,4
+"mouse, subsample",scdesign2,6,5
+"mouse, subsample",scvi_default,6,3

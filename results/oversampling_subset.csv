@@ -1,0 +1,10 @@
+benchmark,simulation,fraction_scored,cells,auc_within_type
+human_sle_small,hemosim_over1,1.0,2969,0.7094966787526134
+human_sle_small,hemosim_over4,0.25,3004,0.6954882629713977
+human_sle_small,hemosim_over4,1.0,11876,0.8759162860637201
+human_timecourse_small,hemosim_over1,1.0,4411,0.6823902760956571
+human_timecourse_small,hemosim_over4,0.25,4364,0.687219343818504
+human_timecourse_small,hemosim_over4,1.0,17644,0.8629781938592307
+blood_small,hemosim_over1,1.0,4476,0.7003047977120912
+blood_small,hemosim_over4,0.25,4435,0.7072252795648266
+blood_small,hemosim_over4,1.0,17904,0.8240863239444592

@@ -1,0 +1,169 @@
+method,cell_type,condition,counts,sd_ratio
+real fit half,B cell,control,5-20,0.7945061922073364
+real fit half,B cell,control,20-100,0.9300974607467651
+real fit half,B cell,control,100-1000,0.9725854992866516
+real fit half,B cell,control,1000+,0.9623037576675415
+real fit half,B cell,sepsis,5-20,0.9103370904922485
+real fit half,B cell,sepsis,20-100,1.1297487020492554
+real fit half,B cell,sepsis,100-1000,1.1931675672531128
+real fit half,B cell,sepsis,1000+,0.9924527406692505
+real fit half,B cell,sepsis_ART,5-20,1.1920348405838013
+real fit half,B cell,sepsis_ART,20-100,1.0523655414581299
+real fit half,B cell,sepsis_ART,100-1000,0.9890243411064148
+real fit half,B cell,sepsis_ART,1000+,1.0211727619171143
+hemosim,B cell,control,5-20,0.8067451119422913
+hemosim,B cell,control,20-100,1.0467861890792847
+hemosim,B cell,control,100-1000,1.0269012451171875
+hemosim,B cell,control,1000+,0.9589150547981262
+hemosim,B cell,sepsis,5-20,0.8817118406295776
+hemosim,B cell,sepsis,20-100,1.1670703887939453
+hemosim,B cell,sepsis,100-1000,1.203566551208496
+hemosim,B cell,sepsis,1000+,1.116027593612671
+hemosim,B cell,sepsis_ART,5-20,0.9538588523864746
+hemosim,B cell,sepsis_ART,20-100,1.161257028579712
+hemosim,B cell,sepsis_ART,100-1000,1.159153699874878
+hemosim,B cell,sepsis_ART,1000+,1.115613579750061
+scvi_default,B cell,control,5-20,1.112663984298706
+scvi_default,B cell,control,20-100,1.0991984605789185
+scvi_default,B cell,control,100-1000,1.0377476215362549
+scvi_default,B cell,control,1000+,0.9409348964691162
+scvi_default,B cell,sepsis,5-20,0.866927981376648
+scvi_default,B cell,sepsis,20-100,1.1902841329574585
+scvi_default,B cell,sepsis,100-1000,1.2710031270980835
+scvi_default,B cell,sepsis,1000+,1.0279617309570312
+scvi_default,B cell,sepsis_ART,5-20,1.2107176780700684
+scvi_default,B cell,sepsis_ART,20-100,1.2217668294906616
+scvi_default,B cell,sepsis_ART,100-1000,1.1777836084365845
+scvi_default,B cell,sepsis_ART,1000+,1.058692455291748
+resampler,B cell,control,5-20,0.9093742966651917
+resampler,B cell,control,20-100,1.0418585538864136
+resampler,B cell,control,100-1000,1.0241612195968628
+resampler,B cell,control,1000+,0.9767731428146362
+resampler,B cell,sepsis,5-20,0.9282478094100952
+resampler,B cell,sepsis,20-100,1.1996768712997437
+resampler,B cell,sepsis,100-1000,1.2392808198928833
+resampler,B cell,sepsis,1000+,1.0224140882492065
+resampler,B cell,sepsis_ART,5-20,1.2576072216033936
+resampler,B cell,sepsis_ART,20-100,1.1521614789962769
+resampler,B cell,sepsis_ART,100-1000,1.0758790969848633
+resampler,B cell,sepsis_ART,1000+,1.052657961845398
+scdesign2,B cell,control,5-20,1.2455521821975708
+scdesign2,B cell,control,20-100,1.2463617324829102
+scdesign2,B cell,control,100-1000,1.1176623106002808
+scdesign2,B cell,control,1000+,0.9733456969261169
+scdesign2,B cell,sepsis,5-20,1.337317705154419
+scdesign2,B cell,sepsis,20-100,1.3616474866867065
+scdesign2,B cell,sepsis,100-1000,1.359676718711853
+scdesign2,B cell,sepsis,1000+,1.026503324508667
+scdesign2,B cell,sepsis_ART,5-20,1.600088357925415
+scdesign2,B cell,sepsis_ART,20-100,1.3397080898284912
+scdesign2,B cell,sepsis_ART,100-1000,1.186242938041687
+scdesign2,B cell,sepsis_ART,1000+,1.0612810850143433
+sparsim_repaired,B cell,control,5-20,1.0383726358413696
+sparsim_repaired,B cell,control,20-100,1.264355182647705
+sparsim_repaired,B cell,control,100-1000,1.0829952955245972
+sparsim_repaired,B cell,control,1000+,1.058895230293274
+sparsim_repaired,B cell,sepsis,5-20,1.5041813850402832
+sparsim_repaired,B cell,sepsis,20-100,1.6885004043579102
+sparsim_repaired,B cell,sepsis,100-1000,1.4354543685913086
+sparsim_repaired,B cell,sepsis,1000+,1.3543802499771118
+sparsim_repaired,B cell,sepsis_ART,5-20,1.517979621887207
+sparsim_repaired,B cell,sepsis_ART,20-100,1.6379228830337524
+sparsim_repaired,B cell,sepsis_ART,100-1000,1.4327168464660645
+sparsim_repaired,B cell,sepsis_ART,1000+,1.3345671892166138
+muscat,B cell,control,5-20,0.6616193652153015
+muscat,B cell,control,20-100,1.0206998586654663
+muscat,B cell,control,100-1000,0.9667048454284668
+muscat,B cell,control,1000+,0.9755535125732422
+muscat,B cell,sepsis,5-20,0.6348040103912354
+muscat,B cell,sepsis,20-100,0.9863607883453369
+muscat,B cell,sepsis,100-1000,1.0374852418899536
+muscat,B cell,sepsis,1000+,0.9030372500419617
+muscat,B cell,sepsis_ART,5-20,0.7818818688392639
+muscat,B cell,sepsis_ART,20-100,0.956654965877533
+muscat,B cell,sepsis_ART,100-1000,0.9793093204498291
+muscat,B cell,sepsis_ART,1000+,0.9588359594345093
+real fit half,T cell,control,5-20,0.8150638937950134
+real fit half,T cell,control,20-100,1.0761704444885254
+real fit half,T cell,control,100-1000,0.9960631132125854
+real fit half,T cell,control,1000+,0.7701718807220459
+real fit half,T cell,sepsis,5-20,0.9213513731956482
+real fit half,T cell,sepsis,20-100,1.0813449621200562
+real fit half,T cell,sepsis,100-1000,1.1967756748199463
+real fit half,T cell,sepsis,1000+,1.1959710121154785
+real fit half,T cell,sepsis_ART,5-20,0.962511420249939
+real fit half,T cell,sepsis_ART,20-100,1.018458604812622
+real fit half,T cell,sepsis_ART,100-1000,1.0318763256072998
+real fit half,T cell,sepsis_ART,1000+,1.1527889966964722
+hemosim,T cell,control,5-20,0.8339099287986755
+hemosim,T cell,control,20-100,1.2369771003723145
+hemosim,T cell,control,100-1000,1.002279281616211
+hemosim,T cell,control,1000+,0.7478018403053284
+hemosim,T cell,sepsis,5-20,0.8211635947227478
+hemosim,T cell,sepsis,20-100,1.104745864868164
+hemosim,T cell,sepsis,100-1000,1.167647361755371
+hemosim,T cell,sepsis,1000+,1.1569443941116333
+hemosim,T cell,sepsis_ART,5-20,1.0240490436553955
+hemosim,T cell,sepsis_ART,20-100,1.0672050714492798
+hemosim,T cell,sepsis_ART,100-1000,1.1701239347457886
+hemosim,T cell,sepsis_ART,1000+,1.1152349710464478
+scvi_default,T cell,control,5-20,0.8676660656929016
+scvi_default,T cell,control,20-100,1.2801576852798462
+scvi_default,T cell,control,100-1000,1.0376888513565063
+scvi_default,T cell,control,1000+,0.7857615351676941
+scvi_default,T cell,sepsis,5-20,0.9873050451278687
+scvi_default,T cell,sepsis,20-100,1.1765246391296387
+scvi_default,T cell,sepsis,100-1000,1.2896589040756226
+scvi_default,T cell,sepsis,1000+,1.2635360956192017
+scvi_default,T cell,sepsis_ART,5-20,1.182155966758728
+scvi_default,T cell,sepsis_ART,20-100,1.142815351486206
+scvi_default,T cell,sepsis_ART,100-1000,1.2213823795318604
+scvi_default,T cell,sepsis_ART,1000+,1.2674137353897095
+resampler,T cell,control,5-20,0.9464369416236877
+resampler,T cell,control,20-100,1.2080914974212646
+resampler,T cell,control,100-1000,1.0517667531967163
+resampler,T cell,control,1000+,0.8002073168754578
+resampler,T cell,sepsis,5-20,1.0003538131713867
+resampler,T cell,sepsis,20-100,1.175536870956421
+resampler,T cell,sepsis,100-1000,1.2679674625396729
+resampler,T cell,sepsis,1000+,1.2466036081314087
+resampler,T cell,sepsis_ART,5-20,1.1114299297332764
+resampler,T cell,sepsis_ART,20-100,1.1237033605575562
+resampler,T cell,sepsis_ART,100-1000,1.1300530433654785
+resampler,T cell,sepsis_ART,1000+,1.200661540031433
+scdesign2,T cell,control,5-20,1.2373908758163452
+scdesign2,T cell,control,20-100,1.5392284393310547
+scdesign2,T cell,control,100-1000,1.145944595336914
+scdesign2,T cell,control,1000+,0.7816030383110046
+scdesign2,T cell,sepsis,5-20,1.2840560674667358
+scdesign2,T cell,sepsis,20-100,1.3452537059783936
+scdesign2,T cell,sepsis,100-1000,1.3161697387695312
+scdesign2,T cell,sepsis,1000+,1.1973047256469727
+scdesign2,T cell,sepsis_ART,5-20,1.4811081886291504
+scdesign2,T cell,sepsis_ART,20-100,1.3073571920394897
+scdesign2,T cell,sepsis_ART,100-1000,1.268873691558838
+scdesign2,T cell,sepsis_ART,1000+,1.2189435958862305
+sparsim_repaired,T cell,control,5-20,1.0130366086959839
+sparsim_repaired,T cell,control,20-100,1.4707919359207153
+sparsim_repaired,T cell,control,100-1000,1.1301848888397217
+sparsim_repaired,T cell,control,1000+,0.8488506078720093
+sparsim_repaired,T cell,sepsis,5-20,0.9393667578697205
+sparsim_repaired,T cell,sepsis,20-100,1.2176457643508911
+sparsim_repaired,T cell,sepsis,100-1000,1.176131010055542
+sparsim_repaired,T cell,sepsis,1000+,1.132419228553772
+sparsim_repaired,T cell,sepsis_ART,5-20,1.253123164176941
+sparsim_repaired,T cell,sepsis_ART,20-100,1.2038663625717163
+sparsim_repaired,T cell,sepsis_ART,100-1000,1.2289015054702759
+sparsim_repaired,T cell,sepsis_ART,1000+,1.0360482931137085
+muscat,T cell,control,5-20,0.6542074084281921
+muscat,T cell,control,20-100,1.075059175491333
+muscat,T cell,control,100-1000,0.9666735529899597
+muscat,T cell,control,1000+,0.8476852774620056
+muscat,T cell,sepsis,5-20,0.7210845351219177
+muscat,T cell,sepsis,20-100,0.9647536277770996
+muscat,T cell,sepsis,100-1000,1.08920156955719
+muscat,T cell,sepsis,1000+,1.1747084856033325
+muscat,T cell,sepsis_ART,5-20,0.834393322467804
+muscat,T cell,sepsis_ART,20-100,0.9630845785140991
+muscat,T cell,sepsis_ART,100-1000,1.0150771141052246
+muscat,T cell,sepsis_ART,1000+,1.050157904624939

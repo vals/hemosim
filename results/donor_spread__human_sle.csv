@@ -1,0 +1,305 @@
+method,cell_type,condition,counts,sd_ratio
+real fit half,cluster00,SLE,5-20,0.9409659504890442
+real fit half,cluster00,SLE,20-100,0.9830536842346191
+real fit half,cluster00,SLE,100-1000,0.9717645645141602
+real fit half,cluster00,SLE,1000+,0.6997605562210083
+real fit half,cluster00,healthy,5-20,1.0679386854171753
+real fit half,cluster00,healthy,20-100,0.9998890161514282
+real fit half,cluster00,healthy,100-1000,0.9640499949455261
+real fit half,cluster00,healthy,1000+,0.7101007699966431
+hemosim,cluster00,SLE,5-20,0.8381949067115784
+hemosim,cluster00,SLE,20-100,1.0112149715423584
+hemosim,cluster00,SLE,100-1000,1.0247822999954224
+hemosim,cluster00,SLE,1000+,0.691520631313324
+hemosim,cluster00,healthy,5-20,1.071260690689087
+hemosim,cluster00,healthy,20-100,0.9951081871986389
+hemosim,cluster00,healthy,100-1000,1.0361313819885254
+hemosim,cluster00,healthy,1000+,0.7412604689598083
+scvi_default,cluster00,SLE,5-20,1.0059033632278442
+scvi_default,cluster00,SLE,20-100,0.9600093960762024
+scvi_default,cluster00,SLE,100-1000,1.0114423036575317
+scvi_default,cluster00,SLE,1000+,0.7417051792144775
+scvi_default,cluster00,healthy,5-20,0.9356096982955933
+scvi_default,cluster00,healthy,20-100,0.9973855018615723
+scvi_default,cluster00,healthy,100-1000,1.0352381467819214
+scvi_default,cluster00,healthy,1000+,0.716041624546051
+resampler,cluster00,SLE,5-20,1.0783697366714478
+resampler,cluster00,SLE,20-100,1.0558438301086426
+resampler,cluster00,SLE,100-1000,1.014073371887207
+resampler,cluster00,SLE,1000+,0.7415885925292969
+resampler,cluster00,healthy,5-20,1.1337218284606934
+resampler,cluster00,healthy,20-100,1.0561745166778564
+resampler,cluster00,healthy,100-1000,1.0109925270080566
+resampler,cluster00,healthy,1000+,0.721069872379303
+real fit half,cluster10,SLE,5-20,1.0188138484954834
+real fit half,cluster10,SLE,20-100,1.1940245628356934
+real fit half,cluster10,SLE,100-1000,1.0670019388198853
+real fit half,cluster10,SLE,1000+,1.1014938354492188
+real fit half,cluster10,healthy,5-20,0.9745660424232483
+real fit half,cluster10,healthy,20-100,0.9952040314674377
+real fit half,cluster10,healthy,100-1000,0.8734259605407715
+real fit half,cluster10,healthy,1000+,0.9289315342903137
+hemosim,cluster10,SLE,5-20,0.9417421817779541
+hemosim,cluster10,SLE,20-100,1.017749309539795
+hemosim,cluster10,SLE,100-1000,1.1330299377441406
+hemosim,cluster10,SLE,1000+,1.0416902303695679
+hemosim,cluster10,healthy,5-20,1.0279308557510376
+hemosim,cluster10,healthy,20-100,1.1644854545593262
+hemosim,cluster10,healthy,100-1000,0.916138768196106
+hemosim,cluster10,healthy,1000+,0.7481762170791626
+scvi_default,cluster10,SLE,5-20,0.9582398533821106
+scvi_default,cluster10,SLE,20-100,1.0689479112625122
+scvi_default,cluster10,SLE,100-1000,1.0893608331680298
+scvi_default,cluster10,SLE,1000+,1.2092418670654297
+scvi_default,cluster10,healthy,5-20,0.9946625232696533
+scvi_default,cluster10,healthy,20-100,1.0299571752548218
+scvi_default,cluster10,healthy,100-1000,0.8502064943313599
+scvi_default,cluster10,healthy,1000+,0.8623965382575989
+resampler,cluster10,SLE,5-20,1.1065254211425781
+resampler,cluster10,SLE,20-100,1.2253315448760986
+resampler,cluster10,SLE,100-1000,1.1133426427841187
+resampler,cluster10,SLE,1000+,1.120249629020691
+resampler,cluster10,healthy,5-20,1.1262381076812744
+resampler,cluster10,healthy,20-100,1.0822094678878784
+resampler,cluster10,healthy,100-1000,0.902815043926239
+resampler,cluster10,healthy,1000+,0.9360135197639465
+real fit half,cluster03,SLE,5-20,1.0738693475723267
+real fit half,cluster03,SLE,20-100,1.0626696348190308
+real fit half,cluster03,SLE,100-1000,0.959092915058136
+real fit half,cluster03,SLE,1000+,0.8311144709587097
+real fit half,cluster03,healthy,5-20,1.2109637260437012
+real fit half,cluster03,healthy,20-100,0.9376253485679626
+real fit half,cluster03,healthy,100-1000,1.0047873258590698
+real fit half,cluster03,healthy,1000+,0.880571722984314
+hemosim,cluster03,SLE,5-20,1.058118462562561
+hemosim,cluster03,SLE,20-100,1.145714282989502
+hemosim,cluster03,SLE,100-1000,1.0218943357467651
+hemosim,cluster03,SLE,1000+,0.7639089822769165
+hemosim,cluster03,healthy,5-20,1.1836578845977783
+hemosim,cluster03,healthy,20-100,1.0391316413879395
+hemosim,cluster03,healthy,100-1000,1.0572566986083984
+hemosim,cluster03,healthy,1000+,0.8109280467033386
+scvi_default,cluster03,SLE,5-20,1.087111473083496
+scvi_default,cluster03,SLE,20-100,1.0780161619186401
+scvi_default,cluster03,SLE,100-1000,0.9690341353416443
+scvi_default,cluster03,SLE,1000+,0.7943180799484253
+scvi_default,cluster03,healthy,5-20,0.8587256073951721
+scvi_default,cluster03,healthy,20-100,0.9417846202850342
+scvi_default,cluster03,healthy,100-1000,0.9661889672279358
+scvi_default,cluster03,healthy,1000+,0.6878618597984314
+resampler,cluster03,SLE,5-20,1.1969242095947266
+resampler,cluster03,SLE,20-100,1.1650482416152954
+resampler,cluster03,SLE,100-1000,1.0106831789016724
+resampler,cluster03,SLE,1000+,0.8308196663856506
+resampler,cluster03,healthy,5-20,1.2603240013122559
+resampler,cluster03,healthy,20-100,1.0406947135925293
+resampler,cluster03,healthy,100-1000,1.0617629289627075
+resampler,cluster03,healthy,1000+,0.8836694359779358
+real fit half,cluster08,SLE,5-20,0.9459754824638367
+real fit half,cluster08,SLE,20-100,0.9663012027740479
+real fit half,cluster08,SLE,100-1000,0.9465612173080444
+real fit half,cluster08,SLE,1000+,0.8869206309318542
+real fit half,cluster08,healthy,5-20,0.9848589301109314
+real fit half,cluster08,healthy,20-100,0.9129902124404907
+real fit half,cluster08,healthy,100-1000,0.9451658129692078
+real fit half,cluster08,healthy,1000+,0.9712886214256287
+hemosim,cluster08,SLE,5-20,0.9662274122238159
+hemosim,cluster08,SLE,20-100,1.1006354093551636
+hemosim,cluster08,SLE,100-1000,0.9779876470565796
+hemosim,cluster08,SLE,1000+,0.9358763694763184
+hemosim,cluster08,healthy,5-20,0.8732223510742188
+hemosim,cluster08,healthy,20-100,0.9938071966171265
+hemosim,cluster08,healthy,100-1000,1.0092566013336182
+hemosim,cluster08,healthy,1000+,0.9021091461181641
+scvi_default,cluster08,SLE,5-20,0.8964805006980896
+scvi_default,cluster08,SLE,20-100,0.9700530767440796
+scvi_default,cluster08,SLE,100-1000,0.8029145002365112
+scvi_default,cluster08,SLE,1000+,0.8938309550285339
+scvi_default,cluster08,healthy,5-20,0.9140617251396179
+scvi_default,cluster08,healthy,20-100,0.8633521795272827
+scvi_default,cluster08,healthy,100-1000,0.9384323358535767
+scvi_default,cluster08,healthy,1000+,0.9005876183509827
+resampler,cluster08,SLE,5-20,1.0220098495483398
+resampler,cluster08,SLE,20-100,1.0625556707382202
+resampler,cluster08,SLE,100-1000,0.9706755876541138
+resampler,cluster08,SLE,1000+,0.9262996315956116
+resampler,cluster08,healthy,5-20,1.1143208742141724
+resampler,cluster08,healthy,20-100,0.9667357802391052
+resampler,cluster08,healthy,100-1000,0.9880372881889343
+resampler,cluster08,healthy,1000+,1.0067716836929321
+real fit half,cluster01,SLE,20-100,0.927179217338562
+real fit half,cluster01,SLE,100-1000,0.9969979524612427
+real fit half,cluster01,SLE,1000+,0.9868516325950623
+real fit half,cluster01,healthy,5-20,0.9079665541648865
+real fit half,cluster01,healthy,20-100,0.9634475111961365
+real fit half,cluster01,healthy,100-1000,1.0196282863616943
+real fit half,cluster01,healthy,1000+,1.0271339416503906
+hemosim,cluster01,SLE,20-100,1.1013506650924683
+hemosim,cluster01,SLE,100-1000,1.0504788160324097
+hemosim,cluster01,SLE,1000+,0.9804625511169434
+hemosim,cluster01,healthy,5-20,1.1331331729888916
+hemosim,cluster01,healthy,20-100,1.0528360605239868
+hemosim,cluster01,healthy,100-1000,1.1162242889404297
+hemosim,cluster01,healthy,1000+,1.0892664194107056
+scvi_default,cluster01,SLE,20-100,0.9894804954528809
+scvi_default,cluster01,SLE,100-1000,1.039263367652893
+scvi_default,cluster01,SLE,1000+,0.9996283650398254
+scvi_default,cluster01,healthy,5-20,0.7810013294219971
+scvi_default,cluster01,healthy,20-100,0.9157205820083618
+scvi_default,cluster01,healthy,100-1000,0.9952102303504944
+scvi_default,cluster01,healthy,1000+,1.0155830383300781
+resampler,cluster01,SLE,20-100,0.9625144600868225
+resampler,cluster01,SLE,100-1000,1.0383158922195435
+resampler,cluster01,SLE,1000+,1.0200424194335938
+resampler,cluster01,healthy,5-20,0.9536615610122681
+resampler,cluster01,healthy,20-100,1.0293062925338745
+resampler,cluster01,healthy,100-1000,1.0945262908935547
+resampler,cluster01,healthy,1000+,1.0439465045928955
+real fit half,cluster02,SLE,5-20,1.0075087547302246
+real fit half,cluster02,SLE,20-100,0.9518483877182007
+real fit half,cluster02,SLE,100-1000,1.0101104974746704
+real fit half,cluster02,SLE,1000+,1.0360684394836426
+real fit half,cluster02,healthy,5-20,0.9086723327636719
+real fit half,cluster02,healthy,20-100,0.9706594944000244
+real fit half,cluster02,healthy,100-1000,0.9119401574134827
+real fit half,cluster02,healthy,1000+,0.8964152336120605
+hemosim,cluster02,SLE,5-20,0.8307597041130066
+hemosim,cluster02,SLE,20-100,0.883664071559906
+hemosim,cluster02,SLE,100-1000,1.0282458066940308
+hemosim,cluster02,SLE,1000+,1.0369993448257446
+hemosim,cluster02,healthy,5-20,1.091463327407837
+hemosim,cluster02,healthy,20-100,1.1660706996917725
+hemosim,cluster02,healthy,100-1000,0.9470672607421875
+hemosim,cluster02,healthy,1000+,0.8201733231544495
+scvi_default,cluster02,SLE,5-20,0.9309640526771545
+scvi_default,cluster02,SLE,20-100,0.9017878770828247
+scvi_default,cluster02,SLE,100-1000,1.061308741569519
+scvi_default,cluster02,SLE,1000+,1.0487701892852783
+scvi_default,cluster02,healthy,5-20,1.0329276323318481
+scvi_default,cluster02,healthy,20-100,1.0150045156478882
+scvi_default,cluster02,healthy,100-1000,0.8951665163040161
+scvi_default,cluster02,healthy,1000+,0.7635068297386169
+resampler,cluster02,SLE,5-20,1.144941806793213
+resampler,cluster02,SLE,20-100,1.0487773418426514
+resampler,cluster02,SLE,100-1000,1.062464714050293
+resampler,cluster02,SLE,1000+,1.0372872352600098
+resampler,cluster02,healthy,5-20,1.1292738914489746
+resampler,cluster02,healthy,20-100,1.1140267848968506
+resampler,cluster02,healthy,100-1000,0.9825409650802612
+resampler,cluster02,healthy,1000+,0.9107243418693542
+real fit half,cluster07,SLE,5-20,0.977109432220459
+real fit half,cluster07,SLE,20-100,0.9495202302932739
+real fit half,cluster07,SLE,100-1000,1.0197442770004272
+real fit half,cluster07,SLE,1000+,0.9382330179214478
+real fit half,cluster07,healthy,5-20,1.241418480873108
+real fit half,cluster07,healthy,20-100,1.048789620399475
+real fit half,cluster07,healthy,100-1000,1.0187262296676636
+real fit half,cluster07,healthy,1000+,0.9239992499351501
+hemosim,cluster07,SLE,5-20,0.7282297611236572
+hemosim,cluster07,SLE,20-100,1.0140413045883179
+hemosim,cluster07,SLE,100-1000,1.099933385848999
+hemosim,cluster07,SLE,1000+,0.8877068758010864
+hemosim,cluster07,healthy,5-20,1.150015115737915
+hemosim,cluster07,healthy,20-100,1.2287702560424805
+hemosim,cluster07,healthy,100-1000,1.1337454319000244
+hemosim,cluster07,healthy,1000+,0.8427096605300903
+scvi_default,cluster07,SLE,5-20,0.7419787645339966
+scvi_default,cluster07,SLE,20-100,0.9503982663154602
+scvi_default,cluster07,SLE,100-1000,1.0469235181808472
+scvi_default,cluster07,SLE,1000+,0.8955737948417664
+scvi_default,cluster07,healthy,5-20,0.9737948775291443
+scvi_default,cluster07,healthy,20-100,1.0222197771072388
+scvi_default,cluster07,healthy,100-1000,1.0259389877319336
+scvi_default,cluster07,healthy,1000+,0.7236929535865784
+resampler,cluster07,SLE,5-20,1.1106196641921997
+resampler,cluster07,SLE,20-100,1.069361686706543
+resampler,cluster07,SLE,100-1000,1.0957529544830322
+resampler,cluster07,SLE,1000+,0.9688611626625061
+resampler,cluster07,healthy,5-20,1.3282651901245117
+resampler,cluster07,healthy,20-100,1.1187180280685425
+resampler,cluster07,healthy,100-1000,1.0615971088409424
+resampler,cluster07,healthy,1000+,0.9602323770523071
+real fit half,cluster04,SLE,5-20,1.0116605758666992
+real fit half,cluster04,SLE,20-100,0.9824694991111755
+real fit half,cluster04,SLE,100-1000,1.0655057430267334
+hemosim,cluster04,SLE,5-20,1.0300785303115845
+hemosim,cluster04,SLE,20-100,1.0699706077575684
+hemosim,cluster04,SLE,100-1000,1.212908148765564
+scvi_default,cluster04,SLE,5-20,1.0222135782241821
+scvi_default,cluster04,SLE,20-100,0.9683336615562439
+scvi_default,cluster04,SLE,100-1000,1.0808724164962769
+resampler,cluster04,SLE,5-20,1.0809823274612427
+resampler,cluster04,SLE,20-100,1.0330119132995605
+resampler,cluster04,SLE,100-1000,1.0908809900283813
+real fit half,cluster06,SLE,5-20,1.0012552738189697
+real fit half,cluster06,SLE,20-100,1.1177036762237549
+real fit half,cluster06,SLE,100-1000,1.1900684833526611
+real fit half,cluster06,SLE,1000+,1.163264274597168
+real fit half,cluster06,healthy,5-20,1.0280488729476929
+real fit half,cluster06,healthy,20-100,1.0224460363388062
+real fit half,cluster06,healthy,100-1000,0.965379536151886
+real fit half,cluster06,healthy,1000+,0.9198536276817322
+hemosim,cluster06,SLE,5-20,1.0543932914733887
+hemosim,cluster06,SLE,20-100,1.2395565509796143
+hemosim,cluster06,SLE,100-1000,1.2787458896636963
+hemosim,cluster06,SLE,1000+,1.2167384624481201
+hemosim,cluster06,healthy,5-20,1.0027029514312744
+hemosim,cluster06,healthy,20-100,1.1518197059631348
+hemosim,cluster06,healthy,100-1000,0.9425585269927979
+hemosim,cluster06,healthy,1000+,1.0614465475082397
+scvi_default,cluster06,SLE,5-20,1.0081974267959595
+scvi_default,cluster06,SLE,20-100,1.1651548147201538
+scvi_default,cluster06,SLE,100-1000,1.2930090427398682
+scvi_default,cluster06,SLE,1000+,1.1180778741836548
+scvi_default,cluster06,healthy,5-20,1.0040313005447388
+scvi_default,cluster06,healthy,20-100,1.0780400037765503
+scvi_default,cluster06,healthy,100-1000,0.9278991222381592
+scvi_default,cluster06,healthy,1000+,0.6877648830413818
+resampler,cluster06,SLE,5-20,1.1925568580627441
+resampler,cluster06,SLE,20-100,1.2486704587936401
+resampler,cluster06,SLE,100-1000,1.2401580810546875
+resampler,cluster06,SLE,1000+,1.20027756690979
+resampler,cluster06,healthy,5-20,1.1841500997543335
+resampler,cluster06,healthy,20-100,1.1509802341461182
+resampler,cluster06,healthy,100-1000,1.0206797122955322
+resampler,cluster06,healthy,1000+,0.9471387267112732
+real fit half,cluster05,SLE,5-20,1.1879963874816895
+real fit half,cluster05,SLE,20-100,1.0254102945327759
+real fit half,cluster05,SLE,100-1000,1.0146194696426392
+real fit half,cluster05,SLE,1000+,0.9340988993644714
+real fit half,cluster05,healthy,20-100,1.1312845945358276
+real fit half,cluster05,healthy,100-1000,1.074276089668274
+real fit half,cluster05,healthy,1000+,1.1788387298583984
+hemosim,cluster05,SLE,5-20,1.1500645875930786
+hemosim,cluster05,SLE,20-100,1.0938047170639038
+hemosim,cluster05,SLE,100-1000,1.0476436614990234
+hemosim,cluster05,SLE,1000+,0.7983357310295105
+hemosim,cluster05,healthy,20-100,1.21603524684906
+hemosim,cluster05,healthy,100-1000,1.1326740980148315
+hemosim,cluster05,healthy,1000+,0.9694042205810547
+scvi_default,cluster05,SLE,5-20,0.9470467567443848
+scvi_default,cluster05,SLE,20-100,0.9999770522117615
+scvi_default,cluster05,SLE,100-1000,0.9650745987892151
+scvi_default,cluster05,SLE,1000+,0.8869727253913879
+scvi_default,cluster05,healthy,20-100,1.2060388326644897
+scvi_default,cluster05,healthy,100-1000,1.0468751192092896
+scvi_default,cluster05,healthy,1000+,0.942476749420166
+resampler,cluster05,SLE,5-20,1.3274935483932495
+resampler,cluster05,SLE,20-100,1.1490005254745483
+resampler,cluster05,SLE,100-1000,1.0661063194274902
+resampler,cluster05,SLE,1000+,0.9400756359100342
+resampler,cluster05,healthy,20-100,1.2444429397583008
+resampler,cluster05,healthy,100-1000,1.1345603466033936
+resampler,cluster05,healthy,1000+,1.1700252294540405
+real fit half,cluster09,SLE,5-20,0.9083568453788757
+real fit half,cluster09,SLE,20-100,0.4988481104373932
+real fit half,cluster09,SLE,100-1000,0.27692776918411255
+hemosim,cluster09,SLE,5-20,1.158200979232788
+hemosim,cluster09,SLE,20-100,0.6675475239753723
+hemosim,cluster09,SLE,100-1000,0.501213788986206
+scvi_default,cluster09,SLE,5-20,0.990700364112854
+scvi_default,cluster09,SLE,20-100,0.5275835394859314
+scvi_default,cluster09,SLE,100-1000,0.27833861112594604
+resampler,cluster09,SLE,5-20,1.026232123374939
+resampler,cluster09,SLE,20-100,0.5255324840545654
+resampler,cluster09,SLE,100-1000,0.26942893862724304

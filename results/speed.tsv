@@ -1,0 +1,25 @@
+fit blood_compact	1.7	0.16
+simulate blood_compact (6300 cells)	0.1	0.08
+fit blood_compact_1k	0.7	0.08
+simulate blood_compact_1k (6300 cells)	0.1	0.04
+fit blood_mid	4.4	1.18
+simulate blood_mid (45402 cells)	0.8	0.46
+fit blood_full	8.1	1.55
+simulate blood_full (45402 cells)	1.1	0.69
+fit human_sle	3.5	0.64
+simulate human_sle (29982 cells)	0.4	0.31
+fit human_timecourse	3.6	0.83
+simulate human_timecourse (29971 cells)	0.7	0.43
+fit human_flu_abx	2.7	0.55
+simulate human_flu_abx (17158 cells)	0.4	0.31
+fit human_h5n1	1.9	0.19
+simulate human_h5n1 (5569 cells)	0.1	0.10
+fit human_h5n1_1k	0.8	0.08
+simulate human_h5n1_1k (5569 cells)	0.1	0.04
+fit human_h5n1_2k	1.4	0.14
+simulate human_h5n1_2k (5569 cells)	0.1	0.07
+fit blood_full	8.1	1.55
+simulate 100000 cells, 1 thread	10.0	1.36
+simulate 1000000 cells, 8 threads	22.9	1.97
+size of the 1M-cell output	12G
+experiment, 2 x 6 donors x 5000 cells, 8 threads	2.7	0.93

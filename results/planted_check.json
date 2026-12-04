@@ -1,0 +1,184 @@
+{
+ "truth_recovery": [
+  {
+   "effects": "estimated",
+   "cell_type": "B cell",
+   "genes_tested": 9667,
+   "planted": 5978,
+   "corr": 0.9815587693207962,
+   "slope": 1.011118020597391,
+   "rmse_planted": 0.19173921837116195,
+   "null_sd": 0.20228004455566406,
+   "sign_agree_abs_gt_0p5": 0.9987476518472135
+  },
+  {
+   "effects": "estimated",
+   "cell_type": "T cell",
+   "genes_tested": 9281,
+   "planted": 5828,
+   "corr": 0.9810303700372981,
+   "slope": 1.0153988424676121,
+   "rmse_planted": 0.18001999929728207,
+   "null_sd": 0.15654897689819336,
+   "sign_agree_abs_gt_0p5": 0.9996659986639946
+  },
+  {
+   "effects": "estimated",
+   "cell_type": "Macro",
+   "genes_tested": 1272,
+   "planted": 742,
+   "corr": 0.9721004406090334,
+   "slope": 1.0123295926192324,
+   "rmse_planted": 0.43783402681263883,
+   "null_sd": 0.27103787660598755,
+   "sign_agree_abs_gt_0p5": 0.9880952380952381
+  },
+  {
+   "effects": "estimated",
+   "cell_type": "NK cell",
+   "genes_tested": 1909,
+   "planted": 989,
+   "corr": 0.9754214043476064,
+   "slope": 1.006933327063799,
+   "rmse_planted": 0.22160924771760954,
+   "null_sd": 0.21928651630878448,
+   "sign_agree_abs_gt_0p5": 0.998158379373849
+  },
+  {
+   "effects": "shuffled",
+   "cell_type": "B cell",
+   "genes_tested": 9403,
+   "planted": 5605,
+   "corr": 0.980829992098466,
+   "slope": 1.0051542009105137,
+   "rmse_planted": 0.20562470445991748,
+   "null_sd": 0.1912248283624649,
+   "sign_agree_abs_gt_0p5": 0.997358864311654
+  },
+  {
+   "effects": "shuffled",
+   "cell_type": "T cell",
+   "genes_tested": 9105,
+   "planted": 5386,
+   "corr": 0.984400152258233,
+   "slope": 1.0006899356680856,
+   "rmse_planted": 0.17194248530656273,
+   "null_sd": 0.15998941659927368,
+   "sign_agree_abs_gt_0p5": 0.9985945186226283
+  },
+  {
+   "effects": "shuffled",
+   "cell_type": "Macro",
+   "genes_tested": 1908,
+   "planted": 984,
+   "corr": 0.9898683482369643,
+   "slope": 0.999725724553625,
+   "rmse_planted": 0.2507741185464621,
+   "null_sd": 0.24232137203216553,
+   "sign_agree_abs_gt_0p5": 0.998422712933754
+  },
+  {
+   "effects": "shuffled",
+   "cell_type": "NK cell",
+   "genes_tested": 2129,
+   "planted": 993,
+   "corr": 0.9827327264860529,
+   "slope": 0.9826706001196478,
+   "rmse_planted": 0.2109062961992858,
+   "null_sd": 0.1954597532749176,
+   "sign_agree_abs_gt_0p5": 1.0
+  }
+ ],
+ "planted_realism": [
+  {
+   "cell_type": "B cell",
+   "source": "real sepsis, fit half",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.4944948888888889
+  },
+  {
+   "cell_type": "B cell",
+   "source": "planted: treatment arm",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9988464444444445
+  },
+  {
+   "cell_type": "B cell",
+   "source": "planted: control arm (no effect)",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9998276666666666
+  },
+  {
+   "cell_type": "B cell",
+   "source": "real control, fit half",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9999415555555555
+  },
+  {
+   "cell_type": "B cell",
+   "source": "real sepsis, one other mouse (SM1 vs SM2+SM3)",
+   "n": 2208,
+   "auc_vs_real_sepsis": 0.9597503019323672
+  },
+  {
+   "cell_type": "T cell",
+   "source": "real sepsis, fit half",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.5149716666666667
+  },
+  {
+   "cell_type": "T cell",
+   "source": "planted: treatment arm",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9981048888888888
+  },
+  {
+   "cell_type": "T cell",
+   "source": "planted: control arm (no effect)",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9999417777777778
+  },
+  {
+   "cell_type": "T cell",
+   "source": "real control, fit half",
+   "n": 3000,
+   "auc_vs_real_sepsis": 0.9999183333333334
+  },
+  {
+   "cell_type": "T cell",
+   "source": "real sepsis, one other mouse (SM1 vs SM2+SM3)",
+   "n": 1738,
+   "auc_vs_real_sepsis": 0.9401540879620536
+  },
+  {
+   "cell_type": "Macro",
+   "source": "real sepsis, fit half",
+   "n": 685,
+   "auc_vs_real_sepsis": 0.5092425546382771
+  },
+  {
+   "cell_type": "Macro",
+   "source": "planted: treatment arm",
+   "n": 744,
+   "auc_vs_real_sepsis": 0.9972042228169852
+  },
+  {
+   "cell_type": "Macro",
+   "source": "planted: control arm (no effect)",
+   "n": 369,
+   "auc_vs_real_sepsis": 0.9997041455130709
+  },
+  {
+   "cell_type": "Macro",
+   "source": "real control, fit half",
+   "n": 366,
+   "auc_vs_real_sepsis": 0.9992244732383612
+  },
+  {
+   "cell_type": "Macro",
+   "source": "real sepsis, one other mouse (SM1 vs SM2+SM3)",
+   "n": 278,
+   "auc_vs_real_sepsis": 0.9377231710963747
+  }
+ ]
+}

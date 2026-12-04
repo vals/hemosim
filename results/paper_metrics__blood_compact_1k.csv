@@ -1,0 +1,1373 @@
+benchmark,protocol,own_protocol,scope,group,n_group,paper,measure,method,value
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,resampler,0.06599999999999998
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,resampler,0.044
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,resampler,0.012333333333333418
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,resampler,0.03599999999999992
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,resampler,0.024333333333333318
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,resampler,0.018994974874371864
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,resampler,0.03934673366834174
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),resampler,0.034
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),resampler,0.04200000000000001
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,resampler,0.035999999999999976
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",resampler,0.10888888888888881
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,resampler,0.000546704926316699
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,resampler,0.012333333333333418
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,resampler,0.024333333333333318
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,resampler,0.031679197994987474
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,resampler,0.04626566416040101
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),resampler,0.3181085561646899
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",resampler,0.025547577266408637
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),resampler,0.010209666666666667
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),resampler,0.030000000000000027
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),resampler,0.016999999999999904
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),resampler,0.03499999999999992
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,resampler,0.9909493249071476
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,resampler,0.009517583926290827
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),resampler,0.00953106212424848
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),resampler,0.012333333333333418
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),resampler,0.024333333333333318
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),resampler,0.0227870680044593
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,resampler,0.030000000000000027
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,resampler,0.016999999999999904
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,resampler,0.03499999999999992
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,resampler,0.035999999999999976
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,resampler,0.005576441102756791
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,resampler,0.012333333333333418
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,resampler,0.024333333333333318
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,resampler,0.06844221105527643
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,resampler,0.11010050251256281
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,resampler,0.02066666666666661
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,scvi_default,0.021999999999999992
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,scvi_default,0.026000000000000023
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,scvi_default,0.01666666666666672
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,scvi_default,0.017999999999999905
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,scvi_default,0.015000000000000013
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,scvi_default,0.04834170854271358
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,scvi_default,0.12462311557788944
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),scvi_default,0.023999999999999994
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),scvi_default,0.043
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,scvi_default,0.01799999999999996
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",scvi_default,0.04202020202020201
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,scvi_default,0.0009396943527472112
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,scvi_default,0.01666666666666672
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,scvi_default,0.015000000000000013
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,scvi_default,0.09537593984962411
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,scvi_default,0.106328320802005
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),scvi_default,0.37561936488019887
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",scvi_default,0.030441259788893775
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),scvi_default,0.011247666666666668
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),scvi_default,0.013000000000000012
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),scvi_default,0.039000000000000035
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),scvi_default,0.020000000000000018
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,scvi_default,0.9622188945347876
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,scvi_default,0.009604335328902805
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),scvi_default,0.013811623246492988
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),scvi_default,0.01666666666666672
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),scvi_default,0.015000000000000013
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),scvi_default,0.04807134894091414
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,scvi_default,0.013000000000000012
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,scvi_default,0.039000000000000035
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,scvi_default,0.020000000000000018
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,scvi_default,0.01799999999999996
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,scvi_default,0.014523809523809522
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,scvi_default,0.01666666666666672
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,scvi_default,0.015000000000000013
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,scvi_default,0.04221105527638193
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,scvi_default,0.054723618090452286
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,scvi_default,0.018000000000000016
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,zinbwave,0.089
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,zinbwave,0.04600000000000001
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,zinbwave,0.016666666666666607
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,zinbwave,0.03199999999999992
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,zinbwave,0.021666666666666667
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,zinbwave,0.0343718592964824
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,zinbwave,0.11050251256281407
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),zinbwave,0.01899999999999999
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),zinbwave,0.043999999999999984
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,zinbwave,0.03199999999999997
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",zinbwave,0.10828282828282831
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,zinbwave,0.0014910525569309385
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,zinbwave,0.016666666666666607
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,zinbwave,0.021666666666666723
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,zinbwave,0.10234335839598996
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,zinbwave,0.1255889724310777
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),zinbwave,0.4089048191489346
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",zinbwave,0.025419506107873885
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),zinbwave,0.009300333333333334
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),zinbwave,0.02300000000000002
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),zinbwave,0.051000000000000045
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),zinbwave,0.029999999999999916
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,zinbwave,1.1872365947547587
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,zinbwave,0.011911542228294814
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),zinbwave,0.01022044088176352
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),zinbwave,0.016666666666666607
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),zinbwave,0.021666666666666667
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),zinbwave,0.030457079152731298
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,zinbwave,0.02300000000000002
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,zinbwave,0.051000000000000045
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,zinbwave,0.029999999999999916
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,zinbwave,0.03199999999999997
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,zinbwave,0.015501253132832016
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,zinbwave,0.016666666666666607
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,zinbwave,0.021666666666666723
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,zinbwave,0.07100502512562812
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,zinbwave,0.06592964824120606
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,zinbwave,0.013666666666666605
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,scdesign3,0.096
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,scdesign3,0.10400000000000001
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,scdesign3,0.066
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,scdesign3,0.04499999999999993
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,scdesign3,0.10233333333333339
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,scdesign3,0.1041708542713568
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,scdesign3,0.1584422110552764
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),scdesign3,0.01200000000000001
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),scdesign3,0.02400000000000002
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,scdesign3,0.044999999999999984
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",scdesign3,0.26282828282828286
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,scdesign3,0.0033760199437354865
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,scdesign3,0.066
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,scdesign3,0.10233333333333333
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,scdesign3,0.08090225563909775
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,scdesign3,0.04558897243107768
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),scdesign3,0.3984742424791652
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",scdesign3,0.02581056825781301
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),scdesign3,0.012978000000000002
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),scdesign3,0.03400000000000003
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),scdesign3,0.08600000000000008
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),scdesign3,0.04899999999999993
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,scdesign3,1.0086767363976599
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,scdesign3,0.00995073612249692
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),scdesign3,0.04341482965931864
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),scdesign3,0.066
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),scdesign3,0.10233333333333339
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),scdesign3,0.0511705685618729
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,scdesign3,0.03400000000000003
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,scdesign3,0.08600000000000008
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,scdesign3,0.04899999999999993
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,scdesign3,0.044999999999999984
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,scdesign3,0.0750751879699248
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,scdesign3,0.066
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,scdesign3,0.10233333333333333
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,scdesign3,0.05793969849246233
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,scdesign3,0.06447236180904525
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,scdesign3,0.06766666666666665
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,resampler,0.026081390288126727
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,resampler,0.06753993802836966
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,resampler,0.6865509687701064
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,resampler,16.0
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,resampler,0.32675000000000054
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,resampler,0.802975
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,resampler,2.8499999999999943
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),resampler,0.022999999999999993
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),resampler,0.043999999999999984
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),resampler,0.022999999999999965
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),resampler,0.04450000000000004
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",resampler,0.32174999999999443
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,resampler,0.00017926662377529807
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,resampler,0.01707678862894651
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,resampler,0.42602596514856717
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,resampler,0.00015756425000000002
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,resampler,0.004470497245002243
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,resampler,0.001102937456479102
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),resampler,0.033549913666768516
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,resampler,0.0013727063907449932
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,resampler,0.002510197561265949
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,resampler,0.00034604883640406195
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,resampler,4.3516012509882095e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,resampler,0.0005838271138021036
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,resampler,0.00014770231376968907
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,resampler,8.901318888759134e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,resampler,0.0024207532468941678
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,resampler,0.000350007728111914
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,resampler,0.0011489194385456577
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,resampler,0.019907611743385224
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,scvi_default,0.02360469547566657
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,scvi_default,0.05308827319156073
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,scvi_default,0.6765255693771532
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,scvi_default,15.0
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,scvi_default,0.25
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,scvi_default,0.3999999999999915
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,scvi_default,2.5999999999999943
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),scvi_default,0.015000000000000013
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),scvi_default,0.03200000000000003
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),scvi_default,0.016000000000000014
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),scvi_default,0.02300000000000002
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",scvi_default,0.12660000000000338
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,scvi_default,0.0003179150655466489
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,scvi_default,0.030609484521083606
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,scvi_default,1.474477520200186
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,scvi_default,0.00022234799999999993
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,scvi_default,0.007379566085198759
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,scvi_default,0.0007105455918666599
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),scvi_default,0.04032097927887124
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,scvi_default,0.002796670939576683
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,scvi_default,0.0005809039821372919
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,scvi_default,0.0009601694995531647
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,scvi_default,9.153115522348058e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,scvi_default,0.00018116621086968168
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,scvi_default,0.00016769298803254678
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,scvi_default,0.00016363977565870926
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,scvi_default,0.0010980451080182152
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,scvi_default,0.00012154155737168671
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,scvi_default,0.0007684756132674128
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,scvi_default,0.006930626179892618
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,zinbwave,0.02495894557753764
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,zinbwave,0.11424021775623006
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,zinbwave,0.7127853031677862
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,zinbwave,18.17625000000021
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,zinbwave,0.39787500000000264
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,zinbwave,0.3999999999999986
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,zinbwave,2.9250000000000007
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),zinbwave,0.016000000000000014
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),zinbwave,0.025999999999999968
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),zinbwave,0.02300000000000002
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),zinbwave,0.019000000000000017
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",zinbwave,0.3635500000000036
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,zinbwave,0.0007882640978651114
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,zinbwave,0.04777832381463274
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,zinbwave,1.5967018850276553
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,zinbwave,0.00016682625000000002
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,zinbwave,0.005826124358696535
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,zinbwave,0.0009690794844068055
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),zinbwave,0.03307089894689286
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,zinbwave,0.0029574894096811564
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,zinbwave,0.00034960464439079056
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,zinbwave,0.0011158950327310201
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,zinbwave,6.194498803880476e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,zinbwave,0.0007694273258679134
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,zinbwave,0.00025140769881941096
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,zinbwave,0.0001647214755383197
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,zinbwave,0.002185011676270355
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,zinbwave,0.0004970133980589081
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,zinbwave,0.004253693944222795
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,zinbwave,0.006181435035426764
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,scdesign3,0.04081691409575128
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,scdesign3,0.43354159779387835
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,scdesign3,0.7676508272917957
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,scdesign3,326.7918749999999
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,scdesign3,0.6499999999999915
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,scdesign3,3.3000000000000043
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,scdesign3,3.1000000000000014
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),scdesign3,0.12699999999999997
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),scdesign3,0.3550000000000001
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),scdesign3,0.031
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),scdesign3,0.10549999999999993
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",scdesign3,0.6253500000000045
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,scdesign3,0.0001672789585095328
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,scdesign3,0.14859440146137007
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,scdesign3,2.546402631518049
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,scdesign3,0.00032207475
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,scdesign3,0.0745424473144011
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,scdesign3,0.003048451621376306
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),scdesign3,0.29663542985561175
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,scdesign3,0.019098817192711833
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,scdesign3,0.050768508490104294
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,scdesign3,0.001716530951369882
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,scdesign3,0.00040823421822579566
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,scdesign3,0.008649451802128965
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,scdesign3,0.0006119129353192967
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,scdesign3,0.0004218469814853508
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,scdesign3,0.007717706092601892
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,scdesign3,0.00487372762862773
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,scdesign3,0.011085625129071557
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,scdesign3,0.18226943063609943
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,resampler,0.01815620397171891
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,resampler,0.11532784004947594
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,resampler,0.5520813380581746
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,resampler,27.687374999999975
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,resampler,0.22974999999999746
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,resampler,0.6000000000000014
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,resampler,2.2500000000000053
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),resampler,0.013000000000000012
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),resampler,0.017
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),resampler,0.021999999999999964
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),resampler,0.03700000000000003
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",resampler,0.2770500000000027
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,resampler,0.00018787330823678743
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,resampler,0.030747584035634972
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,resampler,1.9850018313846605
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,resampler,0.00020636274999999999
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,resampler,0.0009542007913981284
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,resampler,0.000957800574662794
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),resampler,0.032669445290251176
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,resampler,0.00015281458547512214
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,resampler,0.00187301840219993
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,resampler,0.002322093747428402
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,resampler,6.385101958720673e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,resampler,0.0010832877386715847
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,resampler,0.0004376253092352849
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,resampler,0.00015634545202982463
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,resampler,0.001547617828015247
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,resampler,0.0005552065275544777
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,resampler,0.0009777616506912105
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,resampler,0.009041871728447235
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,scvi_default,0.08686499540175419
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,scvi_default,0.08633868102400788
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,scvi_default,0.6817559856805548
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,scvi_default,25.574125000000095
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,scvi_default,0.9669250000000043
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,scvi_default,0.9081625000000102
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,scvi_default,2.5
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),scvi_default,0.033999999999999975
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),scvi_default,0.03
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),scvi_default,0.038000000000000034
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),scvi_default,0.04700000000000004
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",scvi_default,0.917900000000003
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,scvi_default,0.0003551683161657921
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,scvi_default,0.04262589932287782
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,scvi_default,3.3430453747136153
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,scvi_default,0.0003274905
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,scvi_default,0.0022341443793563805
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,scvi_default,0.0006965257934651403
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),scvi_default,0.02987169257345723
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,scvi_default,0.00012819050965643444
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,scvi_default,0.0025919197082421284
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,scvi_default,0.00026854479379261243
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,scvi_default,0.0006309215990266946
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,scvi_default,0.0004319700274938305
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,scvi_default,0.0009284519054703167
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,scvi_default,0.0007611890016329782
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,scvi_default,0.0019063135347691038
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,scvi_default,0.001230755608749756
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,scvi_default,0.0026257176082388175
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,scvi_default,0.010809793648907967
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,zinbwave,0.020314785122601542
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,zinbwave,0.06436296445782297
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,zinbwave,0.5716076116105544
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,zinbwave,27.261875000000032
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,zinbwave,0.20272500000000182
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,zinbwave,0.2530249999999956
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,zinbwave,2.2500000000000036
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),zinbwave,0.013000000000000012
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),zinbwave,0.040000000000000036
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),zinbwave,0.018000000000000016
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),zinbwave,0.017000000000000015
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",zinbwave,0.06009999999999849
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,zinbwave,0.000171906369893182
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,zinbwave,0.04118019177601985
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,zinbwave,3.3374119672410627
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,zinbwave,0.00013010000000000002
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,zinbwave,0.004029238242704436
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,zinbwave,0.001456773690966588
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),zinbwave,0.02704416748647276
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,zinbwave,0.00013180746954345672
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,zinbwave,0.00044605857125472223
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,zinbwave,0.0022498910799042897
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,zinbwave,3.4455421933360404e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,zinbwave,0.0002959926760113845
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,zinbwave,0.00010356867972336498
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,zinbwave,5.855592586932571e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,zinbwave,0.0018775109801972634
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,zinbwave,0.0002301514407970833
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,zinbwave,0.0012513046384234985
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,zinbwave,0.002366034082619361
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,scdesign3,0.09254602081493246
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,scdesign3,0.1532123097931013
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,scdesign3,0.8524770594417781
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,scdesign3,394.9066249999996
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,scdesign3,0.9801500000000001
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,scdesign3,3.6778999999999975
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,scdesign3,2.600000000000004
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),scdesign3,0.07199999999999998
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),scdesign3,0.11100000000000002
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),scdesign3,0.07600000000000001
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),scdesign3,0.135
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",scdesign3,0.5475999999999956
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,scdesign3,0.00013094378404211553
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,scdesign3,0.03477312694901968
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,scdesign3,1.7681256789260833
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,scdesign3,0.0006136185000000001
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,scdesign3,0.01868047845099245
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,scdesign3,0.008897467523139722
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),scdesign3,0.15218766090452718
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,scdesign3,0.022664779064150695
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,scdesign3,0.07755022227569126
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,scdesign3,0.07072396651909568
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,scdesign3,0.0009697965105475869
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,scdesign3,0.012151761343851765
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,scdesign3,0.004668941813783211
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,scdesign3,0.001436696568837769
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,scdesign3,0.1065447739174929
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,scdesign3,0.00916619646591534
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,scdesign3,0.0028547716943636394
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,scdesign3,0.09491102943660344
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,resampler,0.04600000000000001
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,resampler,0.028000000000000025
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,resampler,0.029666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,resampler,0.03399999999999992
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,resampler,0.02400000000000002
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,resampler,0.023668341708542706
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,resampler,0.02266331658291454
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),resampler,0.031
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),resampler,0.022999999999999993
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,resampler,0.033999999999999975
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",resampler,0.10464646464646465
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,resampler,0.0009022265880792579
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,resampler,0.029666666666666675
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,resampler,0.02400000000000002
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,resampler,0.032030075187969964
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,resampler,0.042631578947368465
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),resampler,0.3390723768324515
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",resampler,0.021795651332275377
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),resampler,0.011847333333333335
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),resampler,0.03200000000000003
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),resampler,0.06399999999999995
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),resampler,0.03499999999999992
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,resampler,1.0378881436652643
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,resampler,0.010303133640273927
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),resampler,0.030236472945891824
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),resampler,0.029666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),resampler,0.02400000000000002
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),resampler,0.043612040133779284
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,resampler,0.03200000000000003
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,resampler,0.06399999999999995
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,resampler,0.03499999999999992
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,resampler,0.033999999999999975
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,resampler,0.012644110275689235
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,resampler,0.029666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,resampler,0.02400000000000002
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,resampler,0.06542713567839195
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,resampler,0.08120603015075378
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,resampler,0.020000000000000018
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,scvi_default,0.025999999999999995
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,scvi_default,0.059
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,scvi_default,0.030333333333333323
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,scvi_default,0.025000000000000022
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,scvi_default,0.01966666666666661
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,scvi_default,0.04442211055276385
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,scvi_default,0.09683417085427137
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),scvi_default,0.022999999999999965
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),scvi_default,0.023999999999999994
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,scvi_default,0.025000000000000022
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",scvi_default,0.032525252525252527
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,scvi_default,0.0009467830327160032
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,scvi_default,0.030333333333333323
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,scvi_default,0.019666666666666666
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,scvi_default,0.0937593984962406
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,scvi_default,0.07882205513784468
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),scvi_default,0.3631004460714333
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",scvi_default,0.033520218237014024
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),scvi_default,0.012448666666666669
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),scvi_default,0.02100000000000002
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),scvi_default,0.08300000000000007
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),scvi_default,0.028000000000000025
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,scvi_default,1.132494038124284
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,scvi_default,0.01096668882464337
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),scvi_default,0.04462525050100197
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),scvi_default,0.030333333333333323
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),scvi_default,0.01966666666666661
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),scvi_default,0.08229654403567449
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,scvi_default,0.02100000000000002
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,scvi_default,0.08300000000000007
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,scvi_default,0.028000000000000025
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,scvi_default,0.025000000000000022
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,scvi_default,0.01964912280701747
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,scvi_default,0.030333333333333323
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,scvi_default,0.019666666666666666
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,scvi_default,0.09422110552763818
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,scvi_default,0.10462311557788939
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,scvi_default,0.02633333333333332
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,zinbwave,0.07299999999999998
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,zinbwave,0.03300000000000003
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,zinbwave,0.032999999999999974
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,zinbwave,0.03500000000000003
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,zinbwave,0.03366666666666662
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,zinbwave,0.043366834170854296
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,zinbwave,0.08150753768844224
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),zinbwave,0.017000000000000015
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),zinbwave,0.029000000000000012
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,zinbwave,0.035
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",zinbwave,0.11676767676767685
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,zinbwave,0.001132820449669114
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,zinbwave,0.032999999999999974
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,zinbwave,0.03366666666666668
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,zinbwave,0.09807017543859647
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,zinbwave,0.09686716791979944
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),zinbwave,0.3873402675936022
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",zinbwave,0.022965794704743532
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),zinbwave,0.011628666666666667
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),zinbwave,0.031000000000000028
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),zinbwave,0.09599999999999997
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),zinbwave,0.03600000000000003
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,zinbwave,1.1167132560838315
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,zinbwave,0.011290538181486457
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),zinbwave,0.0345090180360722
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),zinbwave,0.032999999999999974
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),zinbwave,0.03366666666666662
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),zinbwave,0.060468227424749166
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,zinbwave,0.031000000000000028
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,zinbwave,0.09599999999999997
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,zinbwave,0.03600000000000003
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,zinbwave,0.035
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,zinbwave,0.012982456140350873
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,zinbwave,0.032999999999999974
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,zinbwave,0.03366666666666668
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,zinbwave,0.07125628140703519
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,zinbwave,0.07798994974874374
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,zinbwave,0.019000000000000017
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,scdesign3,0.07900000000000001
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,scdesign3,0.14300000000000002
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,scdesign3,0.0626666666666667
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,scdesign3,0.04700000000000004
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,scdesign3,0.1276666666666667
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,scdesign3,0.11316582914572865
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,scdesign3,0.12989949748743718
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),scdesign3,0.020000000000000004
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),scdesign3,0.057999999999999996
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,scdesign3,0.047000000000000014
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",scdesign3,0.26343434343434347
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,scdesign3,0.004513029689879433
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,scdesign3,0.0626666666666667
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,scdesign3,0.12766666666666665
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,scdesign3,0.07766917293233083
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,scdesign3,0.04983709273182957
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),scdesign3,0.4015738606165391
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",scdesign3,0.024248024018185155
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),scdesign3,0.015639
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),scdesign3,0.03999999999999998
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),scdesign3,0.128
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),scdesign3,0.05400000000000005
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,scdesign3,1.0605694669954042
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,scdesign3,0.010552413696748234
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),scdesign3,0.06625250501002
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),scdesign3,0.0626666666666667
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),scdesign3,0.1276666666666667
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),scdesign3,0.07054626532887404
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,scdesign3,0.03999999999999998
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,scdesign3,0.128
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,scdesign3,0.05400000000000005
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,scdesign3,0.047000000000000014
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,scdesign3,0.09151629072681705
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,scdesign3,0.0626666666666667
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,scdesign3,0.12766666666666665
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,scdesign3,0.15884422110552765
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,scdesign3,0.17030150753768847
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,scdesign3,0.04899999999999999
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,resampler,0.030769551830741593
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,resampler,0.050839234003014155
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,resampler,0.6358351041488817
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,resampler,41.59175000000005
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,resampler,0.3012750000000004
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,resampler,0.7999999999999972
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,resampler,2.6499999999999986
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),resampler,0.015000000000000001
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),resampler,0.028000000000000025
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),resampler,0.021999999999999964
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),resampler,0.03799999999999998
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",resampler,0.26054999999999495
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,resampler,0.0007383023091374365
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,resampler,0.10549635476020398
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,resampler,1.619452680253792
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,resampler,0.00023739225000000004
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,resampler,0.012472906255338305
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,resampler,0.0010594532857131794
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),resampler,0.04708831388677126
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,resampler,0.0084046109922789
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,resampler,0.002766948813424143
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,resampler,0.0004547135585509592
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,resampler,8.036441551159755e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,resampler,0.00044268268114135666
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,resampler,5.324698907072376e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,resampler,0.00011027550292513343
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,resampler,0.0017405824700449121
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,resampler,0.00033419219978508065
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,resampler,0.0007139486315032677
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,resampler,0.026716619294884114
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,scvi_default,0.02822275582316447
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,scvi_default,0.06884033342286777
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,scvi_default,0.6177933091297767
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,scvi_default,48.0
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,scvi_default,0.2983374999999988
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,scvi_default,0.30000000000000426
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,scvi_default,2.649999999999995
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),scvi_default,0.017000000000000015
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),scvi_default,0.02100000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),scvi_default,0.019000000000000017
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),scvi_default,0.018000000000000016
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",scvi_default,0.18780000000000285
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,scvi_default,0.0007879096729965111
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,scvi_default,0.1109967935558419
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,scvi_default,3.4771609815033515
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,scvi_default,0.00031124799999999997
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,scvi_default,0.010774880393952245
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,scvi_default,0.0006630929029589117
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),scvi_default,0.054212462524310334
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,scvi_default,0.005972516603650278
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,scvi_default,0.0007259522117619837
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,scvi_default,0.000862319370373076
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,scvi_default,7.525031605749052e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,scvi_default,0.00048257751682128833
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,scvi_default,0.000247400077011279
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,scvi_default,0.00015916887998900412
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,scvi_default,0.0005121846290599018
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,scvi_default,0.000413360583371613
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,scvi_default,0.0011734131288398371
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,scvi_default,0.014213735043386999
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,zinbwave,0.025015669294560894
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,zinbwave,0.19748699986306306
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,zinbwave,0.631963011291111
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,zinbwave,56.166499999999814
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,zinbwave,0.4000000000000057
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,zinbwave,0.36560000000000237
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,zinbwave,2.5
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),zinbwave,0.02200000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),zinbwave,0.03899999999999998
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),zinbwave,0.02200000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),zinbwave,0.033499999999999974
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",zinbwave,0.42475000000000307
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,zinbwave,0.0012952874534962544
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,zinbwave,0.1082903702758892
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,zinbwave,2.5894097766109425
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,zinbwave,0.00026424175
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,zinbwave,0.016001380484590908
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,zinbwave,0.0015257441859055391
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),zinbwave,0.05126782740799385
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,zinbwave,0.00598303850748419
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,zinbwave,0.0009613139644725653
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,zinbwave,0.0012721052812034554
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,zinbwave,7.325881323993127e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,zinbwave,0.0019353148428501333
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,zinbwave,0.0005188271319256637
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,zinbwave,0.00023123275561714275
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,zinbwave,0.001037625338423648
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,zinbwave,0.0011342623160149837
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,zinbwave,0.007234468297511283
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,zinbwave,0.010089587343505034
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,scdesign3,0.049127680257669226
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,scdesign3,0.49616300377251576
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,scdesign3,0.7639657179058208
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,scdesign3,335.314125
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,scdesign3,0.7000000000000028
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,scdesign3,2.9000000000000057
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,scdesign3,2.8000000000000043
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),scdesign3,0.11900000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),scdesign3,0.34700000000000003
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),scdesign3,0.034
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),scdesign3,0.118
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",scdesign3,0.686550000000004
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,scdesign3,0.0006989676766454638
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,scdesign3,0.012787110952496171
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,scdesign3,0.8737496917847004
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,scdesign3,0.00041784975
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,scdesign3,0.020420854293639774
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,scdesign3,0.002558874913331047
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),scdesign3,0.14663667135988345
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,scdesign3,0.02438347208197081
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,scdesign3,0.05328447792767782
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,scdesign3,0.0019657099571833733
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,scdesign3,0.0006104558646516011
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,scdesign3,0.012417379404121874
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,scdesign3,0.0008994202547749413
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,scdesign3,0.0006150165910441835
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,scdesign3,0.01271237830965873
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,scdesign3,0.00704452647844905
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,scdesign3,0.014632050319920601
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,scdesign3,0.18530709882636126
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,resampler,0.034024635568888684
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,resampler,0.23227974645621874
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,resampler,0.6363531527312976
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,resampler,93.0
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,resampler,0.5499624999999924
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,resampler,0.9686125000000132
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,resampler,2.1000000000000014
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),resampler,0.014000000000000012
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),resampler,0.03500000000000003
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),resampler,0.036000000000000004
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),resampler,0.05199999999999999
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",resampler,0.45770000000000266
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,resampler,0.00029570282630312077
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,resampler,0.02541759438512823
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,resampler,2.2372682217611692
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,resampler,0.00038119250000000004
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,resampler,0.004704538270453717
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,resampler,0.0011523368143148047
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),resampler,0.04522123622078067
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,resampler,0.0007000440624922295
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,resampler,0.0025739201837589867
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,resampler,0.0058800197447544085
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,resampler,0.00010195619157064774
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,resampler,0.004939121968532221
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,resampler,0.0005920994987595994
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,resampler,0.0003982575785171137
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,resampler,0.001672611456635953
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,resampler,0.002511220564563133
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,resampler,0.003990681182810863
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,resampler,0.009578509741074694
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,scvi_default,0.10288342223598468
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,scvi_default,0.18421207292375108
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,scvi_default,0.6776455164106299
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,scvi_default,86.03937499999984
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,scvi_default,1.2072874999999996
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,scvi_default,1.2000000000000028
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,scvi_default,2.700000000000001
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),scvi_default,0.03899999999999998
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),scvi_default,0.04300000000000004
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),scvi_default,0.04400000000000004
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),scvi_default,0.0615
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",scvi_default,1.098550000000003
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,scvi_default,0.0004578537212291941
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,scvi_default,0.027909953307477847
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,scvi_default,3.0461429247163796
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,scvi_default,0.0005219497500000001
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,scvi_default,0.0047276437858876415
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,scvi_default,0.0006096612077376638
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),scvi_default,0.04490916651209531
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,scvi_default,0.0006217391246633579
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,scvi_default,0.0032787956257865104
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,scvi_default,0.0010995052185283523
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,scvi_default,0.0008887031129935241
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,scvi_default,0.0023426002412001985
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,scvi_default,0.0008042177693015044
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,scvi_default,0.001422534233210928
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,scvi_default,0.0010232816878950096
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,scvi_default,0.0021437016989044287
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,scvi_default,0.006814672616485048
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,scvi_default,0.012953145782139238
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,zinbwave,0.02439186269326865
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,zinbwave,0.07605473877663993
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,zinbwave,0.6535848053060285
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,zinbwave,79.41300000000001
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,zinbwave,0.315412499999999
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,zinbwave,0.20000000000000284
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,zinbwave,2.4499999999999975
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),zinbwave,0.01200000000000001
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),zinbwave,0.025000000000000022
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),zinbwave,0.031
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),zinbwave,0.019500000000000003
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",zinbwave,0.12055000000000149
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,zinbwave,0.00029163103241270814
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,zinbwave,0.03681519189108698
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,zinbwave,3.4646608851821736
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,zinbwave,0.00026242274999999993
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,zinbwave,0.0068046473470128105
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,zinbwave,0.0020372207498965543
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),zinbwave,0.04289257592276252
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,zinbwave,0.0005757801717621612
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,zinbwave,0.0010615411074534208
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,zinbwave,0.004933265109119629
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,zinbwave,2.526875227347581e-05
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,zinbwave,0.0013025106347942404
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,zinbwave,0.00020594250035743414
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,zinbwave,0.00010547431995637651
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,zinbwave,0.0010771937794313562
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,zinbwave,0.0007952527031477702
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,zinbwave,0.0004607368380406364
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,zinbwave,0.003991586977651153
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,scdesign3,0.07940558934375108
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,scdesign3,0.24236086118892253
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,scdesign3,0.9581197998017874
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,scdesign3,362.85199999999963
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,scdesign3,0.672787499999985
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,scdesign3,4.100000000000005
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,scdesign3,2.8499999999999996
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),scdesign3,0.069
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),scdesign3,0.11200000000000002
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),scdesign3,0.063
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),scdesign3,0.1295
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",scdesign3,0.36694999999999567
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,scdesign3,0.00028539083938561375
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,scdesign3,0.035019188868378
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,scdesign3,1.936052466392312
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,scdesign3,0.0007156357499999999
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,scdesign3,0.020031850819423304
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,scdesign3,0.010584686022113893
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),scdesign3,0.14750045863691863
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,scdesign3,0.0231621387623945
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,scdesign3,0.07776936824987218
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,scdesign3,0.08006123715467874
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,scdesign3,0.000608951293910983
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,scdesign3,0.009196334594055534
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,scdesign3,0.003997547259501629
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,scdesign3,0.0006970041066925857
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,scdesign3,0.11622550480739302
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,scdesign3,0.006368561592673745
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,scdesign3,0.0025813205717445504
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,scdesign3,0.09459470860708301
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,new real cells,0.08100000000000002
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,new real cells,0.05499999999999999
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,new real cells,0.020000000000000018
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,new real cells,0.02400000000000002
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,new real cells,0.018333333333333333
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,new real cells,0.035376884422110566
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,new real cells,0.040050251256281415
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),new real cells,0.034
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),new real cells,0.058000000000000024
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,new real cells,0.023999999999999966
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",new real cells,0.05595959595959599
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,new real cells,0.000888583171852142
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,new real cells,0.020000000000000018
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,new real cells,0.018333333333333313
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,new real cells,0.0868045112781955
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,new real cells,0.1356516290726817
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),new real cells,0.3385515427739132
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",new real cells,0.028792100438507762
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),new real cells,0.008924666666666668
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),new real cells,0.025000000000000022
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),new real cells,0.03200000000000003
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),new real cells,0.02399999999999991
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,new real cells,0.9537572153347296
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,new real cells,0.009329189666429252
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),new real cells,0.0056112224448898185
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),new real cells,0.020000000000000018
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),new real cells,0.018333333333333333
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),new real cells,0.04987736900780382
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,new real cells,0.025000000000000022
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,new real cells,0.03200000000000003
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,new real cells,0.02399999999999991
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,new real cells,0.023999999999999966
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,new real cells,0.009636591478696777
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,new real cells,0.020000000000000018
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,new real cells,0.018333333333333313
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,new real cells,0.05532663316582915
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,new real cells,0.0584924623115578
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,new real cells,0.02100000000000002
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,resampled fit cells,0.056999999999999995
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,resampled fit cells,0.033999999999999975
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,resampled fit cells,0.018333333333333313
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,resampled fit cells,0.028000000000000025
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,resampled fit cells,0.019666666666666666
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,resampled fit cells,0.026834170854271366
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,resampled fit cells,0.03452261306532667
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),resampled fit cells,0.028000000000000025
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),resampled fit cells,0.04500000000000001
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,resampled fit cells,0.027999999999999997
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",resampled fit cells,0.028484848484848557
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,resampled fit cells,0.0008276894039533911
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,resampled fit cells,0.018333333333333313
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,resampled fit cells,0.01966666666666672
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,resampled fit cells,0.04993734335839606
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,resampled fit cells,0.07855889724310777
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),resampled fit cells,0.2519056148388239
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",resampled fit cells,0.024376309938142812
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),resampled fit cells,0.007939000000000002
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),resampled fit cells,0.02200000000000002
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),resampled fit cells,0.027000000000000024
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),resampled fit cells,0.029000000000000026
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,resampled fit cells,1.0398806380303585
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,resampled fit cells,0.009988894620811291
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),resampled fit cells,0.012368737474949931
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),resampled fit cells,0.018333333333333313
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),resampled fit cells,0.019666666666666666
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),resampled fit cells,0.0426086956521739
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,resampled fit cells,0.02200000000000002
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,resampled fit cells,0.027000000000000024
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,resampled fit cells,0.029000000000000026
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,resampled fit cells,0.027999999999999997
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,resampled fit cells,0.023684210526315863
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,resampled fit cells,0.018333333333333313
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,resampled fit cells,0.01966666666666672
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,resampled fit cells,0.03728643216080402
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,resampled fit cells,0.06165829145728641
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,resampled fit cells,0.03666666666666668
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,hemosim,0.04100000000000001
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,hemosim,0.031
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),library size,hemosim,0.020333333333333342
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,hemosim,0.02300000000000002
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,hemosim,0.03866666666666663
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,hemosim,0.022663316582914594
+blood_compact_1k,fit,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,hemosim,0.06708542713567839
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene mean (log),hemosim,0.018000000000000016
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene variance (log),hemosim,0.04899999999999999
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,gene detection,hemosim,0.02300000000000002
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",hemosim,0.16242424242424247
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,hemosim,0.0010684763741775072
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,log library size,hemosim,0.020333333333333342
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell detection,hemosim,0.03866666666666663
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell distance,hemosim,0.07666666666666666
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,hemosim,0.07531328320802005
+blood_compact_1k,fit,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),hemosim,0.2955178272009287
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",hemosim,0.023615481041919267
+blood_compact_1k,fit,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),hemosim,0.009434333333333335
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),hemosim,0.017000000000000015
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),hemosim,0.026000000000000023
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),hemosim,0.02100000000000002
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,hemosim,1.1943426558149137
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,hemosim,0.011199216784471017
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),hemosim,0.025322645290581147
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),hemosim,0.020333333333333342
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),hemosim,0.03866666666666663
+blood_compact_1k,fit,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),hemosim,0.02173913043478265
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene mean,hemosim,0.017000000000000015
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene variance,hemosim,0.026000000000000023
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene CV,hemosim,0.02100000000000002
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene detection,hemosim,0.02300000000000002
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,gene-gene correlation,hemosim,0.014812030075187999
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,log library size,hemosim,0.020333333333333342
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell detection,hemosim,0.03866666666666663
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell correlation,hemosim,0.039346733668341724
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,cell-cell distance,hemosim,0.03658291457286433
+blood_compact_1k,fit,fit,all,all,6300,Crowell 2023,KNN occurrences,hemosim,0.025999999999999968
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,new real cells,0.01655968562409127
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,new real cells,0.07647302747037799
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,new real cells,0.6803713559714577
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,new real cells,50.726374999999734
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,new real cells,0.19639999999999525
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,new real cells,0.45007499999999734
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,new real cells,2.75
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),new real cells,0.02200000000000002
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),new real cells,0.068
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),new real cells,0.01100000000000001
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),new real cells,0.018500000000000016
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",new real cells,0.04359999999999786
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,new real cells,0.0011429199301736855
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,new real cells,0.1773541335754824
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,new real cells,2.3989179422898266
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,new real cells,0.0001599974999999999
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,new real cells,0.027973486913991475
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,new real cells,0.002269330236271993
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),new real cells,0.048728340073420195
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,new real cells,0.01605814109362936
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,new real cells,0.0007602553410785027
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,new real cells,0.00019795971164725842
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,new real cells,1.6186551647329546e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,new real cells,0.0004658359741881332
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,new real cells,8.242998685468531e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,new real cells,5.0324398914049926e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,new real cells,0.007828926331199063
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,new real cells,0.00026693200113567093
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,new real cells,0.0008060242429983884
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,new real cells,0.002674420731203548
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,resampled fit cells,0.022512668963533766
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,resampled fit cells,0.04366002722774631
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,resampled fit cells,0.6820931246849906
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,resampled fit cells,18.13975000000005
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,resampled fit cells,0.25
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,resampled fit cells,0.20000000000000284
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,resampled fit cells,3.1000000000000014
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),resampled fit cells,0.015000000000000013
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),resampled fit cells,0.02400000000000002
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),resampled fit cells,0.017
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),resampled fit cells,0.01750000000000007
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",resampled fit cells,0.22494999999999976
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,resampled fit cells,0.00032842470303745666
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,resampled fit cells,0.05676969677970803
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,resampled fit cells,0.8244632529649871
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,resampled fit cells,0.00011666824999999998
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,resampled fit cells,0.010247904885397903
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,resampled fit cells,0.0007357424061376918
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),resampled fit cells,0.030908745160559192
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,resampled fit cells,0.007187064899750014
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,resampled fit cells,0.0003674648605090631
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,resampled fit cells,0.0006407799266329542
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,resampled fit cells,2.650809928805727e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,resampled fit cells,0.00016712385311939498
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,resampled fit cells,0.00013354960461381927
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,resampled fit cells,3.851087328530205e-05
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,resampled fit cells,0.003154069461185273
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,resampled fit cells,0.0002311391315304178
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,resampled fit cells,0.00026868789435755875
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,resampled fit cells,0.0015632620048580109
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean,hemosim,0.03774155678185043
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,variance,hemosim,0.06616935695170056
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-variance,hemosim,0.6146225964021808
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,library size,hemosim,30.164125000000013
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per gene,hemosim,0.4094875000000009
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,zeros per cell,hemosim,0.8999999999999986
+blood_compact_1k,fit,fit,type,B cell,3231,Splatter 2017,mean-zeros,hemosim,2.6000000000000014
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,intensity (ours: KS),hemosim,0.026999999999999996
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,variability (ours: KS),hemosim,0.03900000000000001
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by gene (ours: KS),hemosim,0.026000000000000023
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,sparsity by cell (ours: KS),hemosim,0.049000000000000044
+blood_compact_1k,fit,fit,type,B cell,3231,SPARSim 2020,"global sparsity, |difference| in points",hemosim,0.38854999999999507
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene mean,hemosim,0.0004767110103987769
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene variance,hemosim,0.04121239015510358
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene CV,hemosim,1.0509910710564712
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene zero proportion,hemosim,0.00017060425
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Pearson,hemosim,0.005004575449839241
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,gene-pair Kendall,hemosim,0.0007086255416567843
+blood_compact_1k,fit,heldout,type,B cell,3231,scDesign2 2021,miLISI shortfall (2 PCs),hemosim,0.04336295446081051
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size,hemosim,0.0026777601712778326
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per cell,hemosim,0.0033709319615286442
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,cell-cell correlation,hemosim,0.000271433706634358
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene mean,hemosim,0.00013094083510671822
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene variance,hemosim,0.0004429381154120966
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,scaled variance,hemosim,0.00031891418835644286
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,zeros per gene,hemosim,0.00018205928097719188
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,gene-gene correlation,hemosim,0.0019282345587274545
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs variance,hemosim,0.0002513614725156575
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,mean vs zeros,hemosim,0.001006666477114365
+blood_compact_1k,fit,heldout,type,B cell,3231,SimBench 2021,library size vs zeros,hemosim,0.02918856057744968
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,new real cells,0.024710862865708894
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,new real cells,0.09133318137132207
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,new real cells,0.6369755695666193
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,new real cells,74.17274999999995
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,new real cells,0.29999999999999716
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,new real cells,0.3000000000000007
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,new real cells,2.2
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),new real cells,0.015000000000000013
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),new real cells,0.029000000000000026
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),new real cells,0.028000000000000004
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),new real cells,0.018500000000000016
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",new real cells,0.0984499999999997
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,new real cells,0.00025596428649263465
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,new real cells,0.03296482358212108
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,new real cells,1.6225555097005557
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,new real cells,0.00017969524999999998
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,new real cells,0.0042258728571274145
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,new real cells,0.0006625933505006831
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),new real cells,0.04215152783783793
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,new real cells,0.0005928896792880104
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,new real cells,0.0005819046906011663
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,new real cells,0.0005806980968767375
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,new real cells,5.028726065313788e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,new real cells,0.0011383621245517487
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,new real cells,0.00019876689505932325
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,new real cells,0.00014322945376219907
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,new real cells,0.0016232907738085037
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,new real cells,0.0007399357311638041
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,new real cells,0.0009018304115168093
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,new real cells,0.003263309081255059
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,resampled fit cells,0.030169730939774597
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,resampled fit cells,0.07806730512271653
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,resampled fit cells,0.5841302078289647
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,resampled fit cells,34.955000000000155
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,resampled fit cells,0.3411374999999979
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,resampled fit cells,0.29999999999999716
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,resampled fit cells,2.3000000000000043
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),resampled fit cells,0.013000000000000012
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),resampled fit cells,0.02300000000000002
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),resampled fit cells,0.020999999999999998
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),resampled fit cells,0.018500000000000016
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",resampled fit cells,0.3183000000000007
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,resampled fit cells,8.311700640688561e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,resampled fit cells,0.01024163453642146
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,resampled fit cells,0.3558554339724302
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,resampled fit cells,0.00010271649999999998
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,resampled fit cells,0.0021450480027398362
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,resampled fit cells,0.0009018326443866588
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),resampled fit cells,0.03169826225776484
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,resampled fit cells,0.00035487834574118415
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,resampled fit cells,0.0002726739458366912
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,resampled fit cells,0.000504341127400963
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,resampled fit cells,9.713715106599904e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,resampled fit cells,0.0006599979084915259
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,resampled fit cells,9.535792339723582e-05
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,resampled fit cells,0.0001310745285781081
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,resampled fit cells,0.0020035911336255116
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,resampled fit cells,0.00043044871610165475
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,resampled fit cells,0.0006833739194668301
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,resampled fit cells,0.001600753266753435
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean,hemosim,0.04745064570374469
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,variance,hemosim,0.11900462010261492
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-variance,hemosim,0.5730453944045317
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,library size,hemosim,54.38525000000118
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per gene,hemosim,0.5677500000000073
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,zeros per cell,hemosim,0.7699500000000121
+blood_compact_1k,fit,fit,type,T cell,2194,Splatter 2017,mean-zeros,hemosim,2.200000000000001
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,intensity (ours: KS),hemosim,0.023999999999999966
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,variability (ours: KS),hemosim,0.018000000000000016
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by gene (ours: KS),hemosim,0.02400000000000002
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,sparsity by cell (ours: KS),hemosim,0.04749999999999999
+blood_compact_1k,fit,fit,type,T cell,2194,SPARSim 2020,"global sparsity, |difference| in points",hemosim,0.5230000000000032
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene mean,hemosim,0.000177749812461613
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene variance,hemosim,0.03616229678501105
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene CV,hemosim,2.510972855515508
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene zero proportion,hemosim,0.00016884000000000004
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Pearson,hemosim,0.0053570627453679905
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,gene-pair Kendall,hemosim,0.00440124277105184
+blood_compact_1k,fit,heldout,type,T cell,2194,scDesign2 2021,miLISI shortfall (2 PCs),hemosim,0.03673229940744793
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size,hemosim,0.0008412041999656432
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per cell,hemosim,0.0027682024718226287
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,cell-cell correlation,hemosim,0.0006632316557944272
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene mean,hemosim,0.00018550798689758973
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene variance,hemosim,0.0008160078023270653
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,scaled variance,hemosim,0.00019659479243350702
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,zeros per gene,hemosim,0.00025551702397312223
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,gene-gene correlation,hemosim,0.003094324758300788
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs variance,hemosim,0.0005139035068386682
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,mean vs zeros,hemosim,0.0013601819118362335
+blood_compact_1k,fit,heldout,type,T cell,2194,SimBench 2021,library size vs zeros,hemosim,0.006407703118410757
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,new real cells,0.043999999999999984
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,new real cells,0.030000000000000027
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,new real cells,0.029333333333333322
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,new real cells,0.028999999999999915
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,new real cells,0.026666666666666616
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,new real cells,0.03809045226130653
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,new real cells,0.09613065326633166
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),new real cells,0.02400000000000002
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),new real cells,0.02700000000000001
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,new real cells,0.02899999999999997
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",new real cells,0.02363636363636364
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,new real cells,0.0006038736067723871
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,new real cells,0.029333333333333322
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,new real cells,0.026666666666666672
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,new real cells,0.08300751879699247
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,new real cells,0.06783208020050124
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),new real cells,0.29321271084708567
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",new real cells,0.021849307486085056
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),new real cells,0.009913
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),new real cells,0.02899999999999997
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),new real cells,0.061999999999999944
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),new real cells,0.029000000000000026
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,new real cells,1.0400690986782561
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,new real cells,0.010211459156600497
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),new real cells,0.03951903807615231
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),new real cells,0.029333333333333322
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),new real cells,0.026666666666666616
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),new real cells,0.08301003344481606
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,new real cells,0.02899999999999997
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,new real cells,0.061999999999999944
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,new real cells,0.029000000000000026
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,new real cells,0.02899999999999997
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,new real cells,0.015852130325814562
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,new real cells,0.029333333333333322
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,new real cells,0.026666666666666672
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,new real cells,0.09547738693467339
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,new real cells,0.09618090452261308
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,new real cells,0.019000000000000017
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,resampled fit cells,0.03
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,resampled fit cells,0.03200000000000003
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,resampled fit cells,0.033666666666666734
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,resampled fit cells,0.03400000000000003
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,resampled fit cells,0.03466666666666662
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,resampled fit cells,0.03683417085427132
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,resampled fit cells,0.037386934673366845
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),resampled fit cells,0.03400000000000003
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),resampled fit cells,0.02500000000000001
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,resampled fit cells,0.034
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",resampled fit cells,0.06707070707070709
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,resampled fit cells,0.0009847342449970098
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,resampled fit cells,0.033666666666666734
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,resampled fit cells,0.03466666666666668
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,resampled fit cells,0.04582706766917294
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,resampled fit cells,0.04770676691729325
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),resampled fit cells,0.2904414035988381
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",resampled fit cells,0.02457957621230929
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),resampled fit cells,0.011018
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),resampled fit cells,0.030999999999999972
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),resampled fit cells,0.06599999999999995
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),resampled fit cells,0.03600000000000003
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,resampled fit cells,1.2310769154294376
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,resampled fit cells,0.012266668592380334
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),resampled fit cells,0.025162324649298573
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),resampled fit cells,0.033666666666666734
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),resampled fit cells,0.03466666666666662
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),resampled fit cells,0.07714604236343364
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,resampled fit cells,0.030999999999999972
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,resampled fit cells,0.06599999999999995
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,resampled fit cells,0.03600000000000003
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,resampled fit cells,0.034
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,resampled fit cells,0.01971177944862157
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,resampled fit cells,0.033666666666666734
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,resampled fit cells,0.03466666666666668
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,resampled fit cells,0.08788944723618092
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,resampled fit cells,0.08532663316582922
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,resampled fit cells,0.022666666666666654
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),mean logCPM,hemosim,0.024999999999999994
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),variance logCPM,hemosim,0.03500000000000003
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),library size,hemosim,0.030666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per gene,hemosim,0.01799999999999996
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),zeros per cell,hemosim,0.023333333333333317
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),gene-gene Spearman,hemosim,0.03201005025125625
+blood_compact_1k,heldout,fit,all,all,6300,muscat 2020 (countsimQC),cell-cell Spearman,hemosim,0.04321608040201008
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene mean (log),hemosim,0.022000000000000006
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene variance (log),hemosim,0.021999999999999992
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,gene detection,hemosim,0.017999999999999905
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,"gene-gene correlation, KS",hemosim,0.15676767676767678
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,1 - correlation of correlation matrices,hemosim,0.001241679444811128
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,log library size,hemosim,0.030666666666666675
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell detection,hemosim,0.023333333333333317
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell distance,hemosim,0.0717167919799499
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,cell-cell correlation,hemosim,0.03572681704260651
+blood_compact_1k,heldout,heldout,all,all,6300,scDesign3 2024,mLISI shortfall (50 PCs),hemosim,0.29256421560668056
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,"mean count, log1p (ours: mean |difference|)",hemosim,0.024379644801017713
+blood_compact_1k,heldout,fit,all,all,6300,ZINB-WaVE 2018,zero probability (ours: mean |difference|),hemosim,0.010549333333333332
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene mean (ours: KS),hemosim,0.015000000000000013
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene variance (ours: KS),hemosim,0.04799999999999993
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene CV (ours: KS),hemosim,0.01899999999999996
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-variance grid difference,hemosim,0.9541309009245784
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,mean-zeros grid difference,hemosim,0.009590262170847273
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,gene-gene Pearson (ours: KS),hemosim,0.018484969939879803
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,log library size (ours: KS),hemosim,0.030666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,zeros per cell (ours: KS),hemosim,0.023333333333333317
+blood_compact_1k,heldout,fit,all,all,6300,SPsimSeq 2020,cell-cell correlation (ours: KS),hemosim,0.05366778149386847
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene mean,hemosim,0.015000000000000013
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene variance,hemosim,0.04799999999999993
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene CV,hemosim,0.01899999999999996
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene detection,hemosim,0.017999999999999905
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,gene-gene correlation,hemosim,0.01047619047619048
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,log library size,hemosim,0.030666666666666675
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell detection,hemosim,0.023333333333333317
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell correlation,hemosim,0.1476884422110553
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,cell-cell distance,hemosim,0.1578391959798996
+blood_compact_1k,heldout,fit,all,all,6300,Crowell 2023,KNN occurrences,hemosim,0.025999999999999968
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,new real cells,0.024685393915752307
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,new real cells,0.15051613380644646
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,new real cells,0.6204373586831
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,new real cells,51.75512500000059
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,new real cells,0.29999999999999716
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,new real cells,0.20000000000000284
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,new real cells,2.6499999999999986
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),new real cells,0.015000000000000013
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),new real cells,0.033
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),new real cells,0.016000000000000014
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),new real cells,0.023499999999999965
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",new real cells,0.22330000000000183
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,new real cells,0.0006460308750034242
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,new real cells,0.09365388510014931
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,new real cells,1.925318622332351
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,new real cells,0.00016638050000000005
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,new real cells,0.011875245697015892
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,new real cells,0.0004732391338039983
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),new real cells,0.04325512165750567
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,new real cells,0.005860649638215792
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,new real cells,0.0008452446959877553
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,new real cells,0.00033627374932901404
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,new real cells,9.073204263700056e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,new real cells,0.0008835152473991978
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,new real cells,0.00017498897078709643
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,new real cells,0.00013938198556194263
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,new real cells,0.0011298894612599194
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,new real cells,0.0005247157731458282
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,new real cells,0.0024011935816588338
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,new real cells,0.004424195474744226
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,resampled fit cells,0.022320244675472445
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,resampled fit cells,0.07340082977034079
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,resampled fit cells,0.5815605761641187
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,resampled fit cells,39.32612500000005
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,resampled fit cells,0.2067500000000031
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,resampled fit cells,0.29999999999999716
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,resampled fit cells,2.650000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),resampled fit cells,0.017000000000000015
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),resampled fit cells,0.05099999999999999
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),resampled fit cells,0.015999999999999903
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),resampled fit cells,0.02750000000000008
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",resampled fit cells,0.16375000000000028
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,resampled fit cells,0.0004573722648299012
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,resampled fit cells,0.05207633646084357
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,resampled fit cells,1.1373174627804505
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,resampled fit cells,0.00020374125000000004
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,resampled fit cells,0.007779454911201851
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,resampled fit cells,0.0007837432970844569
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),resampled fit cells,0.054444681724362676
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,resampled fit cells,0.002215711996946766
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,resampled fit cells,0.000761309561471102
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,resampled fit cells,0.0008236189314176887
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,resampled fit cells,5.533368093978013e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,resampled fit cells,0.0002065999906690918
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,resampled fit cells,7.098459124577162e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,resampled fit cells,5.754199611996186e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,resampled fit cells,0.003197468237244975
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,resampled fit cells,0.00017647981463566034
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,resampled fit cells,0.00037271773868895674
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,resampled fit cells,0.005642854318210538
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean,hemosim,0.042582722021915265
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,variance,hemosim,0.0887621595315693
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-variance,hemosim,0.596103924443804
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,library size,hemosim,28.912125000000287
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per gene,hemosim,0.4351750000000081
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,zeros per cell,hemosim,1.0
+blood_compact_1k,heldout,fit,type,B cell,3166,Splatter 2017,mean-zeros,hemosim,2.700000000000003
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,intensity (ours: KS),hemosim,0.021999999999999992
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,variability (ours: KS),hemosim,0.029000000000000026
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by gene (ours: KS),hemosim,0.02300000000000002
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,sparsity by cell (ours: KS),hemosim,0.046499999999999986
+blood_compact_1k,heldout,fit,type,B cell,3166,SPARSim 2020,"global sparsity, |difference| in points",hemosim,0.3273499999999956
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene mean,hemosim,0.00033440217052944877
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene variance,hemosim,0.08002212973554193
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene CV,hemosim,1.547777939316907
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene zero proportion,hemosim,0.0002484022500000001
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Pearson,hemosim,0.015393647463843096
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,gene-pair Kendall,hemosim,0.001315203517946133
+blood_compact_1k,heldout,heldout,type,B cell,3166,scDesign2 2021,miLISI shortfall (2 PCs),hemosim,0.04759978614945659
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size,hemosim,0.006319706575506486
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per cell,hemosim,0.0037504906257953374
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,cell-cell correlation,hemosim,0.00038296200760373376
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene mean,hemosim,0.00019430738111020018
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene variance,hemosim,0.0005372382111610231
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,scaled variance,hemosim,7.354873572189997e-05
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,zeros per gene,hemosim,0.00024249254312079578
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,gene-gene correlation,hemosim,0.001506141403024016
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs variance,hemosim,0.00038538241936623117
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,mean vs zeros,hemosim,0.0012597506958826072
+blood_compact_1k,heldout,heldout,type,B cell,3166,SimBench 2021,library size vs zeros,hemosim,0.03806574481659504
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,new real cells,0.03521908261134765
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,new real cells,0.14808823635899415
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,new real cells,0.6724743117246543
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,new real cells,83.26974999999993
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,new real cells,0.47060000000000035
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,new real cells,0.3999999999999986
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,new real cells,2.4000000000000057
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),new real cells,0.018000000000000016
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),new real cells,0.03400000000000003
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),new real cells,0.029000000000000005
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),new real cells,0.02400000000000002
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",new real cells,0.3610000000000042
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,new real cells,0.00021458747224720006
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,new real cells,0.021940830323471404
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,new real cells,2.3504988709069776
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,new real cells,0.00020063349999999998
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,new real cells,0.0039057974806212515
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,new real cells,0.0005734375237607763
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),new real cells,0.04646524989952372
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,new real cells,0.000615026264185112
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,new real cells,0.0006886977876048627
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,new real cells,0.002470161135749263
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,new real cells,0.00010156705990491944
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,new real cells,0.002125306224563652
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,new real cells,0.0002736829178493403
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,new real cells,0.0002771150924024292
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,new real cells,0.0008510356359891896
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,new real cells,0.0011852199474413365
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,new real cells,0.002367076444616089
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,new real cells,0.003927180114474793
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,resampled fit cells,0.03845409929628363
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,resampled fit cells,0.1735049850356818
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,resampled fit cells,0.6706548219042912
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,resampled fit cells,104.30812500000093
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,resampled fit cells,0.5882750000000012
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,resampled fit cells,0.5
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,resampled fit cells,2.4000000000000057
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),resampled fit cells,0.013000000000000012
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),resampled fit cells,0.02400000000000002
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),resampled fit cells,0.03200000000000003
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),resampled fit cells,0.03849999999999998
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",resampled fit cells,0.49895000000000067
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,resampled fit cells,0.00037175946652869105
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,resampled fit cells,0.029103749994015396
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,resampled fit cells,1.3575109212015413
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,resampled fit cells,0.00028301925
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,resampled fit cells,0.005394283029416992
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,resampled fit cells,0.0009255619645128762
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),resampled fit cells,0.06782953435386019
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,resampled fit cells,0.0006835253436601526
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,resampled fit cells,0.0008176335088594083
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,resampled fit cells,0.0022739009460371684
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,resampled fit cells,0.00016328779795097705
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,resampled fit cells,0.0022181778735277284
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,resampled fit cells,0.00021998298827074272
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,resampled fit cells,0.00037620352945563865
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,resampled fit cells,0.001982611451531818
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,resampled fit cells,0.001135574245746168
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,resampled fit cells,0.003349163622836889
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,resampled fit cells,0.00472474832821106
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean,hemosim,0.060770971617328584
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,variance,hemosim,0.22498622974865157
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-variance,hemosim,0.6721195752013642
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,library size,hemosim,143.14162500000043
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per gene,hemosim,0.8381875000000036
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,zeros per cell,hemosim,0.9479249999999988
+blood_compact_1k,heldout,fit,type,T cell,2320,Splatter 2017,mean-zeros,hemosim,2.450000000000003
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,intensity (ours: KS),hemosim,0.02699999999999997
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,variability (ours: KS),hemosim,0.03999999999999998
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by gene (ours: KS),hemosim,0.030999999999999917
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,sparsity by cell (ours: KS),hemosim,0.05499999999999994
+blood_compact_1k,heldout,fit,type,T cell,2320,SPARSim 2020,"global sparsity, |difference| in points",hemosim,0.7036500000000032
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene mean,hemosim,0.0002587050318448973
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene variance,hemosim,0.024343733159917925
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene CV,hemosim,1.842363118052665
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene zero proportion,hemosim,0.00036512525000000003
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Pearson,hemosim,0.00791525236129934
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,gene-pair Kendall,hemosim,0.003419406373732984
+blood_compact_1k,heldout,heldout,type,T cell,2320,scDesign2 2021,miLISI shortfall (2 PCs),hemosim,0.04123344392549155
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size,hemosim,0.0012978504121047038
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per cell,hemosim,0.003318796824072735
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,cell-cell correlation,hemosim,0.002410327379906827
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene mean,hemosim,0.00030198774956386565
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene variance,hemosim,0.004002881173205983
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,scaled variance,hemosim,0.00046905533561905025
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,zeros per gene,hemosim,0.0006630485671154238
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,gene-gene correlation,hemosim,0.0023888723855191394
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs variance,hemosim,0.00206434431804916
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,mean vs zeros,hemosim,0.0049340838222093186
+blood_compact_1k,heldout,heldout,type,T cell,2320,SimBench 2021,library size vs zeros,hemosim,0.0066312600811536905

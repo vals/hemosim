@@ -1,0 +1,14 @@
+,,,auc,auc,corr,corr
+method,,,hemosim,scvi,hemosim,scvi
+benchmark,cell_type,n,,,,
+blood_compact,B cell,3231,0.669,0.647,0.911,0.903
+blood_compact,T cell,2194,0.724,0.749,0.901,0.902
+blood_mid,B cell,4000,0.597,0.608,0.954,0.948
+blood_mid,Macro,1533,0.666,0.841,0.897,0.864
+blood_mid,Mono,617,0.713,0.943,0.883,0.829
+blood_mid,NK cell,865,0.663,0.863,0.81,0.739
+blood_mid,Neutro,324,0.758,0.912,0.8,0.686
+blood_mid,Plasma,326,0.77,0.914,0.885,0.752
+blood_mid,RBC,1936,0.672,0.887,0.992,0.984
+blood_mid,T cell,4000,0.673,0.681,0.954,0.95
+blood_mid,mDC,389,0.765,0.94,0.815,0.7

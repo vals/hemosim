@@ -1,0 +1,357 @@
+method,cell_type,condition,counts,sd_ratio
+real fit half,B cell,control,20-100,1.2491257190704346
+real fit half,B cell,control,100-1000,0.9945620894432068
+real fit half,B cell,control,1000+,1.0125572681427002
+real fit half,B cell,sepsis,20-100,1.0371761322021484
+real fit half,B cell,sepsis,100-1000,1.2180705070495605
+real fit half,B cell,sepsis,1000+,1.1380999088287354
+real fit half,B cell,sepsis_ART,100-1000,0.9489985108375549
+real fit half,B cell,sepsis_ART,1000+,0.9235690832138062
+try_eb,B cell,control,20-100,1.0079070329666138
+try_eb,B cell,control,100-1000,0.998166561126709
+try_eb,B cell,control,1000+,0.9877505898475647
+try_eb,B cell,sepsis,20-100,1.0948857069015503
+try_eb,B cell,sepsis,100-1000,1.2007191181182861
+try_eb,B cell,sepsis,1000+,1.1594492197036743
+try_eb,B cell,sepsis_ART,100-1000,0.9636316299438477
+try_eb,B cell,sepsis_ART,1000+,0.9406336545944214
+try_qp,B cell,control,20-100,0.7703518867492676
+try_qp,B cell,control,100-1000,0.9579136371612549
+try_qp,B cell,control,1000+,0.9824857711791992
+try_qp,B cell,sepsis,20-100,0.9494572877883911
+try_qp,B cell,sepsis,100-1000,1.109174370765686
+try_qp,B cell,sepsis,1000+,1.1249638795852661
+try_qp,B cell,sepsis_ART,100-1000,0.914070188999176
+try_qp,B cell,sepsis_ART,1000+,0.9477524161338806
+try_qw,B cell,control,20-100,0.6913890242576599
+try_qw,B cell,control,100-1000,0.9562742710113525
+try_qw,B cell,control,1000+,0.9804554581642151
+try_qw,B cell,sepsis,20-100,0.9426558017730713
+try_qw,B cell,sepsis,100-1000,1.1405898332595825
+try_qw,B cell,sepsis,1000+,1.1247655153274536
+try_qw,B cell,sepsis_ART,100-1000,0.8958767056465149
+try_qw,B cell,sepsis_ART,1000+,0.9438760280609131
+real fit half,T cell,control,5-20,1.1461074352264404
+real fit half,T cell,control,20-100,0.9868254661560059
+real fit half,T cell,control,100-1000,1.0179507732391357
+real fit half,T cell,control,1000+,1.0641529560089111
+real fit half,T cell,sepsis,5-20,0.9093721508979797
+real fit half,T cell,sepsis,20-100,0.9445303678512573
+real fit half,T cell,sepsis,100-1000,1.0288914442062378
+real fit half,T cell,sepsis,1000+,0.9617810845375061
+real fit half,T cell,sepsis_ART,20-100,1.0146815776824951
+real fit half,T cell,sepsis_ART,100-1000,1.051478624343872
+real fit half,T cell,sepsis_ART,1000+,1.008089303970337
+try_eb,T cell,control,5-20,0.8199371695518494
+try_eb,T cell,control,20-100,0.8993670344352722
+try_eb,T cell,control,100-1000,1.0311919450759888
+try_eb,T cell,control,1000+,1.0206788778305054
+try_eb,T cell,sepsis,5-20,0.6836810111999512
+try_eb,T cell,sepsis,20-100,0.9528101086616516
+try_eb,T cell,sepsis,100-1000,1.0724350214004517
+try_eb,T cell,sepsis,1000+,0.99085932970047
+try_eb,T cell,sepsis_ART,20-100,1.0265642404556274
+try_eb,T cell,sepsis_ART,100-1000,1.2544639110565186
+try_eb,T cell,sepsis_ART,1000+,1.1431846618652344
+try_qp,T cell,control,5-20,0.6451236605644226
+try_qp,T cell,control,20-100,0.7758224606513977
+try_qp,T cell,control,100-1000,0.9997769594192505
+try_qp,T cell,control,1000+,1.0262627601623535
+try_qp,T cell,sepsis,5-20,0.6091859936714172
+try_qp,T cell,sepsis,20-100,0.8367072939872742
+try_qp,T cell,sepsis,100-1000,1.0203988552093506
+try_qp,T cell,sepsis,1000+,0.9562391638755798
+try_qp,T cell,sepsis_ART,20-100,0.8361526727676392
+try_qp,T cell,sepsis_ART,100-1000,1.1367985010147095
+try_qp,T cell,sepsis_ART,1000+,1.1506867408752441
+try_qw,T cell,control,5-20,0.6250768899917603
+try_qw,T cell,control,20-100,0.7744475603103638
+try_qw,T cell,control,100-1000,0.9962034225463867
+try_qw,T cell,control,1000+,1.0259788036346436
+try_qw,T cell,sepsis,5-20,0.6177957653999329
+try_qw,T cell,sepsis,20-100,0.8590376973152161
+try_qw,T cell,sepsis,100-1000,0.9772970080375671
+try_qw,T cell,sepsis,1000+,0.963479220867157
+try_qw,T cell,sepsis_ART,20-100,0.8424913883209229
+try_qw,T cell,sepsis_ART,100-1000,1.1499019861221313
+try_qw,T cell,sepsis_ART,1000+,1.134422779083252
+real fit half,RBC,control,5-20,1.0988473892211914
+real fit half,RBC,control,20-100,1.0462582111358643
+real fit half,RBC,control,100-1000,1.1512773036956787
+real fit half,RBC,control,1000+,1.179569959640503
+real fit half,RBC,sepsis,5-20,1.2500591278076172
+real fit half,RBC,sepsis,20-100,1.1487232446670532
+real fit half,RBC,sepsis,100-1000,1.0864310264587402
+real fit half,RBC,sepsis,1000+,0.9545087814331055
+real fit half,RBC,sepsis_ART,5-20,0.9129678010940552
+real fit half,RBC,sepsis_ART,20-100,0.8922544121742249
+real fit half,RBC,sepsis_ART,100-1000,0.9414291977882385
+real fit half,RBC,sepsis_ART,1000+,0.920400083065033
+try_eb,RBC,control,5-20,1.17056405544281
+try_eb,RBC,control,20-100,1.2065095901489258
+try_eb,RBC,control,100-1000,1.1979649066925049
+try_eb,RBC,control,1000+,1.15911865234375
+try_eb,RBC,sepsis,5-20,1.13862943649292
+try_eb,RBC,sepsis,20-100,1.1751514673233032
+try_eb,RBC,sepsis,100-1000,1.2077901363372803
+try_eb,RBC,sepsis,1000+,1.141602635383606
+try_eb,RBC,sepsis_ART,5-20,1.1020028591156006
+try_eb,RBC,sepsis_ART,20-100,1.26078200340271
+try_eb,RBC,sepsis_ART,100-1000,1.4707255363464355
+try_eb,RBC,sepsis_ART,1000+,1.550869345664978
+try_qp,RBC,control,5-20,1.1170079708099365
+try_qp,RBC,control,20-100,1.0834565162658691
+try_qp,RBC,control,100-1000,1.1318349838256836
+try_qp,RBC,control,1000+,1.1759874820709229
+try_qp,RBC,sepsis,5-20,1.108758568763733
+try_qp,RBC,sepsis,20-100,0.9648678302764893
+try_qp,RBC,sepsis,100-1000,1.071213722229004
+try_qp,RBC,sepsis,1000+,1.1846778392791748
+try_qp,RBC,sepsis_ART,5-20,0.9986551403999329
+try_qp,RBC,sepsis_ART,20-100,1.105182409286499
+try_qp,RBC,sepsis_ART,100-1000,1.3345550298690796
+try_qp,RBC,sepsis_ART,1000+,1.560861349105835
+try_qw,RBC,control,5-20,1.1178771257400513
+try_qw,RBC,control,20-100,1.0633009672164917
+try_qw,RBC,control,100-1000,1.175399661064148
+try_qw,RBC,control,1000+,1.2229450941085815
+try_qw,RBC,sepsis,5-20,1.1102163791656494
+try_qw,RBC,sepsis,20-100,0.9626660346984863
+try_qw,RBC,sepsis,100-1000,1.068935751914978
+try_qw,RBC,sepsis,1000+,1.1581887006759644
+try_qw,RBC,sepsis_ART,5-20,1.0118045806884766
+try_qw,RBC,sepsis_ART,20-100,1.0924440622329712
+try_qw,RBC,sepsis_ART,100-1000,1.3372615575790405
+try_qw,RBC,sepsis_ART,1000+,1.6710765361785889
+real fit half,Macro,control,5-20,1.073840856552124
+real fit half,Macro,control,20-100,1.042332649230957
+real fit half,Macro,control,100-1000,0.8717677593231201
+real fit half,Macro,control,1000+,0.5910924077033997
+real fit half,Macro,sepsis,5-20,1.106270432472229
+real fit half,Macro,sepsis,20-100,0.9649040699005127
+real fit half,Macro,sepsis,100-1000,0.9059280157089233
+real fit half,Macro,sepsis,1000+,1.1367849111557007
+real fit half,Macro,sepsis_ART,5-20,1.126496434211731
+real fit half,Macro,sepsis_ART,20-100,1.153965950012207
+real fit half,Macro,sepsis_ART,100-1000,1.0745927095413208
+real fit half,Macro,sepsis_ART,1000+,0.9814965128898621
+try_eb,Macro,control,5-20,1.1249289512634277
+try_eb,Macro,control,20-100,1.1279423236846924
+try_eb,Macro,control,100-1000,0.9084534049034119
+try_eb,Macro,control,1000+,0.7677056789398193
+try_eb,Macro,sepsis,5-20,0.9317590594291687
+try_eb,Macro,sepsis,20-100,0.9212002754211426
+try_eb,Macro,sepsis,100-1000,0.9119069576263428
+try_eb,Macro,sepsis,1000+,1.253606915473938
+try_eb,Macro,sepsis_ART,5-20,1.262860894203186
+try_eb,Macro,sepsis_ART,20-100,1.4152469635009766
+try_eb,Macro,sepsis_ART,100-1000,1.4246257543563843
+try_eb,Macro,sepsis_ART,1000+,1.4213240146636963
+try_qp,Macro,control,5-20,1.0919206142425537
+try_qp,Macro,control,20-100,1.0665274858474731
+try_qp,Macro,control,100-1000,0.7586461901664734
+try_qp,Macro,control,1000+,0.7609880566596985
+try_qp,Macro,sepsis,5-20,0.8988404273986816
+try_qp,Macro,sepsis,20-100,0.8678832054138184
+try_qp,Macro,sepsis,100-1000,0.779811441898346
+try_qp,Macro,sepsis,1000+,0.9190890789031982
+try_qp,Macro,sepsis_ART,5-20,1.160630702972412
+try_qp,Macro,sepsis_ART,20-100,1.2719902992248535
+try_qp,Macro,sepsis_ART,100-1000,1.2366554737091064
+try_qp,Macro,sepsis_ART,1000+,1.380165457725525
+try_qw,Macro,control,5-20,1.0913201570510864
+try_qw,Macro,control,20-100,1.0800085067749023
+try_qw,Macro,control,100-1000,0.7720422744750977
+try_qw,Macro,control,1000+,0.7476727366447449
+try_qw,Macro,sepsis,5-20,0.8993937969207764
+try_qw,Macro,sepsis,20-100,0.8696132302284241
+try_qw,Macro,sepsis,100-1000,0.7971963286399841
+try_qw,Macro,sepsis,1000+,0.870043933391571
+try_qw,Macro,sepsis_ART,5-20,1.1518892049789429
+try_qw,Macro,sepsis_ART,20-100,1.2644391059875488
+try_qw,Macro,sepsis_ART,100-1000,1.253727912902832
+try_qw,Macro,sepsis_ART,1000+,1.2273625135421753
+real fit half,NK cell,control,5-20,0.9843283891677856
+real fit half,NK cell,control,20-100,0.9889170527458191
+real fit half,NK cell,control,100-1000,1.0239838361740112
+real fit half,NK cell,control,1000+,0.9715602397918701
+real fit half,NK cell,sepsis,5-20,1.0982015132904053
+real fit half,NK cell,sepsis,20-100,1.0665584802627563
+real fit half,NK cell,sepsis,100-1000,1.1000053882598877
+real fit half,NK cell,sepsis,1000+,0.8452959656715393
+real fit half,NK cell,sepsis_ART,5-20,0.9820113182067871
+real fit half,NK cell,sepsis_ART,20-100,0.95738685131073
+real fit half,NK cell,sepsis_ART,100-1000,0.9855991005897522
+real fit half,NK cell,sepsis_ART,1000+,0.9994114637374878
+try_eb,NK cell,control,5-20,0.9822186827659607
+try_eb,NK cell,control,20-100,1.0646412372589111
+try_eb,NK cell,control,100-1000,1.017858624458313
+try_eb,NK cell,control,1000+,0.975896954536438
+try_eb,NK cell,sepsis,5-20,1.0710372924804688
+try_eb,NK cell,sepsis,20-100,1.1396546363830566
+try_eb,NK cell,sepsis,100-1000,1.2411576509475708
+try_eb,NK cell,sepsis,1000+,1.06098473072052
+try_eb,NK cell,sepsis_ART,5-20,1.1155554056167603
+try_eb,NK cell,sepsis_ART,20-100,1.1391485929489136
+try_eb,NK cell,sepsis_ART,100-1000,1.3131529092788696
+try_eb,NK cell,sepsis_ART,1000+,1.3734756708145142
+try_qp,NK cell,control,5-20,0.9301488399505615
+try_qp,NK cell,control,20-100,0.9774727821350098
+try_qp,NK cell,control,100-1000,0.9258361458778381
+try_qp,NK cell,control,1000+,0.9071907997131348
+try_qp,NK cell,sepsis,5-20,0.9597405195236206
+try_qp,NK cell,sepsis,20-100,1.0530917644500732
+try_qp,NK cell,sepsis,100-1000,1.1898738145828247
+try_qp,NK cell,sepsis,1000+,1.082854986190796
+try_qp,NK cell,sepsis_ART,5-20,0.9875977635383606
+try_qp,NK cell,sepsis_ART,20-100,1.0610203742980957
+try_qp,NK cell,sepsis_ART,100-1000,1.3164795637130737
+try_qp,NK cell,sepsis_ART,1000+,1.3183728456497192
+try_qw,NK cell,control,5-20,0.93277907371521
+try_qw,NK cell,control,20-100,0.9871143102645874
+try_qw,NK cell,control,100-1000,0.9299405217170715
+try_qw,NK cell,control,1000+,0.908949077129364
+try_qw,NK cell,sepsis,5-20,0.9502629041671753
+try_qw,NK cell,sepsis,20-100,1.0515941381454468
+try_qw,NK cell,sepsis,100-1000,1.1955602169036865
+try_qw,NK cell,sepsis,1000+,1.103402018547058
+try_qw,NK cell,sepsis_ART,5-20,0.9867333769798279
+try_qw,NK cell,sepsis_ART,20-100,1.0708470344543457
+try_qw,NK cell,sepsis_ART,100-1000,1.3538347482681274
+try_qw,NK cell,sepsis_ART,1000+,1.50723135471344
+real fit half,Mono,control,5-20,1.0120915174484253
+real fit half,Mono,control,20-100,0.99201500415802
+real fit half,Mono,control,100-1000,1.0448188781738281
+real fit half,Mono,control,1000+,0.9207865595817566
+real fit half,Mono,sepsis,5-20,0.9959073662757874
+real fit half,Mono,sepsis,20-100,0.8964489102363586
+real fit half,Mono,sepsis,100-1000,0.8648747205734253
+real fit half,Mono,sepsis,1000+,1.1484744548797607
+real fit half,Mono,sepsis_ART,5-20,1.097096562385559
+real fit half,Mono,sepsis_ART,20-100,0.9968262910842896
+real fit half,Mono,sepsis_ART,100-1000,1.1370173692703247
+real fit half,Mono,sepsis_ART,1000+,1.1003700494766235
+try_eb,Mono,control,5-20,1.0469927787780762
+try_eb,Mono,control,20-100,1.1578928232192993
+try_eb,Mono,control,100-1000,1.1188292503356934
+try_eb,Mono,control,1000+,1.1516364812850952
+try_eb,Mono,sepsis,5-20,1.0361381769180298
+try_eb,Mono,sepsis,20-100,1.0006293058395386
+try_eb,Mono,sepsis,100-1000,0.9608719944953918
+try_eb,Mono,sepsis,1000+,1.5680418014526367
+try_eb,Mono,sepsis_ART,5-20,1.159794807434082
+try_eb,Mono,sepsis_ART,20-100,1.1804057359695435
+try_eb,Mono,sepsis_ART,100-1000,1.5985474586486816
+try_eb,Mono,sepsis_ART,1000+,2.0688748359680176
+try_qp,Mono,control,5-20,1.0116701126098633
+try_qp,Mono,control,20-100,0.9945082664489746
+try_qp,Mono,control,100-1000,0.7790415287017822
+try_qp,Mono,control,1000+,1.2200639247894287
+try_qp,Mono,sepsis,5-20,0.9481070041656494
+try_qp,Mono,sepsis,20-100,0.9190752506256104
+try_qp,Mono,sepsis,100-1000,0.7538796663284302
+try_qp,Mono,sepsis,1000+,1.1259506940841675
+try_qp,Mono,sepsis_ART,5-20,1.070292353630066
+try_qp,Mono,sepsis_ART,20-100,1.0367380380630493
+try_qp,Mono,sepsis_ART,100-1000,1.2512600421905518
+try_qp,Mono,sepsis_ART,1000+,2.317878246307373
+try_qw,Mono,control,5-20,1.0072625875473022
+try_qw,Mono,control,20-100,1.010586142539978
+try_qw,Mono,control,100-1000,0.8013136982917786
+try_qw,Mono,control,1000+,1.1880704164505005
+try_qw,Mono,sepsis,5-20,0.9433867931365967
+try_qw,Mono,sepsis,20-100,0.9164941906929016
+try_qw,Mono,sepsis,100-1000,0.850996732711792
+try_qw,Mono,sepsis,1000+,1.053472876548767
+try_qw,Mono,sepsis_ART,5-20,1.0817168951034546
+try_qw,Mono,sepsis_ART,20-100,1.0778332948684692
+try_qw,Mono,sepsis_ART,100-1000,1.3176147937774658
+try_qw,Mono,sepsis_ART,1000+,2.0988428592681885
+real fit half,mDC,sepsis,5-20,0.9800355434417725
+real fit half,mDC,sepsis,20-100,0.9204253554344177
+real fit half,mDC,sepsis,100-1000,0.8407360315322876
+real fit half,mDC,sepsis,1000+,0.5599615573883057
+try_eb,mDC,sepsis,5-20,0.9435923099517822
+try_eb,mDC,sepsis,20-100,0.9877963662147522
+try_eb,mDC,sepsis,100-1000,0.9482444524765015
+try_eb,mDC,sepsis,1000+,0.6821667551994324
+try_qp,mDC,sepsis,5-20,0.9196333885192871
+try_qp,mDC,sepsis,20-100,0.8775032162666321
+try_qp,mDC,sepsis,100-1000,0.7978748083114624
+try_qp,mDC,sepsis,1000+,0.6323513984680176
+try_qw,mDC,sepsis,5-20,0.9077446460723877
+try_qw,mDC,sepsis,20-100,0.872350811958313
+try_qw,mDC,sepsis,100-1000,0.781998336315155
+try_qw,mDC,sepsis,1000+,0.6631688475608826
+real fit half,Plasma,control,5-20,1.1515600681304932
+real fit half,Plasma,control,20-100,1.116815447807312
+real fit half,Plasma,control,100-1000,1.0784647464752197
+real fit half,Plasma,sepsis,5-20,0.9506043791770935
+real fit half,Plasma,sepsis,20-100,0.8383709788322449
+real fit half,Plasma,sepsis,100-1000,0.7037693858146667
+real fit half,Plasma,sepsis,1000+,0.7198724150657654
+real fit half,Plasma,sepsis_ART,5-20,1.01523756980896
+real fit half,Plasma,sepsis_ART,20-100,1.0510920286178589
+real fit half,Plasma,sepsis_ART,100-1000,1.3620651960372925
+real fit half,Plasma,sepsis_ART,1000+,2.126636266708374
+try_eb,Plasma,control,5-20,1.2279103994369507
+try_eb,Plasma,control,20-100,1.2133617401123047
+try_eb,Plasma,control,100-1000,1.235968828201294
+try_eb,Plasma,sepsis,5-20,0.9668757915496826
+try_eb,Plasma,sepsis,20-100,0.9450414776802063
+try_eb,Plasma,sepsis,100-1000,0.9155794978141785
+try_eb,Plasma,sepsis,1000+,0.641272246837616
+try_eb,Plasma,sepsis_ART,5-20,1.1764603853225708
+try_eb,Plasma,sepsis_ART,20-100,1.3062067031860352
+try_eb,Plasma,sepsis_ART,100-1000,1.4804010391235352
+try_eb,Plasma,sepsis_ART,1000+,2.154862880706787
+try_qp,Plasma,control,5-20,1.1426738500595093
+try_qp,Plasma,control,20-100,1.0838443040847778
+try_qp,Plasma,control,100-1000,1.0090616941452026
+try_qp,Plasma,sepsis,5-20,0.9205577373504639
+try_qp,Plasma,sepsis,20-100,0.8601210713386536
+try_qp,Plasma,sepsis,100-1000,0.7485454678535461
+try_qp,Plasma,sepsis,1000+,0.5010610222816467
+try_qp,Plasma,sepsis_ART,5-20,1.084102749824524
+try_qp,Plasma,sepsis_ART,20-100,1.1098521947860718
+try_qp,Plasma,sepsis_ART,100-1000,1.3042516708374023
+try_qp,Plasma,sepsis_ART,1000+,1.5818051099777222
+try_qw,Plasma,control,5-20,1.132571816444397
+try_qw,Plasma,control,20-100,1.0588092803955078
+try_qw,Plasma,control,100-1000,1.037287712097168
+try_qw,Plasma,sepsis,5-20,0.9054816365242004
+try_qw,Plasma,sepsis,20-100,0.8510404825210571
+try_qw,Plasma,sepsis,100-1000,0.7381038665771484
+try_qw,Plasma,sepsis,1000+,0.45156365633010864
+try_qw,Plasma,sepsis_ART,5-20,1.099094271659851
+try_qw,Plasma,sepsis_ART,20-100,1.0951895713806152
+try_qw,Plasma,sepsis_ART,100-1000,1.344483494758606
+try_qw,Plasma,sepsis_ART,1000+,1.5527563095092773
+real fit half,Neutro,sepsis,5-20,0.9565460085868835
+real fit half,Neutro,sepsis,20-100,1.163327693939209
+real fit half,Neutro,sepsis,100-1000,0.7927430272102356
+real fit half,Neutro,sepsis_ART,5-20,1.0741186141967773
+real fit half,Neutro,sepsis_ART,20-100,1.0225452184677124
+real fit half,Neutro,sepsis_ART,100-1000,1.0198957920074463
+real fit half,Neutro,sepsis_ART,1000+,0.773131251335144
+try_eb,Neutro,sepsis,5-20,1.0440248250961304
+try_eb,Neutro,sepsis,20-100,1.3534034490585327
+try_eb,Neutro,sepsis,100-1000,0.94979327917099
+try_eb,Neutro,sepsis_ART,5-20,1.2892197370529175
+try_eb,Neutro,sepsis_ART,20-100,1.3151596784591675
+try_eb,Neutro,sepsis_ART,100-1000,1.3597031831741333
+try_eb,Neutro,sepsis_ART,1000+,1.28229820728302
+try_qp,Neutro,sepsis,5-20,0.9820957779884338
+try_qp,Neutro,sepsis,20-100,1.223647117614746
+try_qp,Neutro,sepsis,100-1000,0.9162096381187439
+try_qp,Neutro,sepsis_ART,5-20,1.1730719804763794
+try_qp,Neutro,sepsis_ART,20-100,1.1740530729293823
+try_qp,Neutro,sepsis_ART,100-1000,1.2901074886322021
+try_qp,Neutro,sepsis_ART,1000+,1.3308736085891724
+try_qw,Neutro,sepsis,5-20,0.9747282862663269
+try_qw,Neutro,sepsis,20-100,1.2373918294906616
+try_qw,Neutro,sepsis,100-1000,0.8485817313194275
+try_qw,Neutro,sepsis_ART,5-20,1.174773931503296
+try_qw,Neutro,sepsis_ART,20-100,1.226621389389038
+try_qw,Neutro,sepsis_ART,100-1000,1.340694546699524
+try_qw,Neutro,sepsis_ART,1000+,1.4858092069625854
