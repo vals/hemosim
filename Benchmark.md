@@ -2,7 +2,7 @@
 
 **Question.** Is hemosim more realistic than other simulators for blood scRNA-seq with treatment-versus-control structure, does it give the control a simulator is for, and how fast is it?
 
-**Short answer.** hemosim is a generative simulator: a fitted probability model of counts, with a design you set and the truth written out (see [[261201 - SPARSim simulator assessment/hemosim/README|README]]). On held-out cells from one mouse and four human blood datasets (ten benchmarks):
+**Short answer.** hemosim is a generative simulator: a fitted probability model of counts, with a design you set and the truth written out (see [README](README.md)). On held-out cells from one mouse and four human blood datasets (ten benchmarks):
 
 - **It is more realistic than every other simulator tested, on every benchmark.** A classifier separates its cells from held-out real cells with AUC 0.56–0.64 over all cells and 0.62–0.74 within cell types. The best other simulator on each benchmark (scDesign2, ZINB-WaVE or scDesign3) scores 0.68–0.92 and 0.67–0.97. SPARSim, Splat, muscat, SPsimSeq, SymSim and scMultiSim score 0.95–1.00.
 - **On the two human datasets that were never used for tuning** it scores 0.560 / 0.649 (human flu) and 0.630 / 0.665 (human H5N1). The next best simulators there: scDesign2 0.684 / 0.869 and ZINB-WaVE 0.848 / 0.683.
@@ -47,7 +47,7 @@ The human deposits have no cell type annotation, so their labels are 12 k-means 
 - **Treatment effect**: correlation of per-cell-type pseudobulk log fold changes with those in held-out cells.
 - **Nearest-neighbour distance ratio**: distance from simulated cells to their nearest fit cell, relative to the same for held-out cells. 1 means as far from the fit cells as new real cells are; 0 means copies.
 
-**Other simulators.** Each got the finest labels it can be fitted on. scDesign3 (NB marginals, Gaussian copula per cell type); SPARSim as shipped and with its variability estimate repaired (see [[Results]]); Splat, fitted per label; scDesign2 (Gaussian copula, count marginals) and SPsimSeq (semi-parametric marginals, Gaussian copula), each fitted per label; muscat, fitted per condition with the reference's cell type proportions; ZINB-WaVE (10 factors). SymSim and scMultiSim are not fitted to a reference in the same sense: SymSim's own `BestMatchParams` picks, per label, the parameter set whose summary statistics are closest to the label's counts; scMultiSim simulates one population per label from its example gene regulatory network, with capture efficiency set so that the mean library size matches. Both simulate anonymous genes, which are mapped to real genes by expression rank, as for Splat. SERGIO was run on one benchmark the same way. What each of them lets you control is in [[Simulator controls]].
+**Other simulators.** Each got the finest labels it can be fitted on. scDesign3 (NB marginals, Gaussian copula per cell type); SPARSim as shipped and with its variability estimate repaired (see *Results*, a note in the SPARSim assessment that is not in this repository); Splat, fitted per label; scDesign2 (Gaussian copula, count marginals) and SPsimSeq (semi-parametric marginals, Gaussian copula), each fitted per label; muscat, fitted per condition with the reference's cell type proportions; ZINB-WaVE (10 factors). SymSim and scMultiSim are not fitted to a reference in the same sense: SymSim's own `BestMatchParams` picks, per label, the parameter set whose summary statistics are closest to the label's counts; scMultiSim simulates one population per label from its example gene regulatory network, with capture efficiency set so that the mean library size matches. Both simulate anonymous genes, which are mapped to real genes by expression rank, as for Splat. SERGIO was run on one benchmark the same way. What each of them lets you control is in *Simulator controls*, a note in the SPARSim assessment that is not in this repository.
 
 **Not simulators, shown for reference.** scVI 1.5.2 (30 latent dimensions, sample as batch, one posterior-predictive sample per fit cell, default training on the GPU), and the thinning resampler in `legacy_resampler/`.
 
@@ -97,7 +97,7 @@ On the three tuning subsamples, where scDesign2 was also run:
 
 Mouse compact:
 
-![[results/benchmark_compact.png]]
+![](results/benchmark_compact.png)
 
 | Method | AUC, all cells | AUC, within cell type | Shared correlation | Spectrum RMSE | Zero-fraction RMSE | Treatment effect correlation | Nearest-neighbour distance ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ On 2,000 genes of human H5N1, the most scDesign3 can safely be given here (62 mi
 
 ## Correlation spectrum
 
-![[results/spectra_blood_compact.png]]
+![](results/spectra_blood_compact.png)
 
 - The spectrum error is in the *Spectrum RMSE* column above. The real-vs-real floor is 0.04–0.07; hemosim scores 0.06–0.10 on the 4,000-gene compact and human benchmarks and 0.16–0.17 on mouse mid and full.
 - SPARSim, Splat, muscat and scMultiSim have spectra that drop to the noise level after the first few components: they lack the gene–gene structure within a label.
@@ -378,7 +378,7 @@ Fit plus simulation, same input:
 
 ## Under the papers' own measures
 
-Each simulator paper argues for realism with its own measures. All of them are applied to these benchmarks in [[How simulator papers measure realism]]. Among the simulators, hemosim has the best mean rank over the nine papers on mouse compact (1.3) and human H5N1 (1.4) and is second to repaired SPARSim on human flu (2.0 against 1.8). ZINB-WaVE is not in that ranking, because it could be run at 4,000 genes on human H5N1 only. Those measures saturate for the better simulators and say little about which of them is more realistic; that is what the classifier is for.
+Each simulator paper argues for realism with its own measures. All of them are applied to these benchmarks in *How simulator papers measure realism*, a note in the SPARSim assessment that is not in this repository. Among the simulators, hemosim has the best mean rank over the nine papers on mouse compact (1.3) and human H5N1 (1.4) and is second to repaired SPARSim on human flu (2.0 against 1.8). ZINB-WaVE is not in that ranking, because it could be run at 4,000 genes on human H5N1 only. Those measures saturate for the better simulators and say little about which of them is more realistic; that is what the classifier is for.
 
 ## Running the other simulators safely
 

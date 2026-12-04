@@ -2,7 +2,7 @@
 
 A generative simulator of blood scRNA-seq count data with treatment-versus-control designs. It is fitted to a reference dataset once, and then simulates as many cells as asked for, under a design you choose, with the ground truth written next to the counts. Written in C++, no R, one binary.
 
-How realistic and how fast it is, against eleven other simulators: [[Benchmark]]. In short:
+How realistic and how fast it is, against eleven other simulators: [Benchmark](Benchmark.md). In short:
 
 - **Realism.** On held-out cells from five blood datasets, a classifier separates its cells from real ones with AUC 0.56–0.64 over all cells and 0.62–0.74 within cell types. The best other simulator on each benchmark scores 0.68–0.92 and 0.67–0.97; most score above 0.95.
 - **Speed.** Fitting 45,402 cells × 23,722 genes takes 8 seconds; simulating a million cells takes 23 seconds on 8 threads.
@@ -31,9 +31,9 @@ $$b_{sg} \propto p_{g} \cdot c_{g}^{\text{cond}(s)} \cdot d_{sg}$$
 
 - $p_g$: the cell type's baseline profile.
 - $c_g^{\text{cond}}$: a multiplier per condition. This is the treatment effect on the mean. It is a gamma-Poisson posterior mean, shrunk toward 1 where a gene has few counts.
-- $d_{sg}$: a donor multiplier, shrunk toward 1 only weakly (a prior worth 5 counts). Stronger shrinkage makes the cells a little harder to tell from real ones, but it makes the donors of a condition too alike relative to the difference between conditions, and tests on the simulated data then call too many genes (see [[Benchmark]]). The gene's between-donor variance $\tau^2_g$ is estimated from the reference donors with sampling noise removed and shrunk toward the trend over genes of similar expression.
+- $d_{sg}$: a donor multiplier, shrunk toward 1 only weakly (a prior worth 5 counts). Stronger shrinkage makes the cells a little harder to tell from real ones, but it makes the donors of a condition too alike relative to the difference between conditions, and tests on the simulated data then call too many genes (see [Benchmark](Benchmark.md)). The gene's between-donor variance $\tau^2_g$ is estimated from the reference donors with sampling noise removed and shrunk toward the trend over genes of similar expression.
 
-**New donors.** Real donors do not differ gene by gene at random: the genes that are high in one donor are high together, and they are high in several cell types at once (sex, HLA and interferon genes, for example). A new donor's log multipliers are therefore a random combination of the reference donors' fitted log deviations from their condition, with the same weights in every cell type, rescaled per gene so that the variance across new donors is $\tau^2_g$. `--donor-effects independent` draws them independently per gene instead (log-normal with variance $\tau^2_g$), which is the usual simulator assumption and is easier for a classifier to spot (see [[Benchmark]]).
+**New donors.** Real donors do not differ gene by gene at random: the genes that are high in one donor are high together, and they are high in several cell types at once (sex, HLA and interferon genes, for example). A new donor's log multipliers are therefore a random combination of the reference donors' fitted log deviations from their condition, with the same weights in every cell type, rescaled per gene so that the variance across new donors is $\tau^2_g$. `--donor-effects independent` draws them independently per gene instead (log-normal with variance $\tau^2_g$), which is the usual simulator assumption and is easier for a classifier to spot (see [Benchmark](Benchmark.md)).
 
 **Cell state.** Cells of one type are not all alike: they differ along gene programmes (activation, interferon response, cell cycle, differentiation). The model has $d$ latent axes $z$, with gene loadings $V$, acting in Pearson-residual space. For a cell with library size $L$ and $m_g = L\, b_{sg}$:
 
@@ -47,7 +47,7 @@ $$\mu_g = \max\!\Big(m_g + \big(a_g + \textstyle\sum_k z_k V_{kg}\big)\sqrt{m_g 
 
 - The bandwidth $h$ is a dial: toward 0 the states are the reference cells' fitted positions, toward 1 a single Gaussian.
 - A small $h$ is enough because the fitted positions are already blurred. Each one is a cell's true state plus the estimation noise of a few thousand counts, and the rescaling to $S_k$ removes the excess variance but not the blur. So a simulated state is never a reference cell's true state, even at $h = 0$.
-- On the tuning data, realism improved steadily from $h = 0.3$ down to $0.1$ and was flat below that, while simulated cells stayed as far from the reference cells as new real cells are (see [[Benchmark]]).
+- On the tuning data, realism improved steadily from $h = 0.3$ down to $0.1$ and was flat below that, while simulated cells stayed as far from the reference cells as new real cells are (see [Benchmark](Benchmark.md)).
 - A Gaussian mixture with a few broad components is available as `--state-model mixture`. It is fully parametric and less realistic.
 
 **Counts.** Given $\mu_g$, the count is gamma-Poisson (negative binomial):
@@ -165,7 +165,7 @@ hemosim simulate --model model_dir --out sim_dir --design experiment --effects n
 - **New donors borrow a reference donor's distribution of cell states.** Their mean expression is new (drawn from the between-donor variance); their mix of states is not. With few reference donors, the directions in which new donors can differ are few as well: with three reference donors per condition there are only a handful.
 - **Treatment acts on the mean, plus an optional shift in states.** A planted effect multiplies a gene's expected expression in every cell of the type. With `--effects estimated` the treated donors' state distribution is used as well. Effects that exist only in a subset of cells can be simulated only that way.
 - **Small cell types get a simple model.** Below 30 cells there are no latent axes, only the profile, donor effects and overdispersion.
-- **The classifier can still tell.** See [[Benchmark]] for how far the simulated cells are from held-out real cells.
+- **The classifier can still tell.** See [Benchmark](Benchmark.md) for how far the simulated cells are from held-out real cells.
 
 ## Files
 

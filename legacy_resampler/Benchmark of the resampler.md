@@ -10,9 +10,9 @@
 - It is not at the ceiling set by resampling real cells (AUC 0.50).
 - It is 40 to more than 3,000 times faster than the competitors, and 100 to 200 times faster than scVI on a GPU: one million cells in 18.5 seconds.
 - Qualifications: of the GRN-based simulators only scMultiSim was tested (not SERGIO), and hemosim builds its cells out of real cells' molecules, so its cells sit closer to the reference than new real cells do.
-- Scored with the realism measures the simulator papers themselves use, hemosim has the best mean rank on each of three benchmarks, but those measures barely separate the better simulators; see [[How simulator papers measure realism]].
+- Scored with the realism measures the simulator papers themselves use, hemosim has the best mean rank on each of three benchmarks, but those measures barely separate the better simulators; see *How simulator papers measure realism*, a note in the SPARSim assessment that is not in this repository.
 
-How hemosim works and how to run it: [[261201 - SPARSim simulator assessment/hemosim/README]].
+How hemosim works and how to run it: [README](../README.md).
 
 ## Setup
 
@@ -50,7 +50,7 @@ The human deposits have no cell type annotation, so their labels are 12 k-means 
 - **Treatment effect**: correlation of per-cell-type pseudobulk log fold changes with those in held-out cells.
 - **Nearest-neighbour distance ratio**: distance from simulated cells to their nearest fit cell, relative to the same for held-out cells. 1 means as far from the fit cells as new real cells are; 0 means copies.
 
-**Competitors.** Eleven simulators. Each got the finest labels it can be fitted on. scVI 1.5.2 (30 latent dimensions, sample as batch, one posterior-predictive sample per fit cell, scVI's default training schedule on the GPU); scDesign3 (NB marginals, Gaussian copula per cell type); SPARSim as shipped and with its variability estimate repaired (see [[Results]]); Splat, fitted per label; scDesign2 (Gaussian copula, count marginals) and SPsimSeq (semi-parametric marginals, Gaussian copula), each fitted per label; muscat, fitted per condition with the reference's cell type proportions; ZINB-WaVE (10 factors). SymSim and scMultiSim are not fitted to a reference in the same sense: SymSim's own `BestMatchParams` picks, per label, the parameter set whose summary statistics are closest to the label's counts; scMultiSim simulates one population per label from its example gene regulatory network, with capture efficiency set so that the mean library size matches. Both simulate anonymous genes, which are mapped to real genes by expression rank, as for Splat.
+**Competitors.** Eleven simulators. Each got the finest labels it can be fitted on. scVI 1.5.2 (30 latent dimensions, sample as batch, one posterior-predictive sample per fit cell, scVI's default training schedule on the GPU); scDesign3 (NB marginals, Gaussian copula per cell type); SPARSim as shipped and with its variability estimate repaired (see *Results*, a note in the SPARSim assessment that is not in this repository); Splat, fitted per label; scDesign2 (Gaussian copula, count marginals) and SPsimSeq (semi-parametric marginals, Gaussian copula), each fitted per label; muscat, fitted per condition with the reference's cell type proportions; ZINB-WaVE (10 factors). SymSim and scMultiSim are not fitted to a reference in the same sense: SymSim's own `BestMatchParams` picks, per label, the parameter set whose summary statistics are closest to the label's counts; scMultiSim simulates one population per label from its example gene regulatory network, with capture efficiency set so that the mean library size matches. Both simulate anonymous genes, which are mapped to real genes by expression rank, as for Splat.
 
 ## hemosim against scVI, all benchmarks
 
@@ -94,7 +94,7 @@ An earlier version of hemosim (independent thinning, anchor share up to 0.7) was
 | earlier defaults | 0.653 / 0.654 | 0.620 / 0.632 | 0.64 / 0.82 |
 | final defaults | 0.628 / 0.572 | 0.590 / 0.574 | 0.72 / 0.83 |
 
-- **Each real molecule goes to at most one simulated cell, and reference cells are reused evenly.** Simulated cells that drew on the same real cell used to share molecules, which made the simulated set slightly redundant, and the classifier picked that up. See [[Molecule sharing between simulated cells]].
+- **Each real molecule goes to at most one simulated cell, and reference cells are reused evenly.** Simulated cells that drew on the same real cell used to share molecules, which made the simulated set slightly redundant, and the classifier picked that up. See [Molecule sharing between simulated cells](Molecule%20sharing%20between%20simulated%20cells.md).
 - **The between-cell variation that blending removes is put back** along the fitted latent directions.
 - The anchor share went back from 0.7 to 0.5, so the final version is both more realistic on the classifier test and further from the reference cells than the earlier one.
 
@@ -121,7 +121,7 @@ So for a dataset up to about twice the size of the reference, use hemosim. For m
 
 Mouse compact benchmark:
 
-![[results/benchmark_compact.png]]
+![](../results/benchmark_compact.png)
 
 | Method | AUC, all cells | AUC, within cell type | Shared correlation | Zero-fraction RMSE | Treatment effect correlation | Nearest-neighbour distance ratio |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ RMSE of log2(simulated / held-out) over the top 50 eigenvalues of the within-cel
 | Splat | 0.758 | 0.619 | 0.457 |
 | muscat | 0.859 | 0.600 | 0.540 |
 
-![[results/spectra_blood_compact.png]]
+![](../results/spectra_blood_compact.png)
 
 - The real-vs-real floor is 0.04–0.07. Across all benchmarks, hemosim scores 0.08–0.14 and scVI 0.08–0.18; both follow the held-out spectrum closely.
 - SPARSim (0.39–0.73), Splat, muscat and scMultiSim have spectra that drop to the noise level after the first few components: they lack the gene–gene structure within a label.

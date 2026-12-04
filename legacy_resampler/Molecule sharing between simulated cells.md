@@ -1,6 +1,6 @@
 # Molecule sharing between simulated cells
 
-Why hemosim's cells were detectable within cell types on small references, and the fix. Diagnosed on the tuning subsamples only (`bench/diagnose_small.py`, `diagnose_redundancy.py`, `diagnose_spectrum.py`). Results are in [[Benchmark]].
+Why hemosim's cells were detectable within cell types on small references, and the fix. Diagnosed on the tuning subsamples only (`bench/diagnose_small.py`, `diagnose_redundancy.py`, `diagnose_spectrum.py`). Results are in [Benchmark](../Benchmark.md).
 
 ## The symptom
 
@@ -42,4 +42,4 @@ Effect on the two test clusters (classifier AUC, simulated against held-out):
 - **Marginal checks cannot see this.** Every per-gene and per-cell statistic was already right. Only a test on the joint distribution of the simulated set found it.
 - What remains shared between simulated cells built from the same real cell is that cell's own expression state, which is the point of anchoring on real cells.
 
-The companion change, putting back the between-cell variation that blending averages away, is described in [[261201 - SPARSim simulator assessment/hemosim/README]].
+The companion change, putting back the between-cell variation that blending averages away, is described in [README](../README.md).
