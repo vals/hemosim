@@ -1,0 +1,188 @@
+# Every entry was checked against PubMed or arXiv on 3 December 2026 (title, authors, journal,
+# volume, pages, year, DOI). Citation keys are used as @key in main.typ.
+
+splatter:
+  type: article
+  title: "Splatter: simulation of single-cell RNA sequencing data"
+  author: ["Zappia, L.", "Phipson, B.", "Oshlack, A."]
+  date: 2017
+  page-range: 174
+  serial-number: { doi: "10.1186/s13059-017-1305-0" }
+  parent: { type: periodical, title: Genome Biol., volume: 18 }
+
+sparsim:
+  type: article
+  title: "SPARSim single cell: a count data simulator for scRNA-seq data"
+  author: ["Baruzzo, G.", "Patuzzi, I.", "Di Camillo, B."]
+  date: 2020
+  page-range: 1468-1475
+  serial-number: { doi: "10.1093/bioinformatics/btz752" }
+  parent: { type: periodical, title: Bioinformatics, volume: 36 }
+
+muscat:
+  type: article
+  title: "muscat detects subpopulation-specific state transitions from multi-sample multi-condition single-cell transcriptomics data"
+  author: ["Crowell, H. L.", "Soneson, C.", "Germain, P.-L.", "Calini, D.", "Collin, L.", "Raposo, C.", "others"]
+  date: 2020
+  page-range: 6077
+  serial-number: { doi: "10.1038/s41467-020-19894-4" }
+  parent: { type: periodical, title: Nat. Commun., volume: 11 }
+
+zinbwave:
+  type: article
+  title: "A general and flexible method for signal extraction from single-cell RNA-seq data"
+  author: ["Risso, D.", "Perraudeau, F.", "Gribkova, S.", "Dudoit, S.", "Vert, J.-P."]
+  date: 2018
+  page-range: 284
+  serial-number: { doi: "10.1038/s41467-017-02554-5" }
+  parent: { type: periodical, title: Nat. Commun., volume: 9 }
+
+spsimseq:
+  type: article
+  title: "SPsimSeq: semi-parametric simulation of bulk and single-cell RNA-sequencing data"
+  author: ["Assefa, A. T.", "Vandesompele, J.", "Thas, O."]
+  date: 2020
+  page-range: 3276-3278
+  serial-number: { doi: "10.1093/bioinformatics/btaa105" }
+  parent: { type: periodical, title: Bioinformatics, volume: 36 }
+
+scdesign2:
+  type: article
+  title: "scDesign2: a transparent simulator that generates high-fidelity single-cell gene expression count data with gene correlations captured"
+  author: ["Sun, T.", "Song, D.", "Li, W. V.", "Li, J. J."]
+  date: 2021
+  page-range: 163
+  serial-number: { doi: "10.1186/s13059-021-02367-2" }
+  parent: { type: periodical, title: Genome Biol., volume: 22 }
+
+scdesign3:
+  type: article
+  title: "scDesign3 generates realistic in silico data for multimodal single-cell and spatial omics"
+  author: ["Song, D.", "Wang, Q.", "Yan, G.", "Liu, T.", "Sun, T.", "Li, J. J."]
+  date: 2024
+  page-range: 247-252
+  serial-number: { doi: "10.1038/s41587-023-01772-1" }
+  parent: { type: periodical, title: Nat. Biotechnol., volume: 42 }
+
+scvi:
+  type: article
+  title: "Deep generative modeling for single-cell transcriptomics"
+  author: ["Lopez, R.", "Regier, J.", "Cole, M. B.", "Jordan, M. I.", "Yosef, N."]
+  date: 2018
+  page-range: 1053-1058
+  serial-number: { doi: "10.1038/s41592-018-0229-2" }
+  parent: { type: periodical, title: Nat. Methods, volume: 15 }
+
+simbench:
+  type: article
+  title: "A benchmark study of simulation methods for single-cell RNA sequencing data"
+  author: ["Cao, Y.", "Yang, P.", "Yang, J. Y. H."]
+  date: 2021
+  page-range: 6911
+  serial-number: { doi: "10.1038/s41467-021-27130-w" }
+  parent: { type: periodical, title: Nat. Commun., volume: 12 }
+
+crowell2023:
+  type: article
+  title: "The shaky foundations of simulating single-cell RNA sequencing data"
+  author: ["Crowell, H. L.", "Morillo Leonardo, S. X.", "Soneson, C.", "Robinson, M. D."]
+  date: 2023
+  page-range: 62
+  serial-number: { doi: "10.1186/s13059-023-02904-1" }
+  parent: { type: periodical, title: Genome Biol., volume: 24 }
+
+duo2024:
+  type: article
+  title: "Systematic evaluation with practical guidelines for single-cell and spatially resolved transcriptomics data simulation under multiple scenarios"
+  author: ["Duo, H.", "Li, Y.", "Lan, Y.", "Tao, J.", "Yang, Q.", "Xiao, Y.", "others"]
+  date: 2024
+  page-range: 145
+  serial-number: { doi: "10.1186/s13059-024-03290-y" }
+  parent: { type: periodical, title: Genome Biol., volume: 25 }
+
+heartatlas:
+  type: article
+  title: "Cells of the adult human heart"
+  author: ["Litviňuková, M.", "Talavera-López, C.", "Maatz, H.", "Reichart, D.", "Worth, C. L.", "Lindberg, E. L.", "others"]
+  date: 2020
+  page-range: 466-472
+  serial-number: { doi: "10.1038/s41586-020-2797-4" }
+  parent: { type: periodical, title: Nature, volume: 588 }
+
+edger:
+  type: article
+  title: "Differential expression analysis of multifactor RNA-Seq experiments with respect to biological variation"
+  author: ["McCarthy, D. J.", "Chen, Y.", "Smyth, G. K."]
+  date: 2012
+  page-range: 4288-4297
+  serial-number: { doi: "10.1093/nar/gks042" }
+  parent: { type: periodical, title: Nucleic Acids Res., volume: 40 }
+
+c2st:
+  type: article
+  title: "Revisiting classifier two-sample tests"
+  author: ["Lopez-Paz, D.", "Oquab, M."]
+  date: 2017
+  serial-number: { arxiv: "1610.06545" }
+  parent: { type: proceedings, title: "International Conference on Learning Representations (ICLR)" }
+
+symsim:
+  type: article
+  title: "Simulating multiple faceted variability in single cell RNA sequencing"
+  author: ["Zhang, X.", "Xu, C.", "Yosef, N."]
+  date: 2019
+  page-range: 2611
+  serial-number: { doi: "10.1038/s41467-019-10500-w" }
+  parent: { type: periodical, title: Nat. Commun., volume: 10 }
+
+scmultisim:
+  type: article
+  title: "scMultiSim: simulation of single-cell multi-omics and spatial data guided by gene regulatory networks and cell–cell interactions"
+  author: ["Li, H.", "Zhang, Z.", "Squires, M.", "Chen, X.", "Zhang, X."]
+  date: 2025
+  page-range: 982-993
+  serial-number: { doi: "10.1038/s41592-025-02651-0" }
+  parent: { type: periodical, title: Nat. Methods, volume: 22 }
+
+sergio:
+  type: article
+  title: "SERGIO: a single-cell expression simulator guided by gene regulatory networks"
+  author: ["Dibaeinia, P.", "Sinha, S."]
+  date: 2020
+  page-range: 252-271
+  serial-number: { doi: "10.1016/j.cels.2020.08.003" }
+  parent: { type: periodical, title: Cell Syst., volume: 11 }
+
+pearson:
+  type: article
+  title: "Analytic Pearson residuals for normalization of single-cell RNA-seq UMI data"
+  author: ["Lause, J.", "Berens, P.", "Kobak, D."]
+  date: 2021
+  page-range: 258
+  serial-number: { doi: "10.1186/s13059-021-02451-7" }
+  parent: { type: periodical, title: Genome Biol., volume: 22 }
+
+zeroinfl:
+  type: article
+  title: "Droplet scRNA-seq is not zero-inflated"
+  author: ["Svensson, V."]
+  date: 2020
+  page-range: 147-150
+  serial-number: { doi: "10.1038/s41587-019-0379-5" }
+  parent: { type: periodical, title: Nat. Biotechnol., volume: 38 }
+
+sklearn:
+  type: article
+  title: "Scikit-learn: machine learning in Python"
+  author: ["Pedregosa, F.", "Varoquaux, G.", "Gramfort, A.", "Michel, V.", "Thirion, B.", "Grisel, O.", "others"]
+  date: 2011
+  page-range: 2825-2830
+  parent: { type: periodical, title: J. Mach. Learn. Res., volume: 12 }
+
+baik2006:
+  type: article
+  title: "Eigenvalues of large sample covariance matrices of spiked population models"
+  author: ["Baik, J.", "Silverstein, J. W."]
+  date: 2006
+  page-range: 1382-1408
+  parent: { type: periodical, title: J. Multivar. Anal., volume: 97 }

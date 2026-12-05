@@ -2,7 +2,7 @@
 
 A generative simulator of blood scRNA-seq count data with treatment-versus-control designs. It is fitted to a reference dataset once, and then simulates as many cells as asked for, under a design you choose, with the ground truth written next to the counts. Written in C++, no R, one binary.
 
-How realistic and how fast it is, against eleven other simulators: [Benchmark](Benchmark.md). In short:
+How realistic and how fast it is, against eleven other simulators: [Benchmark](Benchmark.md). A draft paper on hemosim and the benchmark is in [paper/](paper/) ([PDF](paper/main.pdf)). In short:
 
 - **Realism.** On held-out cells from five blood datasets, a classifier separates its cells from real ones with AUC 0.56–0.64 over all cells and 0.62–0.74 within cell types. The best other simulator on each benchmark scores 0.68–0.92 and 0.67–0.97; most score above 0.95.
 - **Speed.** Fitting 45,402 cells × 23,722 genes takes 8 seconds; simulating a million cells takes 23 seconds on 8 threads.
