@@ -112,7 +112,7 @@ within cell types (Fig. 1e,f). One difference these measures do not capture is t
 genes: simulators that draw genes independently within a cell type lack the leading components of
 the gene–gene correlation spectrum of real cells (Fig. 2d).
 
-Here, I present hemosim, a simulator that models this dependence while keeping an explicit count
+Here, I present hemosim (#link("https://github.com/vals/hemosim")[github.com/vals/hemosim]), a simulator that models this dependence while keeping an explicit count
 model, control over the experimental design, and known true effects (Fig. 2a). Briefly, within each
 cell type the expected expression of a gene is a baseline profile multiplied by condition and donor
 effects. Cells vary around this expectation along a small number of programme axes. These are found
